@@ -1,0 +1,56 @@
+Imagegen built-in tool; two-step edit of the user-provided pinout.
+The second edit supersedes the first draft's SDA8 and power annotations.
+
+INITIAL DRAFT PROMPT
+
+Use case: precise-object-edit / scientific-educational wiring annotation.
+Edit target: supplied ESP32-C3 small board pinout image. Create a polished, technically exact annotated wiring example for an Iron Man helmet mask. Keep the central board photo and its orientation: USB connector UP, FIVE power/control rows plus GPIO0 on the LEFT and GPIO5..GPIO21 on the RIGHT exactly as original. Preserve physical pads and board identity, do not invent connectors or move pins. Replace the cluttered alternate-function tags and bottom legend with clean, clearly aligned colored leader lines and assignment labels, arranged around a larger board photo. Increase canvas to generous landscape, at least 1800 pixels wide, with white or very light background, restrained dark navy title, cyan/amber/violet/green functional accents. No decorative circuit components. All endpoints and numbers MUST be exactly the following, one labeled line per physical header pin.
+Title text: "ESP32-C3 · Masken-Verkabelung"
+Subtitle: "Beispiel für das abgebildete Board · noch nicht am Helm geprüft"
+
+LEFT physical pin order TOP TO BOTTOM, exactly 8 rows:
+"5V — hier nicht verbinden"
+"GND — gemeinsame Masse"
+"3V3 — 3,3-V-Versorgung"
+"GPIO4 — Display SCLK"
+"GPIO3 — Augen B (beide)"
+"GPIO2 — Reserve / Boot-Pin"
+"GPIO1 — Augen G (beide)"
+"GPIO0 — Augen R (beide)"
+
+RIGHT physical pin order TOP TO BOTTOM exactly 8 rows:
+"GPIO5 — Display DC"
+"GPIO6 — Display MOSI / SDA"
+"GPIO7 — Augen W (beide)"
+"GPIO8 — IMU SDA *"
+"GPIO9 — IMU SCL *"
+"GPIO10 — Display RST"
+"GPIO20 — UART RX ← Hauptcontroller TX"
+"GPIO21 — UART TX → Hauptcontroller RX"
+
+Clearly separate concise bottom note cards, exactly legible:
+"DISPLAY: CS direkt an GND · kein MISO"
+"AUGEN: 4 PWM-Signale → Transistorstufen · LEDs nicht direkt an GPIO"
+"I²C*: Pull-ups nach 3,3 V · GPIO8/9 müssen beim Reset HIGH sein"
+"GPIO8: Onboard-LED kann mitreagieren · GPIO9: BOOT-Taster"
+"USB: GPIO18/19 für natives USB freihalten · Debug über USB"
+
+Small footer: "Nur für dieses Pinout: kein unveränderter DevKitM-1-Anschlussplan. IMU-Interrupt und BL-PWM nicht eingeplant."
+
+CRITICAL: no signal is connected to 5V. Power at 3V3 is the input from the main helmet's regulated 3.3 V supply. GPIO8 is SDA, GPIO9 is SCL, not reversed. GPIO20 is RX and connects to remote TX, GPIO21 is TX and connects to remote RX. Distinguish GND power from SPI CS note: CS wire goes to GND, NOT GPIO7. Eye control GPIO0 R, GPIO1 G, GPIO3 B, GPIO7 W shared by both eyes, through separate driver circuitry. Do not draw raw LED loads connected directly to microcontroller GPIO. Do not label GPIO18/19 as available header pins. Draw leaders without crossings where possible and keep original PCB photo unobscured. Technical clarity has priority over decoration.
+
+FINAL CORRECTION PROMPT (APPLIED TO THE FIRST DRAFT)
+
+Edit the supplied wiring diagram with only these precise corrections; preserve all correct PCB geometry, pin positions, typography, layout, all display/eye/UART assignments, and colored leader lines.
+1. LEFT GPIO2 row must become "GPIO2 — IMU SDA *" instead of reserve. Color it the same amber as the IMU SCL row.
+2. RIGHT GPIO8 row must become "GPIO8 — frei / Onboard-LED" instead of IMU SDA. Neutral reserve color.
+3. Replace left 5V assignment text with "Versorgung laut Board-Doku *" and keep its pin label "5V".
+4. Replace left 3V3 assignment text with "3,3-V-Schiene · siehe Doku *" and keep pin label "3V3". Do NOT show a confirmed external power input into 3V3; the exact regulator circuit has not been verified.
+5. I²C note card must read "Pull-ups nach 3,3 V · GPIO2/9 sind Boot-Pins · GPIO9 beim Reset HIGH".
+6. GPIO information note card must read "GPIO8: Onboard-LED bleibt frei · GPIO9: BOOT-Taster".
+7. Keep the USB note, but remove the old italic footer and instead provide two clean small but readable footer lines:
+"Versorgung: USB und externe Versorgung laut Artikel nie gleichzeitig anschließen."
+"Beispiel für dieses Board, kein DevKitM-1-Plan. 3,3-V-Einspeisung noch prüfen; IMU-Interrupt / BL-PWM nicht eingeplant."
+Keep the title and subtitle and all other rows EXACT:
+GPIO4 Display SCLK; GPIO3 Augen B (beide); GPIO1 Augen G (beide); GPIO0 Augen R (beide); GPIO5 Display DC; GPIO6 Display MOSI / SDA; GPIO7 Augen W (beide); GPIO9 IMU SCL *; GPIO10 Display RST; GPIO20 UART RX ← Hauptcontroller TX; GPIO21 UART TX → Hauptcontroller RX; GND gemeinsame Masse.
+This is based on newly supplied product details: onboard blue LED at GPIO8, so do not put the IMU on GPIO8. Native USB occupies GPIO18/19 internally. Four PWM signals total. CS is physically tied to GND, never to GPIO7. Do not add new wires or change any GPIO numbers or board photo details. Technical precision and readable full text are essential.

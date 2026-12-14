@@ -1,0 +1,1018 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2800 1980" width="2800" height="1980">
+
+<defs>
+  <pattern id="edaGrid" width="40" height="40" patternUnits="userSpaceOnUse">
+    <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#EEF2F7" stroke-width="1"/>
+  </pattern>
+</defs>
+
+<rect x="0" y="0" width="2800" height="1980" fill="#FFFFFF" stroke="none" stroke-width="1.5"/>
+<rect x="48" y="48" width="2704" height="1884" fill="url(#edaGrid)" stroke="none" stroke-width="1.5"/>
+<rect x="24" y="24" width="2752" height="1932" fill="none" stroke="#334155" stroke-width="2.2"/>
+<rect x="48" y="48" width="2704" height="1884" fill="none" stroke="#334155" stroke-width="1.4"/>
+<text x="217.0" y="41" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="13" font-weight="700" fill="#475569" text-anchor="middle">1</text>
+<text x="217.0" y="1949" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="13" font-weight="700" fill="#475569" text-anchor="middle">1</text>
+<line x1="386.0" y1="24" x2="386.0" y2="48" stroke="#334155" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="386.0" y1="1932" x2="386.0" y2="1956" stroke="#334155" stroke-width="1.2" stroke-linecap="round"/>
+<text x="555.0" y="41" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="13" font-weight="700" fill="#475569" text-anchor="middle">2</text>
+<text x="555.0" y="1949" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="13" font-weight="700" fill="#475569" text-anchor="middle">2</text>
+<line x1="724.0" y1="24" x2="724.0" y2="48" stroke="#334155" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="724.0" y1="1932" x2="724.0" y2="1956" stroke="#334155" stroke-width="1.2" stroke-linecap="round"/>
+<text x="893.0" y="41" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="13" font-weight="700" fill="#475569" text-anchor="middle">3</text>
+<text x="893.0" y="1949" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="13" font-weight="700" fill="#475569" text-anchor="middle">3</text>
+<line x1="1062.0" y1="24" x2="1062.0" y2="48" stroke="#334155" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="1062.0" y1="1932" x2="1062.0" y2="1956" stroke="#334155" stroke-width="1.2" stroke-linecap="round"/>
+<text x="1231.0" y="41" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="13" font-weight="700" fill="#475569" text-anchor="middle">4</text>
+<text x="1231.0" y="1949" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="13" font-weight="700" fill="#475569" text-anchor="middle">4</text>
+<line x1="1400.0" y1="24" x2="1400.0" y2="48" stroke="#334155" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="1400.0" y1="1932" x2="1400.0" y2="1956" stroke="#334155" stroke-width="1.2" stroke-linecap="round"/>
+<text x="1569.0" y="41" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="13" font-weight="700" fill="#475569" text-anchor="middle">5</text>
+<text x="1569.0" y="1949" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="13" font-weight="700" fill="#475569" text-anchor="middle">5</text>
+<line x1="1738.0" y1="24" x2="1738.0" y2="48" stroke="#334155" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="1738.0" y1="1932" x2="1738.0" y2="1956" stroke="#334155" stroke-width="1.2" stroke-linecap="round"/>
+<text x="1907.0" y="41" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="13" font-weight="700" fill="#475569" text-anchor="middle">6</text>
+<text x="1907.0" y="1949" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="13" font-weight="700" fill="#475569" text-anchor="middle">6</text>
+<line x1="2076.0" y1="24" x2="2076.0" y2="48" stroke="#334155" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="2076.0" y1="1932" x2="2076.0" y2="1956" stroke="#334155" stroke-width="1.2" stroke-linecap="round"/>
+<text x="2245.0" y="41" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="13" font-weight="700" fill="#475569" text-anchor="middle">7</text>
+<text x="2245.0" y="1949" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="13" font-weight="700" fill="#475569" text-anchor="middle">7</text>
+<line x1="2414.0" y1="24" x2="2414.0" y2="48" stroke="#334155" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="2414.0" y1="1932" x2="2414.0" y2="1956" stroke="#334155" stroke-width="1.2" stroke-linecap="round"/>
+<text x="2583.0" y="41" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="13" font-weight="700" fill="#475569" text-anchor="middle">8</text>
+<text x="2583.0" y="1949" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="13" font-weight="700" fill="#475569" text-anchor="middle">8</text>
+<text x="36" y="210.0" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="13" font-weight="700" fill="#475569" text-anchor="middle">A</text>
+<text x="2764" y="210.0" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="13" font-weight="700" fill="#475569" text-anchor="middle">A</text>
+<line x1="24" y1="362.0" x2="48" y2="362.0" stroke="#334155" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="2752" y1="362.0" x2="2776" y2="362.0" stroke="#334155" stroke-width="1.2" stroke-linecap="round"/>
+<text x="36" y="524.0" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="13" font-weight="700" fill="#475569" text-anchor="middle">B</text>
+<text x="2764" y="524.0" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="13" font-weight="700" fill="#475569" text-anchor="middle">B</text>
+<line x1="24" y1="676.0" x2="48" y2="676.0" stroke="#334155" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="2752" y1="676.0" x2="2776" y2="676.0" stroke="#334155" stroke-width="1.2" stroke-linecap="round"/>
+<text x="36" y="838.0" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="13" font-weight="700" fill="#475569" text-anchor="middle">C</text>
+<text x="2764" y="838.0" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="13" font-weight="700" fill="#475569" text-anchor="middle">C</text>
+<line x1="24" y1="990.0" x2="48" y2="990.0" stroke="#334155" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="2752" y1="990.0" x2="2776" y2="990.0" stroke="#334155" stroke-width="1.2" stroke-linecap="round"/>
+<text x="36" y="1152.0" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="13" font-weight="700" fill="#475569" text-anchor="middle">D</text>
+<text x="2764" y="1152.0" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="13" font-weight="700" fill="#475569" text-anchor="middle">D</text>
+<line x1="24" y1="1304.0" x2="48" y2="1304.0" stroke="#334155" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="2752" y1="1304.0" x2="2776" y2="1304.0" stroke="#334155" stroke-width="1.2" stroke-linecap="round"/>
+<text x="36" y="1466.0" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="13" font-weight="700" fill="#475569" text-anchor="middle">E</text>
+<text x="2764" y="1466.0" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="13" font-weight="700" fill="#475569" text-anchor="middle">E</text>
+<line x1="24" y1="1618.0" x2="48" y2="1618.0" stroke="#334155" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="2752" y1="1618.0" x2="2776" y2="1618.0" stroke="#334155" stroke-width="1.2" stroke-linecap="round"/>
+<text x="36" y="1780.0" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="13" font-weight="700" fill="#475569" text-anchor="middle">F</text>
+<text x="2764" y="1780.0" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="13" font-weight="700" fill="#475569" text-anchor="middle">F</text>
+<g id="grp-mcu" data-group="mcu">
+<text x="1080" y="124" font-family="'Segoe UI', Arial, sans-serif" font-size="16" font-weight="800" fill="#334155" text-anchor="start">2. MCU (BARE MODULE)</text>
+<line x1="1080" y1="130" x2="1360" y2="130" stroke="#CBD5E1" stroke-width="1.5" stroke-linecap="round"/>
+<g data-group="mcu" data-item="c_esp32" class="checkable">
+<rect x="1080" y="150" width="420" height="920" fill="#FFFDF0" stroke="#840000" stroke-width="2.6" rx="3"/>
+<text x="1092" y="144" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="16" font-weight="800" fill="#840000" text-anchor="start">U1</text>
+<text x="1488" y="144" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="14.5" font-weight="800" fill="#0F172A" text-anchor="end">ESP32-S3-WROOM-1/1U-N16R8</text>
+<rect x="1200" y="176" width="180" height="42" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1" rx="4"/>
+<text x="1290.0" y="194" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="11.5" font-weight="700" fill="#475569" text-anchor="middle">16 MB Flash / 8 MB PSRAM</text>
+<text x="1290.0" y="210" font-family="'Segoe UI', Arial, sans-serif" font-size="10.5" font-weight="400" fill="#64748B" text-anchor="middle">3.3 V logic · Antenna top</text>
+<rect x="1102" y="962" width="376" height="88" fill="#FEF2F2" stroke="#FCA5A5" stroke-width="1.2" rx="4"/>
+<text x="1290.0" y="984" font-family="'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="800" fill="#C81E1E" text-anchor="middle">DO NOT CONNECT / RESTRICTED PINS:</text>
+<text x="1290.0" y="1005" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="11" font-weight="700" fill="#C81E1E" text-anchor="middle">P28-30 (GPIO35-37): Octal PSRAM — DO NOT SOLDER!</text>
+<text x="1290.0" y="1024" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="10.5" font-weight="400" fill="#475569" text-anchor="middle">P15(IO3), P16(IO46), P26(IO45), P27(IO0): Boot free</text>
+<text x="1290.0" y="1042" font-family="'Segoe UI', Arial, sans-serif" font-size="10.5" font-weight="400" fill="#64748B" text-anchor="middle">Auto-reset via Native USB (no buttons needed)</text>
+</g>
+<g data-group="power" data-item="w_helm_3v3" class="checkable">
+<line x1="1030" y1="210" x2="1080" y2="210" stroke="transparent" stroke-width="16" stroke-linecap="round"/>
+<line x1="1030" y1="210" x2="1080" y2="210" stroke="#C81E1E" stroke-width="2.4" stroke-linecap="round"/>
+<text x="1070" y="204" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="11.5" font-weight="700" fill="#840000" text-anchor="end">P2</text>
+<text x="1092" y="214.5" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="12.5" font-weight="800" fill="#0F172A" text-anchor="start">3V3</text>
+</g>
+<g data-group="power" data-item="c_en_rc" class="checkable">
+<line x1="1030" y1="310" x2="1080" y2="310" stroke="transparent" stroke-width="16" stroke-linecap="round"/>
+<line x1="1030" y1="310" x2="1080" y2="310" stroke="#0F172A" stroke-width="2.4" stroke-linecap="round"/>
+<text x="1070" y="304" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="11.5" font-weight="700" fill="#840000" text-anchor="end">P3</text>
+<text x="1092" y="314.5" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="12.5" font-weight="800" fill="#0F172A" text-anchor="start">EN</text>
+</g>
+<g data-group="power" data-item="w_helm_gnd" class="checkable">
+<line x1="1030" y1="410" x2="1080" y2="410" stroke="transparent" stroke-width="16" stroke-linecap="round"/>
+<line x1="1030" y1="410" x2="1080" y2="410" stroke="#1E293B" stroke-width="2.4" stroke-linecap="round"/>
+<text x="1070" y="404" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="11.5" font-weight="700" fill="#840000" text-anchor="end">P1,40,41</text>
+<text x="1092" y="414.5" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="12.5" font-weight="800" fill="#0F172A" text-anchor="start">GND (incl. EPAD)</text>
+</g>
+<g data-group="eyes" data-item="w_eye_r" class="checkable">
+<line x1="1030" y1="515" x2="1080" y2="515" stroke="transparent" stroke-width="16" stroke-linecap="round"/>
+<line x1="1030" y1="515" x2="1080" y2="515" stroke="#DC2626" stroke-width="2.4" stroke-linecap="round"/>
+<text x="1070" y="509" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="11.5" font-weight="700" fill="#840000" text-anchor="end">P4</text>
+<text x="1092" y="519.5" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="12.5" font-weight="800" fill="#0F172A" text-anchor="start">GPIO4</text>
+<line x1="1030" y1="515" x2="960" y2="515" stroke="transparent" stroke-width="16" stroke-linecap="round"/>
+<line x1="1030" y1="515" x2="960" y2="515" stroke="#DC2626" stroke-width="2.4" stroke-linecap="round"/>
+<polygon points="960,515 948,502.0 874,502.0 874,528.0 948,528.0" fill="#FEE2E2" stroke="#DC2626" stroke-width="2"/>
+<text x="909.0" y="519.5" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="12.5" font-weight="800" fill="#DC2626" text-anchor="middle">EYE_R</text>
+</g>
+<g data-group="eyes" data-item="w_eye_g" class="checkable">
+<line x1="1030" y1="565" x2="1080" y2="565" stroke="transparent" stroke-width="16" stroke-linecap="round"/>
+<line x1="1030" y1="565" x2="1080" y2="565" stroke="#16A34A" stroke-width="2.4" stroke-linecap="round"/>
+<text x="1070" y="559" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="11.5" font-weight="700" fill="#840000" text-anchor="end">P5</text>
+<text x="1092" y="569.5" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="12.5" font-weight="800" fill="#0F172A" text-anchor="start">GPIO5</text>
+<line x1="1030" y1="565" x2="960" y2="565" stroke="transparent" stroke-width="16" stroke-linecap="round"/>
+<line x1="1030" y1="565" x2="960" y2="565" stroke="#16A34A" stroke-width="2.4" stroke-linecap="round"/>
+<polygon points="960,565 948,552.0 874,552.0 874,578.0 948,578.0" fill="#DCFCE7" stroke="#16A34A" stroke-width="2"/>
+<text x="909.0" y="569.5" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="12.5" font-weight="800" fill="#15803D" text-anchor="middle">EYE_G</text>
+</g>
+<g data-group="eyes" data-item="w_eye_b" class="checkable">
+<line x1="1030" y1="615" x2="1080" y2="615" stroke="transparent" stroke-width="16" stroke-linecap="round"/>
+<line x1="1030" y1="615" x2="1080" y2="615" stroke="#2563EB" stroke-width="2.4" stroke-linecap="round"/>
+<text x="1070" y="609" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="11.5" font-weight="700" fill="#840000" text-anchor="end">P6</text>
+<text x="1092" y="619.5" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="12.5" font-weight="800" fill="#0F172A" text-anchor="start">GPIO6</text>
+<line x1="1030" y1="615" x2="960" y2="615" stroke="transparent" stroke-width="16" stroke-linecap="round"/>
+<line x1="1030" y1="615" x2="960" y2="615" stroke="#2563EB" stroke-width="2.4" stroke-linecap="round"/>
+<polygon points="960,615 948,602.0 874,602.0 874,628.0 948,628.0" fill="#DBEAFE" stroke="#2563EB" stroke-width="2"/>
+<text x="909.0" y="619.5" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="12.5" font-weight="800" fill="#1D4ED8" text-anchor="middle">EYE_B</text>
+</g>
+<g data-group="eyes" data-item="w_eye_w" class="checkable">
+<line x1="1030" y1="665" x2="1080" y2="665" stroke="transparent" stroke-width="16" stroke-linecap="round"/>
+<line x1="1030" y1="665" x2="1080" y2="665" stroke="#475569" stroke-width="3.4" stroke-linecap="round"/>
+<line x1="1030" y1="665" x2="1080" y2="665" stroke="#F8FAFC" stroke-width="1.5" stroke-linecap="round"/>
+<text x="1070" y="659" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="11.5" font-weight="700" fill="#840000" text-anchor="end">P7</text>
+<text x="1092" y="669.5" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="12.5" font-weight="800" fill="#0F172A" text-anchor="start">GPIO7</text>
+<line x1="1030" y1="665" x2="960" y2="665" stroke="transparent" stroke-width="16" stroke-linecap="round"/>
+<line x1="1030" y1="665" x2="960" y2="665" stroke="#475569" stroke-width="3.4" stroke-linecap="round"/>
+<line x1="1030" y1="665" x2="960" y2="665" stroke="#F8FAFC" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="960,665 948,652.0 874,652.0 874,678.0 948,678.0" fill="#F8FAFC" stroke="#475569" stroke-width="2"/>
+<text x="909.0" y="669.5" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="12.5" font-weight="800" fill="#334155" text-anchor="middle">EYE_W</text>
+</g>
+<g data-group="usb" data-item="w_usb_dm" class="checkable">
+<line x1="1030" y1="810" x2="1080" y2="810" stroke="transparent" stroke-width="16" stroke-linecap="round"/>
+<line x1="1030" y1="810" x2="1080" y2="810" stroke="#475569" stroke-width="3.4" stroke-linecap="round"/>
+<line x1="1030" y1="810" x2="1080" y2="810" stroke="#F8FAFC" stroke-width="1.5" stroke-linecap="round"/>
+<text x="1070" y="804" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="11.5" font-weight="700" fill="#840000" text-anchor="end">P13</text>
+<text x="1092" y="814.5" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="12.5" font-weight="800" fill="#0F172A" text-anchor="start">GPIO19</text>
+</g>
+<g data-group="usb" data-item="w_usb_dp" class="checkable">
+<line x1="1030" y1="880" x2="1080" y2="880" stroke="transparent" stroke-width="16" stroke-linecap="round"/>
+<line x1="1030" y1="880" x2="1080" y2="880" stroke="#16A34A" stroke-width="2.4" stroke-linecap="round"/>
+<text x="1070" y="874" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="11.5" font-weight="700" fill="#840000" text-anchor="end">P14</text>
+<text x="1092" y="884.5" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="12.5" font-weight="800" fill="#0F172A" text-anchor="start">GPIO20</text>
+</g>
+<g data-group="power" data-item="w_helm_tx" class="checkable">
+<line x1="1500" y1="210" x2="1550" y2="210" stroke="transparent" stroke-width="16" stroke-linecap="round"/>
+<line x1="1500" y1="210" x2="1550" y2="210" stroke="#16A34A" stroke-width="2.4" stroke-linecap="round"/>
+<text x="1510" y="204" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="11.5" font-weight="700" fill="#840000" text-anchor="start">P10</text>
+<text x="1488" y="214.5" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="12.5" font-weight="800" fill="#0F172A" text-anchor="end">GPIO17</text>
+<line x1="1550" y1="210" x2="1620" y2="210" stroke="transparent" stroke-width="16" stroke-linecap="round"/>
+<line x1="1550" y1="210" x2="1620" y2="210" stroke="#16A34A" stroke-width="2.4" stroke-linecap="round"/>
+<polygon points="1620,210 1632,197.0 1710.5,197.0 1710.5,223.0 1632,223.0" fill="#DCFCE7" stroke="#16A34A" stroke-width="2"/>
+<text x="1673.25" y="214.5" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="12.5" font-weight="800" fill="#15803D" text-anchor="middle">UART_TX</text>
+</g>
+<g data-group="power" data-item="w_helm_rx" class="checkable">
+<line x1="1500" y1="265" x2="1550" y2="265" stroke="transparent" stroke-width="16" stroke-linecap="round"/>
+<line x1="1500" y1="265" x2="1550" y2="265" stroke="#475569" stroke-width="3.4" stroke-linecap="round"/>
+<line x1="1500" y1="265" x2="1550" y2="265" stroke="#F8FAFC" stroke-width="1.5" stroke-linecap="round"/>
+<text x="1510" y="259" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="11.5" font-weight="700" fill="#840000" text-anchor="start">P11</text>
+<text x="1488" y="269.5" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="12.5" font-weight="800" fill="#0F172A" text-anchor="end">GPIO18</text>
+<line x1="1550" y1="265" x2="1620" y2="265" stroke="transparent" stroke-width="16" stroke-linecap="round"/>
+<line x1="1550" y1="265" x2="1620" y2="265" stroke="#475569" stroke-width="3.4" stroke-linecap="round"/>
+<line x1="1550" y1="265" x2="1620" y2="265" stroke="#F8FAFC" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="1620,265 1632,252.0 1710.5,252.0 1710.5,278.0 1632,278.0" fill="#F8FAFC" stroke="#475569" stroke-width="2"/>
+<text x="1673.25" y="269.5" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="12.5" font-weight="800" fill="#334155" text-anchor="middle">UART_RX</text>
+</g>
+<g data-group="imu" data-item="w_imu_sda" class="checkable">
+<line x1="1500" y1="400" x2="1550" y2="400" stroke="transparent" stroke-width="16" stroke-linecap="round"/>
+<line x1="1500" y1="400" x2="1550" y2="400" stroke="#2563EB" stroke-width="2.4" stroke-linecap="round"/>
+<text x="1510" y="394" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="11.5" font-weight="700" fill="#840000" text-anchor="start">P12</text>
+<text x="1488" y="404.5" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="12.5" font-weight="800" fill="#0F172A" text-anchor="end">GPIO8</text>
+</g>
+<g data-group="imu" data-item="w_imu_scl" class="checkable">
+<line x1="1500" y1="460" x2="1550" y2="460" stroke="transparent" stroke-width="16" stroke-linecap="round"/>
+<line x1="1500" y1="460" x2="1550" y2="460" stroke="#A16207" stroke-width="3.4" stroke-linecap="round"/>
+<line x1="1500" y1="460" x2="1550" y2="460" stroke="#FACC15" stroke-width="1.5" stroke-linecap="round"/>
+<text x="1510" y="454" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="11.5" font-weight="700" fill="#840000" text-anchor="start">P17</text>
+<text x="1488" y="464.5" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="12.5" font-weight="800" fill="#0F172A" text-anchor="end">GPIO9</text>
+</g>
+<g data-group="display" data-item="w_disp_sda" class="checkable">
+<line x1="1500" y1="660" x2="1550" y2="660" stroke="transparent" stroke-width="16" stroke-linecap="round"/>
+<line x1="1500" y1="660" x2="1550" y2="660" stroke="#16A34A" stroke-width="2.4" stroke-linecap="round"/>
+<text x="1510" y="654" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="11.5" font-weight="700" fill="#840000" text-anchor="start">P19</text>
+<text x="1488" y="664.5" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="12.5" font-weight="800" fill="#0F172A" text-anchor="end">GPIO11</text>
+</g>
+<g data-group="display" data-item="w_disp_scl" class="checkable">
+<line x1="1500" y1="720" x2="1550" y2="720" stroke="transparent" stroke-width="16" stroke-linecap="round"/>
+<line x1="1500" y1="720" x2="1550" y2="720" stroke="#475569" stroke-width="3.4" stroke-linecap="round"/>
+<line x1="1500" y1="720" x2="1550" y2="720" stroke="#F8FAFC" stroke-width="1.5" stroke-linecap="round"/>
+<text x="1510" y="714" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="11.5" font-weight="700" fill="#840000" text-anchor="start">P20</text>
+<text x="1488" y="724.5" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="12.5" font-weight="800" fill="#0F172A" text-anchor="end">GPIO12</text>
+</g>
+<g data-group="display" data-item="w_disp_dc" class="checkable">
+<line x1="1500" y1="780" x2="1550" y2="780" stroke="transparent" stroke-width="16" stroke-linecap="round"/>
+<line x1="1500" y1="780" x2="1550" y2="780" stroke="#0284C7" stroke-width="3.4" stroke-linecap="round"/>
+<line x1="1500" y1="780" x2="1550" y2="780" stroke="#38BDF8" stroke-width="1.5" stroke-linecap="round"/>
+<text x="1510" y="774" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="11.5" font-weight="700" fill="#840000" text-anchor="start">P21</text>
+<text x="1488" y="784.5" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="12.5" font-weight="800" fill="#0F172A" text-anchor="end">GPIO13</text>
+</g>
+<g data-group="display" data-item="w_disp_res" class="checkable">
+<line x1="1500" y1="840" x2="1550" y2="840" stroke="transparent" stroke-width="16" stroke-linecap="round"/>
+<line x1="1500" y1="840" x2="1550" y2="840" stroke="#A16207" stroke-width="3.4" stroke-linecap="round"/>
+<line x1="1500" y1="840" x2="1550" y2="840" stroke="#FACC15" stroke-width="1.5" stroke-linecap="round"/>
+<text x="1510" y="834" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="11.5" font-weight="700" fill="#840000" text-anchor="start">P22</text>
+<text x="1488" y="844.5" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="12.5" font-weight="800" fill="#0F172A" text-anchor="end">GPIO14</text>
+</g>
+<g data-group="display" data-item="w_disp_blk" class="checkable">
+<line x1="1500" y1="900" x2="1550" y2="900" stroke="transparent" stroke-width="16" stroke-linecap="round"/>
+<line x1="1500" y1="900" x2="1550" y2="900" stroke="#475569" stroke-width="3.4" stroke-linecap="round"/>
+<line x1="1500" y1="900" x2="1550" y2="900" stroke="#F8FAFC" stroke-width="1.5" stroke-linecap="round"/>
+<text x="1510" y="894" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="11.5" font-weight="700" fill="#840000" text-anchor="start">P23</text>
+<text x="1488" y="904.5" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="12.5" font-weight="800" fill="#0F172A" text-anchor="end">GPIO21</text>
+</g>
+</g>
+<g id="grp-power" data-group="power">
+<text x="96" y="124" font-family="'Segoe UI', Arial, sans-serif" font-size="16" font-weight="800" fill="#334155" text-anchor="start">1. HINGE (J1), DECOUPLING &amp; RESET RC (DIRECTLY AT PADS 1–3)</text>
+<line x1="96" y1="130" x2="376" y2="130" stroke="#CBD5E1" stroke-width="1.5" stroke-linecap="round"/>
+<g data-group="power" data-item="c_helm_conn" class="checkable">
+<rect x="120" y="170" width="190" height="320" fill="#FFFDF0" stroke="#840000" stroke-width="2.4" rx="3"/>
+<text x="128" y="162" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="15" font-weight="800" fill="#840000" text-anchor="start">J1</text>
+<text x="310" y="162" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="13" font-weight="800" fill="#0F172A" text-anchor="end">J_HELM (4-Pin)</text>
+<text x="215.0" y="512" font-family="'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="700" fill="#C81E1E" text-anchor="middle">In helmet: 3.3 V Buck Regulator (&gt;= 800 mA)</text>
+<text x="215.0" y="530" font-family="'Segoe UI', Arial, sans-serif" font-size="11" font-weight="400" fill="#475569" text-anchor="middle">+ Main controller (no regulator in mask!)</text>
+</g>
+<g data-group="power" data-item="w_helm_3v3" class="checkable">
+<text x="298" y="214" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="12.5" font-weight="800" fill="#C81E1E" text-anchor="end">1  +3.3 V</text>
+<line x1="310" y1="210" x2="1030" y2="210" stroke="transparent" stroke-width="16" stroke-linecap="round"/>
+<line x1="310" y1="210" x2="1030" y2="210" stroke="#C81E1E" stroke-width="2.8" stroke-linecap="round"/>
+<line x1="334" y1="210" x2="334" y2="194" stroke="#C81E1E" stroke-width="2.6" stroke-linecap="round"/>
+<line x1="319" y1="194" x2="349" y2="194" stroke="#C81E1E" stroke-width="3.2" stroke-linecap="round"/>
+<text x="334" y="188" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="12.5" font-weight="800" fill="#C81E1E" text-anchor="middle">+3.3V</text>
+<text x="372" y="200" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="12.5" font-weight="700" fill="#C81E1E" text-anchor="start">+3.3V (Red, AWG22-24)</text>
+</g>
+<g data-group="power" data-item="w_helm_gnd" class="checkable">
+<text x="298" y="414" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="12.5" font-weight="800" fill="#1E293B" text-anchor="end">2  GND</text>
+<line x1="310" y1="410" x2="1030" y2="410" stroke="transparent" stroke-width="16" stroke-linecap="round"/>
+<line x1="310" y1="410" x2="1030" y2="410" stroke="#1E293B" stroke-width="2.6" stroke-linecap="round"/>
+<text x="345" y="400" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="12.5" font-weight="700" fill="#1E293B" text-anchor="start">GND (Blk, AWG22-24)</text>
+<line x1="334" y1="410" x2="334" y2="422" stroke="#1E293B" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="319" y1="422" x2="349" y2="422" stroke="#1E293B" stroke-width="2.8" stroke-linecap="round"/>
+<line x1="324" y1="428" x2="344" y2="428" stroke="#1E293B" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="329.5" y1="434" x2="338.5" y2="434" stroke="#1E293B" stroke-width="2.2" stroke-linecap="round"/>
+</g>
+<g data-group="power" data-item="w_helm_tx" class="checkable">
+<text x="298" y="276" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="12" font-weight="700" fill="#15803D" text-anchor="end">3  UART_TX (Green)</text>
+<line x1="310" y1="272" x2="358" y2="272" stroke="transparent" stroke-width="16" stroke-linecap="round"/>
+<line x1="310" y1="272" x2="358" y2="272" stroke="#16A34A" stroke-width="2.4" stroke-linecap="round"/>
+<polygon points="358,272 370,259.0 448.5,259.0 448.5,285.0 370,285.0" fill="#DCFCE7" stroke="#16A34A" stroke-width="2"/>
+<text x="411.25" y="276.5" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="12.5" font-weight="800" fill="#15803D" text-anchor="middle">UART_TX</text>
+</g>
+<g data-group="power" data-item="w_helm_rx" class="checkable">
+<text x="298" y="344" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="12" font-weight="700" fill="#334155" text-anchor="end">4  UART_RX (White)</text>
+<line x1="310" y1="340" x2="358" y2="340" stroke="transparent" stroke-width="16" stroke-linecap="round"/>
+<line x1="310" y1="340" x2="358" y2="340" stroke="#475569" stroke-width="3.4" stroke-linecap="round"/>
+<line x1="310" y1="340" x2="358" y2="340" stroke="#F8FAFC" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="358,340 370,327.0 448.5,327.0 448.5,353.0 370,353.0" fill="#F8FAFC" stroke="#475569" stroke-width="2"/>
+<text x="411.25" y="344.5" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="12.5" font-weight="800" fill="#334155" text-anchor="middle">UART_RX</text>
+</g>
+<g data-group="power" data-item="c_en_rc" class="checkable">
+<line x1="740" y1="310" x2="1030" y2="310" stroke="transparent" stroke-width="16" stroke-linecap="round"/>
+<line x1="740" y1="310" x2="1030" y2="310" stroke="#004B8D" stroke-width="2.4" stroke-linecap="round"/>
+<text x="920" y="300" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="12.5" font-weight="700" fill="#004B8D" text-anchor="start">EN (P3)</text>
+</g>
+<g data-group="power" data-item="c_decouple" class="checkable">
+<circle cx="530" cy="210" r="4.2" fill="#C81E1E" stroke="none" stroke-width="1.5"/>
+<circle cx="530" cy="410" r="4.2" fill="#1E293B" stroke="none" stroke-width="1.5"/>
+<line x1="530" y1="210" x2="530" y2="280" stroke="transparent" stroke-width="16" stroke-linecap="round"/>
+<line x1="530" y1="210" x2="530" y2="280" stroke="#840000" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="530" y1="280" x2="530" y2="305" stroke="#840000" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="516" y1="305" x2="544" y2="305" stroke="#840000" stroke-width="2.8" stroke-linecap="round"/>
+<text x="514" y="301" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="13" font-weight="800" fill="#C81E1E" text-anchor="end">+</text>
+<path d="M 516 317 Q 530 311 544 317" fill="none" stroke="#840000" stroke-width="2.6"/>
+<line x1="530" y1="315" x2="530" y2="340" stroke="#840000" stroke-width="2.2" stroke-linecap="round"/>
+<text x="548" y="304" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="12.5" font-weight="800" fill="#840000" text-anchor="start">C1</text>
+<text x="548" y="321" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="13" font-weight="800" fill="#0F172A" text-anchor="start">10 µF</text>
+<text x="548" y="336" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="11" font-weight="600" fill="#475569" text-anchor="start">&gt;=6,3V P2↔P1</text>
+<line x1="530" y1="340" x2="530" y2="410" stroke="transparent" stroke-width="16" stroke-linecap="round"/>
+<line x1="530" y1="340" x2="530" y2="410" stroke="#840000" stroke-width="2.2" stroke-linecap="round"/>
+<circle cx="645" cy="210" r="4.2" fill="#C81E1E" stroke="none" stroke-width="1.5"/>
+<circle cx="645" cy="410" r="4.2" fill="#1E293B" stroke="none" stroke-width="1.5"/>
+<line x1="645" y1="210" x2="645" y2="280" stroke="transparent" stroke-width="16" stroke-linecap="round"/>
+<line x1="645" y1="210" x2="645" y2="280" stroke="#840000" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="645" y1="280" x2="645" y2="305" stroke="#840000" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="631" y1="305" x2="659" y2="305" stroke="#840000" stroke-width="2.8" stroke-linecap="round"/>
+<line x1="631" y1="315" x2="659" y2="315" stroke="#840000" stroke-width="2.8" stroke-linecap="round"/>
+<line x1="645" y1="315" x2="645" y2="340" stroke="#840000" stroke-width="2.2" stroke-linecap="round"/>
+<text x="663" y="304" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="12.5" font-weight="800" fill="#840000" text-anchor="start">C2</text>
+<text x="663" y="321" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="13" font-weight="800" fill="#0F172A" text-anchor="start">100 nF</text>
+<text x="663" y="336" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="11" font-weight="600" fill="#475569" text-anchor="start">P2↔P1</text>
+<line x1="645" y1="340" x2="645" y2="410" stroke="transparent" stroke-width="16" stroke-linecap="round"/>
+<line x1="645" y1="340" x2="645" y2="410" stroke="#840000" stroke-width="2.2" stroke-linecap="round"/>
+</g>
+<g data-group="power" data-item="c_en_rc" class="checkable">
+<circle cx="785" cy="210" r="4.2" fill="#C81E1E" stroke="none" stroke-width="1.5"/>
+<circle cx="785" cy="310" r="4.2" fill="#004B8D" stroke="none" stroke-width="1.5"/>
+<circle cx="785" cy="410" r="4.2" fill="#1E293B" stroke="none" stroke-width="1.5"/>
+<line x1="785" y1="224" x2="785" y2="238" stroke="#840000" stroke-width="2.2" stroke-linecap="round"/>
+<rect x="775" y="238" width="20" height="44" fill="#FFFDF0" stroke="#840000" stroke-width="2.2" rx="2"/>
+<line x1="785" y1="282" x2="785" y2="296" stroke="#840000" stroke-width="2.2" stroke-linecap="round"/>
+<text x="801" y="254" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="12.5" font-weight="800" fill="#840000" text-anchor="start">R1</text>
+<text x="801" y="271" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="13" font-weight="800" fill="#0F172A" text-anchor="start">10 kΩ</text>
+<text x="801" y="286" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="11" font-weight="600" fill="#475569" text-anchor="start">P2↔P3</text>
+<line x1="785" y1="210" x2="785" y2="224" stroke="transparent" stroke-width="16" stroke-linecap="round"/>
+<line x1="785" y1="210" x2="785" y2="224" stroke="#840000" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="785" y1="296" x2="785" y2="310" stroke="transparent" stroke-width="16" stroke-linecap="round"/>
+<line x1="785" y1="296" x2="785" y2="310" stroke="#840000" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="785" y1="330" x2="785" y2="355" stroke="#840000" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="771" y1="355" x2="799" y2="355" stroke="#840000" stroke-width="2.8" stroke-linecap="round"/>
+<line x1="771" y1="365" x2="799" y2="365" stroke="#840000" stroke-width="2.8" stroke-linecap="round"/>
+<line x1="785" y1="365" x2="785" y2="390" stroke="#840000" stroke-width="2.2" stroke-linecap="round"/>
+<text x="803" y="354" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="12.5" font-weight="800" fill="#840000" text-anchor="start">C3</text>
+<text x="803" y="371" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="13" font-weight="800" fill="#0F172A" text-anchor="start">1 µF</text>
+<text x="803" y="386" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="11" font-weight="600" fill="#475569" text-anchor="start">P3↔P1</text>
+<line x1="785" y1="310" x2="785" y2="330" stroke="transparent" stroke-width="16" stroke-linecap="round"/>
+<line x1="785" y1="310" x2="785" y2="330" stroke="#840000" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="785" y1="390" x2="785" y2="410" stroke="transparent" stroke-width="16" stroke-linecap="round"/>
+<line x1="785" y1="390" x2="785" y2="410" stroke="#840000" stroke-width="2.2" stroke-linecap="round"/>
+</g>
+</g>
+<g id="grp-usb" data-group="usb">
+<text x="96" y="710" font-family="'Segoe UI', Arial, sans-serif" font-size="16" font-weight="800" fill="#334155" text-anchor="start">3. NATIVE USB SERVICE PORT (J2 · AUTO-RESET UPLOAD)</text>
+<line x1="96" y1="716" x2="376" y2="716" stroke="#CBD5E1" stroke-width="1.5" stroke-linecap="round"/>
+<g data-group="usb" data-item="c_usb_parts" class="checkable">
+<rect x="120" y="745" width="200" height="290" fill="#FFFDF0" stroke="#840000" stroke-width="2.4" rx="3"/>
+<text x="128" y="737" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="15" font-weight="800" fill="#840000" text-anchor="start">J2</text>
+<text x="320" y="737" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="13" font-weight="800" fill="#0F172A" text-anchor="end">J_USB (4-Pin)</text>
+</g>
+<g data-group="usb" data-item="w_usb_gnd" class="checkable">
+<text x="308" y="774" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="12" font-weight="700" fill="#C81E1E" text-anchor="end">1  VBUS +5V</text>
+<line x1="320" y1="770" x2="374" y2="770" stroke="#C81E1E" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="5,4"/>
+<line x1="376" y1="764" x2="388" y2="776" stroke="#DC2626" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="376" y1="776" x2="388" y2="764" stroke="#DC2626" stroke-width="2.2" stroke-linecap="round"/>
+<text x="394" y="774" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="11.5" font-weight="700" fill="#DC2626" text-anchor="start">NC — INSULATE! (NEVER +5V TO U1)</text>
+</g>
+<g data-group="usb" data-item="w_usb_dm" class="checkable">
+<text x="308" y="814" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="12" font-weight="800" fill="#334155" text-anchor="end">2  USB D− (White)</text>
+<line x1="320" y1="810" x2="620" y2="810" stroke="transparent" stroke-width="16" stroke-linecap="round"/>
+<line x1="320" y1="810" x2="620" y2="810" stroke="#475569" stroke-width="3.4" stroke-linecap="round"/>
+<line x1="320" y1="810" x2="620" y2="810" stroke="#F8FAFC" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="620" y1="810" x2="636" y2="810" stroke="#840000" stroke-width="2.2" stroke-linecap="round"/>
+<rect x="636" y="800" width="44" height="20" fill="#FFFDF0" stroke="#840000" stroke-width="2.2" rx="2"/>
+<line x1="680" y1="810" x2="696" y2="810" stroke="#840000" stroke-width="2.2" stroke-linecap="round"/>
+<text x="658" y="782" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="12.5" font-weight="800" fill="#840000" text-anchor="middle">R2</text>
+<text x="658" y="796" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="13" font-weight="800" fill="#0F172A" text-anchor="middle">22 Ω</text>
+<line x1="696" y1="810" x2="1030" y2="810" stroke="transparent" stroke-width="16" stroke-linecap="round"/>
+<line x1="696" y1="810" x2="1030" y2="810" stroke="#475569" stroke-width="3.4" stroke-linecap="round"/>
+<line x1="696" y1="810" x2="1030" y2="810" stroke="#F8FAFC" stroke-width="1.5" stroke-linecap="round"/>
+<text x="800" y="800" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="12.5" font-weight="700" fill="#334155" text-anchor="start">USB_D− (White · near P13)</text>
+</g>
+<g data-group="usb" data-item="w_usb_dp" class="checkable">
+<text x="308" y="884" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="12" font-weight="800" fill="#15803D" text-anchor="end">3  USB D+ (Green)</text>
+<line x1="320" y1="880" x2="620" y2="880" stroke="transparent" stroke-width="16" stroke-linecap="round"/>
+<line x1="320" y1="880" x2="620" y2="880" stroke="#16A34A" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="620" y1="880" x2="636" y2="880" stroke="#840000" stroke-width="2.2" stroke-linecap="round"/>
+<rect x="636" y="870" width="44" height="20" fill="#FFFDF0" stroke="#840000" stroke-width="2.2" rx="2"/>
+<line x1="680" y1="880" x2="696" y2="880" stroke="#840000" stroke-width="2.2" stroke-linecap="round"/>
+<text x="658" y="905" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="12.5" font-weight="800" fill="#840000" text-anchor="middle">R3</text>
+<text x="658" y="920" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="13" font-weight="800" fill="#0F172A" text-anchor="middle">22 Ω</text>
+<line x1="696" y1="880" x2="1030" y2="880" stroke="transparent" stroke-width="16" stroke-linecap="round"/>
+<line x1="696" y1="880" x2="1030" y2="880" stroke="#16A34A" stroke-width="2.4" stroke-linecap="round"/>
+<text x="800" y="870" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="12.5" font-weight="700" fill="#15803D" text-anchor="start">USB_D+ (Green · near P14)</text>
+</g>
+<g data-group="usb" data-item="w_usb_gnd" class="checkable">
+<text x="308" y="969" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="12.5" font-weight="800" fill="#1E293B" text-anchor="end">4  GND</text>
+<line x1="320" y1="965" x2="380" y2="965" stroke="transparent" stroke-width="16" stroke-linecap="round"/>
+<line x1="320" y1="965" x2="380" y2="965" stroke="#1E293B" stroke-width="2.6" stroke-linecap="round"/>
+<line x1="380" y1="965" x2="380" y2="977" stroke="#1E293B" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="365" y1="977" x2="395" y2="977" stroke="#1E293B" stroke-width="2.8" stroke-linecap="round"/>
+<line x1="370" y1="983" x2="390" y2="983" stroke="#1E293B" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="375.5" y1="989" x2="384.5" y2="989" stroke="#1E293B" stroke-width="2.2" stroke-linecap="round"/>
+<text x="380" y="1004" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="12" font-weight="800" fill="#1E293B" text-anchor="middle">GND</text>
+</g>
+</g>
+<g id="grp-imu" data-group="imu">
+<text x="1960" y="124" font-family="'Segoe UI', Arial, sans-serif" font-size="16" font-weight="800" fill="#334155" text-anchor="start">4. IMU SENSOR (I²C · NO EXT. PULL-UPS)</text>
+<line x1="1960" y1="130" x2="2240" y2="130" stroke="#CBD5E1" stroke-width="1.5" stroke-linecap="round"/>
+<g data-group="imu" data-item="c_imu" class="checkable">
+<rect x="2040" y="170" width="320" height="380" fill="#FFFDF0" stroke="#840000" stroke-width="2.4" rx="3"/>
+<text x="2048" y="162" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="15" font-weight="800" fill="#840000" text-anchor="start">U3</text>
+<text x="2360" y="162" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="13" font-weight="800" fill="#0F172A" text-anchor="end">MPU-92.65 (blue, 0x68)</text>
+<text x="2200.0" y="198" font-family="'Segoe UI', Arial, sans-serif" font-size="11" font-weight="700" fill="#047857" text-anchor="middle">On-board pull-ups populated</text>
+<text x="2200.0" y="216" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="10.5" font-weight="400" fill="#475569" text-anchor="middle">Test: pio run -e imu_test_esp32s3</text>
+</g>
+<g data-group="imu" data-item="w_imu_sda" class="checkable">
+<text x="2052" y="404" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="12.5" font-weight="800" fill="#0F172A" text-anchor="start">SDA</text>
+<line x1="1550" y1="400" x2="2040" y2="400" stroke="transparent" stroke-width="16" stroke-linecap="round"/>
+<line x1="1550" y1="400" x2="2040" y2="400" stroke="#2563EB" stroke-width="2.4" stroke-linecap="round"/>
+<text x="1785" y="390" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="12.5" font-weight="700" fill="#2563EB" text-anchor="start">I2C_SDA (P12 -&gt; U3) · Blue</text>
+</g>
+<g data-group="imu" data-item="w_imu_scl" class="checkable">
+<text x="2052" y="464" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="12.5" font-weight="800" fill="#0F172A" text-anchor="start">SCL</text>
+<line x1="1550" y1="460" x2="2040" y2="460" stroke="transparent" stroke-width="16" stroke-linecap="round"/>
+<line x1="1550" y1="460" x2="2040" y2="460" stroke="#A16207" stroke-width="3.4" stroke-linecap="round"/>
+<line x1="1550" y1="460" x2="2040" y2="460" stroke="#FACC15" stroke-width="1.5" stroke-linecap="round"/>
+<text x="1785" y="450" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="12.5" font-weight="700" fill="#A16207" text-anchor="start">I2C_SCL (P17 -&gt; U3) · Yellow</text>
+</g>
+<g data-group="imu" data-item="w_imu_pwr" class="checkable">
+<text x="2348" y="224" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="12" font-weight="800" fill="#C81E1E" text-anchor="end">VCC</text>
+<line x1="2360" y1="220" x2="2430" y2="220" stroke="transparent" stroke-width="16" stroke-linecap="round"/>
+<line x1="2360" y1="220" x2="2430" y2="220" stroke="#C81E1E" stroke-width="2.6" stroke-linecap="round"/>
+<line x1="2430" y1="220" x2="2430" y2="204" stroke="#C81E1E" stroke-width="2.6" stroke-linecap="round"/>
+<line x1="2415" y1="204" x2="2445" y2="204" stroke="#C81E1E" stroke-width="3.2" stroke-linecap="round"/>
+<text x="2430" y="198" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="12.5" font-weight="800" fill="#C81E1E" text-anchor="middle">+3.3V</text>
+<text x="2348" y="334" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="12" font-weight="800" fill="#1E293B" text-anchor="end">GND</text>
+<text x="2348" y="384" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="11.5" font-weight="700" fill="#1E293B" text-anchor="end">AD0 (0x68)</text>
+<line x1="2360" y1="330" x2="2490" y2="330" stroke="transparent" stroke-width="16" stroke-linecap="round"/>
+<line x1="2360" y1="330" x2="2490" y2="330" stroke="#1E293B" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="2360" y1="380" x2="2490" y2="380" stroke="transparent" stroke-width="16" stroke-linecap="round"/>
+<line x1="2360" y1="380" x2="2490" y2="380" stroke="#1E293B" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="2490" y1="330" x2="2490" y2="405" stroke="#1E293B" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="2490" y1="405" x2="2490" y2="417" stroke="#1E293B" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="2475" y1="417" x2="2505" y2="417" stroke="#1E293B" stroke-width="2.8" stroke-linecap="round"/>
+<line x1="2480" y1="423" x2="2500" y2="423" stroke="#1E293B" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="2485.5" y1="429" x2="2494.5" y2="429" stroke="#1E293B" stroke-width="2.2" stroke-linecap="round"/>
+<text x="2490" y="444" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="12" font-weight="800" fill="#1E293B" text-anchor="middle">GND</text>
+</g>
+<g data-group="imu" data-item="w_imu_ncs" class="checkable">
+<text x="2348" y="274" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="12" font-weight="700" fill="#C81E1E" text-anchor="end">NCS (I²C!)</text>
+<line x1="2360" y1="270" x2="2510" y2="270" stroke="transparent" stroke-width="16" stroke-linecap="round"/>
+<line x1="2360" y1="270" x2="2510" y2="270" stroke="#C81E1E" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="2510" y1="270" x2="2510" y2="254" stroke="#C81E1E" stroke-width="2.6" stroke-linecap="round"/>
+<line x1="2495" y1="254" x2="2525" y2="254" stroke="#C81E1E" stroke-width="3.2" stroke-linecap="round"/>
+<text x="2510" y="248" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="12.5" font-weight="800" fill="#C81E1E" text-anchor="middle">+3.3V (NEVER GND!)</text>
+</g>
+<text x="2348" y="454" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="11" font-weight="400" fill="#64748B" text-anchor="end">EDA</text>
+<line x1="2360" y1="450" x2="2394" y2="450" stroke="#64748B" stroke-width="1.8" stroke-linecap="round" stroke-dasharray="4,3"/>
+<line x1="2396" y1="444" x2="2408" y2="456" stroke="#DC2626" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="2396" y1="456" x2="2408" y2="444" stroke="#DC2626" stroke-width="2.2" stroke-linecap="round"/>
+<text x="2414" y="454" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="11.5" font-weight="700" fill="#DC2626" text-anchor="start">NC</text>
+<text x="2348" y="484" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="11" font-weight="400" fill="#64748B" text-anchor="end">ECL</text>
+<line x1="2360" y1="480" x2="2394" y2="480" stroke="#64748B" stroke-width="1.8" stroke-linecap="round" stroke-dasharray="4,3"/>
+<line x1="2396" y1="474" x2="2408" y2="486" stroke="#DC2626" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="2396" y1="486" x2="2408" y2="474" stroke="#DC2626" stroke-width="2.2" stroke-linecap="round"/>
+<text x="2414" y="484" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="11.5" font-weight="700" fill="#DC2626" text-anchor="start">NC</text>
+<text x="2348" y="514" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="11" font-weight="400" fill="#64748B" text-anchor="end">INT</text>
+<line x1="2360" y1="510" x2="2394" y2="510" stroke="#64748B" stroke-width="1.8" stroke-linecap="round" stroke-dasharray="4,3"/>
+<line x1="2396" y1="504" x2="2408" y2="516" stroke="#DC2626" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="2396" y1="516" x2="2408" y2="504" stroke="#DC2626" stroke-width="2.2" stroke-linecap="round"/>
+<text x="2414" y="514" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="11.5" font-weight="700" fill="#DC2626" text-anchor="start">NC</text>
+<text x="2348" y="542" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="11" font-weight="400" fill="#64748B" text-anchor="end">FSYNC</text>
+<line x1="2360" y1="538" x2="2394" y2="538" stroke="#64748B" stroke-width="1.8" stroke-linecap="round" stroke-dasharray="4,3"/>
+<line x1="2396" y1="532" x2="2408" y2="544" stroke="#DC2626" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="2396" y1="544" x2="2408" y2="532" stroke="#DC2626" stroke-width="2.2" stroke-linecap="round"/>
+<text x="2414" y="542" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="11.5" font-weight="700" fill="#DC2626" text-anchor="start">NC</text>
+</g>
+<g id="grp-display" data-group="display">
+<text x="1960" y="594" font-family="'Segoe UI', Arial, sans-serif" font-size="16" font-weight="800" fill="#334155" text-anchor="start">5. HUD DISPLAY (SPI · NO RESISTORS)</text>
+<line x1="1960" y1="600" x2="2240" y2="600" stroke="#CBD5E1" stroke-width="1.5" stroke-linecap="round"/>
+<g data-group="display" data-item="c_display" class="checkable">
+<rect x="2040" y="636" width="320" height="430" fill="#FFFDF0" stroke="#840000" stroke-width="2.4" rx="3"/>
+<text x="2048" y="628" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="15" font-weight="800" fill="#840000" text-anchor="start">U2</text>
+<text x="2360" y="628" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="13" font-weight="800" fill="#0F172A" text-anchor="end">ST7789 240×135 IPS</text>
+<text x="2200.0" y="1030" font-family="'Segoe UI', Arial, sans-serif" font-size="11" font-weight="700" fill="#C81E1E" text-anchor="middle">Label the 3 white wires (SCL, CS, BLK)!</text>
+<text x="2200.0" y="1050" font-family="'Segoe UI', Arial, sans-serif" font-size="10.5" font-weight="400" fill="#475569" text-anchor="middle">MADCTL 0x68 (mirrored + BGR) · no MISO</text>
+</g>
+<g data-group="display" data-item="w_disp_sda" class="checkable">
+<text x="2052" y="664.5" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="12.5" font-weight="800" fill="#0F172A" text-anchor="start">SDA (MOSI)</text>
+<line x1="1550" y1="660" x2="2040" y2="660" stroke="transparent" stroke-width="16" stroke-linecap="round"/>
+<line x1="1550" y1="660" x2="2040" y2="660" stroke="#16A34A" stroke-width="2.4" stroke-linecap="round"/>
+<circle cx="1750" cy="660" r="6" fill="#16A34A" stroke="#16A34A" stroke-width="1.6"/>
+<text x="1766" y="654" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="12.5" font-weight="700" fill="#15803D" text-anchor="start">SPI_MOSI (P19) · Green</text>
+</g>
+<g data-group="display" data-item="w_disp_scl" class="checkable">
+<text x="2052" y="724.5" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="12.5" font-weight="800" fill="#0F172A" text-anchor="start">SCL (SCLK)</text>
+<line x1="1550" y1="720" x2="2040" y2="720" stroke="transparent" stroke-width="16" stroke-linecap="round"/>
+<line x1="1550" y1="720" x2="2040" y2="720" stroke="#475569" stroke-width="3.4" stroke-linecap="round"/>
+<line x1="1550" y1="720" x2="2040" y2="720" stroke="#F8FAFC" stroke-width="1.5" stroke-linecap="round"/>
+<circle cx="1750" cy="720" r="6" fill="#F8FAFC" stroke="#475569" stroke-width="1.6"/>
+<text x="1766" y="714" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="12.5" font-weight="700" fill="#334155" text-anchor="start">SPI_SCLK (P20) · White ⚠️</text>
+</g>
+<g data-group="display" data-item="w_disp_dc" class="checkable">
+<text x="2052" y="784.5" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="12.5" font-weight="800" fill="#0F172A" text-anchor="start">DC</text>
+<line x1="1550" y1="780" x2="2040" y2="780" stroke="transparent" stroke-width="16" stroke-linecap="round"/>
+<line x1="1550" y1="780" x2="2040" y2="780" stroke="#0284C7" stroke-width="3.4" stroke-linecap="round"/>
+<line x1="1550" y1="780" x2="2040" y2="780" stroke="#38BDF8" stroke-width="1.5" stroke-linecap="round"/>
+<circle cx="1750" cy="780" r="6" fill="#38BDF8" stroke="#0284C7" stroke-width="1.6"/>
+<text x="1766" y="774" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="12.5" font-weight="700" fill="#0284C7" text-anchor="start">DISP_DC (P21) · Light Blue</text>
+</g>
+<g data-group="display" data-item="w_disp_res" class="checkable">
+<text x="2052" y="844.5" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="12.5" font-weight="800" fill="#0F172A" text-anchor="start">RES (RST)</text>
+<line x1="1550" y1="840" x2="2040" y2="840" stroke="transparent" stroke-width="16" stroke-linecap="round"/>
+<line x1="1550" y1="840" x2="2040" y2="840" stroke="#A16207" stroke-width="3.4" stroke-linecap="round"/>
+<line x1="1550" y1="840" x2="2040" y2="840" stroke="#FACC15" stroke-width="1.5" stroke-linecap="round"/>
+<circle cx="1750" cy="840" r="6" fill="#FACC15" stroke="#A16207" stroke-width="1.6"/>
+<text x="1766" y="834" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="12.5" font-weight="700" fill="#A16207" text-anchor="start">DISP_RST (P22) · Yellow</text>
+</g>
+<g data-group="display" data-item="w_disp_blk" class="checkable">
+<text x="2052" y="904.5" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="12.5" font-weight="800" fill="#0F172A" text-anchor="start">BLK (BL)</text>
+<line x1="1550" y1="900" x2="2040" y2="900" stroke="transparent" stroke-width="16" stroke-linecap="round"/>
+<line x1="1550" y1="900" x2="2040" y2="900" stroke="#475569" stroke-width="3.4" stroke-linecap="round"/>
+<line x1="1550" y1="900" x2="2040" y2="900" stroke="#F8FAFC" stroke-width="1.5" stroke-linecap="round"/>
+<circle cx="1750" cy="900" r="6" fill="#F8FAFC" stroke="#475569" stroke-width="1.6"/>
+<text x="1766" y="894" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="12.5" font-weight="700" fill="#334155" text-anchor="start">DISP_BLK (P23) · White ⚠️</text>
+</g>
+<g data-group="display" data-item="w_disp_pwr" class="checkable">
+<text x="2348" y="664" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="12" font-weight="800" fill="#C81E1E" text-anchor="end">VCC (Red)</text>
+<line x1="2360" y1="660" x2="2430" y2="660" stroke="transparent" stroke-width="16" stroke-linecap="round"/>
+<line x1="2360" y1="660" x2="2430" y2="660" stroke="#C81E1E" stroke-width="2.6" stroke-linecap="round"/>
+<line x1="2430" y1="660" x2="2430" y2="644" stroke="#C81E1E" stroke-width="2.6" stroke-linecap="round"/>
+<line x1="2415" y1="644" x2="2445" y2="644" stroke="#C81E1E" stroke-width="3.2" stroke-linecap="round"/>
+<text x="2430" y="638" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="12.5" font-weight="800" fill="#C81E1E" text-anchor="middle">+3.3V</text>
+<text x="2348" y="744" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="12" font-weight="800" fill="#1E293B" text-anchor="end">GND (Blk)</text>
+<line x1="2360" y1="740" x2="2430" y2="740" stroke="transparent" stroke-width="16" stroke-linecap="round"/>
+<line x1="2360" y1="740" x2="2430" y2="740" stroke="#1E293B" stroke-width="2.4" stroke-linecap="round"/>
+</g>
+<g data-group="display" data-item="w_disp_cs" class="checkable">
+<text x="2348" y="794" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="12" font-weight="800" fill="#334155" text-anchor="end">CS (White)</text>
+<line x1="2360" y1="790" x2="2430" y2="790" stroke="transparent" stroke-width="16" stroke-linecap="round"/>
+<line x1="2360" y1="790" x2="2430" y2="790" stroke="#475569" stroke-width="3.4" stroke-linecap="round"/>
+<line x1="2360" y1="790" x2="2430" y2="790" stroke="#F8FAFC" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="2430" y1="740" x2="2430" y2="815" stroke="#1E293B" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="2430" y1="815" x2="2430" y2="827" stroke="#1E293B" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="2415" y1="827" x2="2445" y2="827" stroke="#1E293B" stroke-width="2.8" stroke-linecap="round"/>
+<line x1="2420" y1="833" x2="2440" y2="833" stroke="#1E293B" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="2425.5" y1="839" x2="2434.5" y2="839" stroke="#1E293B" stroke-width="2.2" stroke-linecap="round"/>
+<text x="2430" y="854" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="12" font-weight="800" fill="#1E293B" text-anchor="middle">GND (TFT_CS=-1)</text>
+</g>
+</g>
+<g id="grp-eyes" data-group="eyes">
+<text x="96" y="1185" font-family="'Segoe UI', Arial, sans-serif" font-size="16" font-weight="800" fill="#334155" text-anchor="start">6. EYE DRIVER STAGES — 4× AO3400 (1 MOSFET PER COLOR CHANNEL, SEPARATE SERIES RESISTORS L &amp; R)</text>
+<line x1="96" y1="1191" x2="376" y2="1191" stroke="#CBD5E1" stroke-width="1.5" stroke-linecap="round"/>
+<rect x="96" y="1215" width="480" height="680" fill="#FAFCFF" stroke="#E2E8F0" stroke-width="1.4" rx="6"/>
+<text x="112" y="1244" font-family="'Segoe UI', Arial, sans-serif" font-size="14.5" font-weight="800" fill="#DC2626" text-anchor="start">CHANNEL RED (R)</text>
+<g data-group="eyes" data-item="w_eye_anode" class="checkable">
+<line x1="325" y1="1295" x2="475" y2="1295" stroke="transparent" stroke-width="16" stroke-linecap="round"/>
+<line x1="325" y1="1295" x2="475" y2="1295" stroke="#C81E1E" stroke-width="2.8" stroke-linecap="round"/>
+<line x1="400.0" y1="1295" x2="400.0" y2="1279" stroke="#C81E1E" stroke-width="2.6" stroke-linecap="round"/>
+<line x1="385.0" y1="1279" x2="415.0" y2="1279" stroke="#C81E1E" stroke-width="3.2" stroke-linecap="round"/>
+<text x="400.0" y="1273" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="12.5" font-weight="800" fill="#C81E1E" text-anchor="middle">+3.3V (CA)</text>
+<circle cx="325" cy="1295" r="3.8" fill="#C81E1E" stroke="none" stroke-width="1.5"/>
+<circle cx="475" cy="1295" r="3.8" fill="#C81E1E" stroke="none" stroke-width="1.5"/>
+</g>
+<g data-group="eyes" data-item="c_leds" class="checkable">
+<line x1="325" y1="1295" x2="325" y2="1320" stroke="#C81E1E" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="325" y1="1320" x2="325" y2="1335" stroke="#840000" stroke-width="2.2" stroke-linecap="round"/>
+<polygon points="314,1335 336,1335 325,1353" fill="#DC2626" stroke="#840000" stroke-width="1.8"/>
+<line x1="314" y1="1353" x2="336" y2="1353" stroke="#840000" stroke-width="2.6" stroke-linecap="round"/>
+<line x1="325" y1="1353" x2="325" y2="1368" stroke="#840000" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="337" y1="1342" x2="346" y2="1334" stroke="#DC2626" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="338" y1="1349" x2="347" y2="1341" stroke="#DC2626" stroke-width="1.8" stroke-linecap="round"/>
+<text x="310" y="1341" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="11.5" font-weight="800" fill="#840000" text-anchor="end">D1L</text>
+<text x="310" y="1356" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="11" font-weight="700" fill="#0F172A" text-anchor="end">Left</text>
+<line x1="475" y1="1295" x2="475" y2="1320" stroke="#C81E1E" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="475" y1="1320" x2="475" y2="1335" stroke="#840000" stroke-width="2.2" stroke-linecap="round"/>
+<polygon points="464,1335 486,1335 475,1353" fill="#DC2626" stroke="#840000" stroke-width="1.8"/>
+<line x1="464" y1="1353" x2="486" y2="1353" stroke="#840000" stroke-width="2.6" stroke-linecap="round"/>
+<line x1="475" y1="1353" x2="475" y2="1368" stroke="#840000" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="487" y1="1342" x2="496" y2="1334" stroke="#DC2626" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="488" y1="1349" x2="497" y2="1341" stroke="#DC2626" stroke-width="1.8" stroke-linecap="round"/>
+<text x="460" y="1341" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="11.5" font-weight="800" fill="#840000" text-anchor="end">D1R</text>
+<text x="460" y="1356" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="11" font-weight="700" fill="#0F172A" text-anchor="end">Right</text>
+</g>
+<g data-group="eyes" data-item="c_led_res" class="checkable">
+<line x1="325" y1="1368" x2="325" y2="1414" stroke="#840000" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="325" y1="1414" x2="325" y2="1428" stroke="#840000" stroke-width="2.2" stroke-linecap="round"/>
+<rect x="315" y="1428" width="20" height="44" fill="#FFFDF0" stroke="#840000" stroke-width="2.2" rx="2"/>
+<line x1="325" y1="1472" x2="325" y2="1486" stroke="#840000" stroke-width="2.2" stroke-linecap="round"/>
+<text x="341" y="1444" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="12.5" font-weight="800" fill="#840000" text-anchor="start">R12</text>
+<text x="341" y="1461" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="13" font-weight="800" fill="#0F172A" text-anchor="start">68 Ω</text>
+<line x1="325" y1="1486" x2="325" y2="1525" stroke="transparent" stroke-width="16" stroke-linecap="round"/>
+<line x1="325" y1="1486" x2="325" y2="1525" stroke="#DC2626" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="475" y1="1368" x2="475" y2="1414" stroke="#840000" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="475" y1="1414" x2="475" y2="1428" stroke="#840000" stroke-width="2.2" stroke-linecap="round"/>
+<rect x="465" y="1428" width="20" height="44" fill="#FFFDF0" stroke="#840000" stroke-width="2.2" rx="2"/>
+<line x1="475" y1="1472" x2="475" y2="1486" stroke="#840000" stroke-width="2.2" stroke-linecap="round"/>
+<text x="491" y="1444" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="12.5" font-weight="800" fill="#840000" text-anchor="start">R13</text>
+<text x="491" y="1461" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="13" font-weight="800" fill="#0F172A" text-anchor="start">68 Ω</text>
+<line x1="475" y1="1486" x2="475" y2="1525" stroke="transparent" stroke-width="16" stroke-linecap="round"/>
+<line x1="475" y1="1486" x2="475" y2="1525" stroke="#DC2626" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="325" y1="1525" x2="475" y2="1525" stroke="transparent" stroke-width="16" stroke-linecap="round"/>
+<line x1="325" y1="1525" x2="475" y2="1525" stroke="#DC2626" stroke-width="2.6" stroke-linecap="round"/>
+<circle cx="400.0" cy="1525" r="4.2" fill="#DC2626" stroke="#DC2626" stroke-width="1.4"/>
+<line x1="400.0" y1="1525" x2="400.0" y2="1578" stroke="transparent" stroke-width="16" stroke-linecap="round"/>
+<line x1="400.0" y1="1525" x2="400.0" y2="1578" stroke="#DC2626" stroke-width="2.6" stroke-linecap="round"/>
+</g>
+<g data-group="eyes" data-item="c_mosfets" class="checkable">
+<circle cx="388.0" cy="1610" r="26" fill="#FFFDF0" stroke="#840000" stroke-width="2"/>
+<line x1="376.0" y1="1596" x2="376.0" y2="1624" stroke="#840000" stroke-width="2.6" stroke-linecap="round"/>
+<line x1="352.0" y1="1620" x2="376.0" y2="1620" stroke="#840000" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="384.0" y1="1595" x2="384.0" y2="1604" stroke="#840000" stroke-width="2.6" stroke-linecap="round"/>
+<line x1="384.0" y1="1607" x2="384.0" y2="1614" stroke="#840000" stroke-width="2.6" stroke-linecap="round"/>
+<line x1="384.0" y1="1617" x2="384.0" y2="1625" stroke="#840000" stroke-width="2.6" stroke-linecap="round"/>
+<line x1="384.0" y1="1600" x2="400.0" y2="1600" stroke="#840000" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="400.0" y1="1600" x2="400.0" y2="1578" stroke="#840000" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="384.0" y1="1620" x2="400.0" y2="1620" stroke="#840000" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="384.0" y1="1610" x2="400.0" y2="1610" stroke="#840000" stroke-width="2" stroke-linecap="round"/>
+<line x1="400.0" y1="1610" x2="400.0" y2="1642" stroke="#840000" stroke-width="2.4" stroke-linecap="round"/>
+<polygon points="385.0,1610 393.0,1606 393.0,1614" fill="#840000"/>
+<text x="404.0" y="1594" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="10.5" font-weight="700" fill="#475569" text-anchor="start">D</text>
+<text x="372.0" y="1614" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="10.5" font-weight="700" fill="#475569" text-anchor="end">G</text>
+<text x="404.0" y="1634" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="10.5" font-weight="700" fill="#475569" text-anchor="start">S</text>
+<text x="420.0" y="1606" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="13" font-weight="800" fill="#840000" text-anchor="start">Q1</text>
+<text x="420.0" y="1623" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="12.5" font-weight="800" fill="#0F172A" text-anchor="start">AO3400</text>
+<line x1="400.0" y1="1642" x2="400.0" y2="1730" stroke="#1E293B" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="400.0" y1="1730" x2="400.0" y2="1742" stroke="#1E293B" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="385.0" y1="1742" x2="415.0" y2="1742" stroke="#1E293B" stroke-width="2.8" stroke-linecap="round"/>
+<line x1="390.0" y1="1748" x2="410.0" y2="1748" stroke="#1E293B" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="395.5" y1="1754" x2="404.5" y2="1754" stroke="#1E293B" stroke-width="2.2" stroke-linecap="round"/>
+<text x="400.0" y="1769" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="12" font-weight="800" fill="#1E293B" text-anchor="middle">GND</text>
+</g>
+<g data-group="eyes" data-item="w_eye_r" class="checkable">
+<polygon points="182,1620 170,1607.0 96,1607.0 96,1633.0 170,1633.0" fill="#FEE2E2" stroke="#DC2626" stroke-width="2"/>
+<text x="131.0" y="1624.5" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="12.5" font-weight="800" fill="#DC2626" text-anchor="middle">EYE_R</text>
+<line x1="182" y1="1620" x2="220" y2="1620" stroke="transparent" stroke-width="16" stroke-linecap="round"/>
+<line x1="182" y1="1620" x2="220" y2="1620" stroke="#DC2626" stroke-width="2.4" stroke-linecap="round"/>
+</g>
+<g data-group="eyes" data-item="c_gate_res" class="checkable">
+<line x1="220" y1="1620" x2="236" y2="1620" stroke="#840000" stroke-width="2.2" stroke-linecap="round"/>
+<rect x="236" y="1610" width="44" height="20" fill="#FFFDF0" stroke="#840000" stroke-width="2.2" rx="2"/>
+<line x1="280" y1="1620" x2="296" y2="1620" stroke="#840000" stroke-width="2.2" stroke-linecap="round"/>
+<text x="258" y="1592" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="12.5" font-weight="800" fill="#840000" text-anchor="middle">R4</text>
+<text x="258" y="1606" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="13" font-weight="800" fill="#0F172A" text-anchor="middle">100 Ω</text>
+<line x1="296" y1="1620" x2="352.0" y2="1620" stroke="transparent" stroke-width="16" stroke-linecap="round"/>
+<line x1="296" y1="1620" x2="352.0" y2="1620" stroke="#DC2626" stroke-width="2.4" stroke-linecap="round"/>
+<circle cx="320" cy="1620" r="4" fill="#DC2626" stroke="#DC2626" stroke-width="1.4"/>
+<line x1="320" y1="1620" x2="320" y2="1642" stroke="#840000" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="320" y1="1642" x2="320" y2="1656" stroke="#840000" stroke-width="2.2" stroke-linecap="round"/>
+<rect x="310" y="1656" width="20" height="44" fill="#FFFDF0" stroke="#840000" stroke-width="2.2" rx="2"/>
+<line x1="320" y1="1700" x2="320" y2="1714" stroke="#840000" stroke-width="2.2" stroke-linecap="round"/>
+<text x="304" y="1672" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="12.5" font-weight="800" fill="#840000" text-anchor="end">R8</text>
+<text x="304" y="1689" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="13" font-weight="800" fill="#0F172A" text-anchor="end">10 kΩ</text>
+<line x1="320" y1="1714" x2="320" y2="1730" stroke="#1E293B" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="320" y1="1730" x2="320" y2="1742" stroke="#1E293B" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="305" y1="1742" x2="335" y2="1742" stroke="#1E293B" stroke-width="2.8" stroke-linecap="round"/>
+<line x1="310" y1="1748" x2="330" y2="1748" stroke="#1E293B" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="315.5" y1="1754" x2="324.5" y2="1754" stroke="#1E293B" stroke-width="2.2" stroke-linecap="round"/>
+<text x="320" y="1769" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="12" font-weight="800" fill="#1E293B" text-anchor="middle">GND</text>
+</g>
+<text x="112" y="1840" font-family="'Segoe UI', Arial, sans-serif" font-size="11" font-weight="400" fill="#475569" text-anchor="start">* G/B: starting values, measure current per branch.</text>
+<text x="112" y="1858" font-family="'Segoe UI', Arial, sans-serif" font-size="11" font-weight="400" fill="#475569" text-anchor="start">  W: size series resistor for your white LEDs.</text>
+<rect x="601" y="1215" width="480" height="680" fill="#FAFCFF" stroke="#E2E8F0" stroke-width="1.4" rx="6"/>
+<text x="617" y="1244" font-family="'Segoe UI', Arial, sans-serif" font-size="14.5" font-weight="800" fill="#16A34A" text-anchor="start">CHANNEL GREEN (G)</text>
+<g data-group="eyes" data-item="w_eye_anode" class="checkable">
+<line x1="830" y1="1295" x2="980" y2="1295" stroke="transparent" stroke-width="16" stroke-linecap="round"/>
+<line x1="830" y1="1295" x2="980" y2="1295" stroke="#C81E1E" stroke-width="2.8" stroke-linecap="round"/>
+<line x1="905.0" y1="1295" x2="905.0" y2="1279" stroke="#C81E1E" stroke-width="2.6" stroke-linecap="round"/>
+<line x1="890.0" y1="1279" x2="920.0" y2="1279" stroke="#C81E1E" stroke-width="3.2" stroke-linecap="round"/>
+<text x="905.0" y="1273" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="12.5" font-weight="800" fill="#C81E1E" text-anchor="middle">+3.3V (CA)</text>
+<circle cx="830" cy="1295" r="3.8" fill="#C81E1E" stroke="none" stroke-width="1.5"/>
+<circle cx="980" cy="1295" r="3.8" fill="#C81E1E" stroke="none" stroke-width="1.5"/>
+</g>
+<g data-group="eyes" data-item="c_leds" class="checkable">
+<line x1="830" y1="1295" x2="830" y2="1320" stroke="#C81E1E" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="830" y1="1320" x2="830" y2="1335" stroke="#840000" stroke-width="2.2" stroke-linecap="round"/>
+<polygon points="819,1335 841,1335 830,1353" fill="#16A34A" stroke="#840000" stroke-width="1.8"/>
+<line x1="819" y1="1353" x2="841" y2="1353" stroke="#840000" stroke-width="2.6" stroke-linecap="round"/>
+<line x1="830" y1="1353" x2="830" y2="1368" stroke="#840000" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="842" y1="1342" x2="851" y2="1334" stroke="#16A34A" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="843" y1="1349" x2="852" y2="1341" stroke="#16A34A" stroke-width="1.8" stroke-linecap="round"/>
+<text x="815" y="1341" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="11.5" font-weight="800" fill="#840000" text-anchor="end">D1L</text>
+<text x="815" y="1356" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="11" font-weight="700" fill="#0F172A" text-anchor="end">Left</text>
+<line x1="980" y1="1295" x2="980" y2="1320" stroke="#C81E1E" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="980" y1="1320" x2="980" y2="1335" stroke="#840000" stroke-width="2.2" stroke-linecap="round"/>
+<polygon points="969,1335 991,1335 980,1353" fill="#16A34A" stroke="#840000" stroke-width="1.8"/>
+<line x1="969" y1="1353" x2="991" y2="1353" stroke="#840000" stroke-width="2.6" stroke-linecap="round"/>
+<line x1="980" y1="1353" x2="980" y2="1368" stroke="#840000" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="992" y1="1342" x2="1001" y2="1334" stroke="#16A34A" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="993" y1="1349" x2="1002" y2="1341" stroke="#16A34A" stroke-width="1.8" stroke-linecap="round"/>
+<text x="965" y="1341" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="11.5" font-weight="800" fill="#840000" text-anchor="end">D1R</text>
+<text x="965" y="1356" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="11" font-weight="700" fill="#0F172A" text-anchor="end">Right</text>
+</g>
+<g data-group="eyes" data-item="c_led_res" class="checkable">
+<line x1="830" y1="1368" x2="830" y2="1414" stroke="#840000" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="830" y1="1414" x2="830" y2="1428" stroke="#840000" stroke-width="2.2" stroke-linecap="round"/>
+<rect x="820" y="1428" width="20" height="44" fill="#FFFDF0" stroke="#840000" stroke-width="2.2" rx="2"/>
+<line x1="830" y1="1472" x2="830" y2="1486" stroke="#840000" stroke-width="2.2" stroke-linecap="round"/>
+<text x="846" y="1444" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="12.5" font-weight="800" fill="#840000" text-anchor="start">R14</text>
+<text x="846" y="1461" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="13" font-weight="800" fill="#0F172A" text-anchor="start">10–15 Ω*</text>
+<line x1="830" y1="1486" x2="830" y2="1525" stroke="transparent" stroke-width="16" stroke-linecap="round"/>
+<line x1="830" y1="1486" x2="830" y2="1525" stroke="#16A34A" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="980" y1="1368" x2="980" y2="1414" stroke="#840000" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="980" y1="1414" x2="980" y2="1428" stroke="#840000" stroke-width="2.2" stroke-linecap="round"/>
+<rect x="970" y="1428" width="20" height="44" fill="#FFFDF0" stroke="#840000" stroke-width="2.2" rx="2"/>
+<line x1="980" y1="1472" x2="980" y2="1486" stroke="#840000" stroke-width="2.2" stroke-linecap="round"/>
+<text x="996" y="1444" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="12.5" font-weight="800" fill="#840000" text-anchor="start">R15</text>
+<text x="996" y="1461" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="13" font-weight="800" fill="#0F172A" text-anchor="start">10–15 Ω*</text>
+<line x1="980" y1="1486" x2="980" y2="1525" stroke="transparent" stroke-width="16" stroke-linecap="round"/>
+<line x1="980" y1="1486" x2="980" y2="1525" stroke="#16A34A" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="830" y1="1525" x2="980" y2="1525" stroke="transparent" stroke-width="16" stroke-linecap="round"/>
+<line x1="830" y1="1525" x2="980" y2="1525" stroke="#16A34A" stroke-width="2.6" stroke-linecap="round"/>
+<circle cx="905.0" cy="1525" r="4.2" fill="#16A34A" stroke="#16A34A" stroke-width="1.4"/>
+<line x1="905.0" y1="1525" x2="905.0" y2="1578" stroke="transparent" stroke-width="16" stroke-linecap="round"/>
+<line x1="905.0" y1="1525" x2="905.0" y2="1578" stroke="#16A34A" stroke-width="2.6" stroke-linecap="round"/>
+</g>
+<g data-group="eyes" data-item="c_mosfets" class="checkable">
+<circle cx="893.0" cy="1610" r="26" fill="#FFFDF0" stroke="#840000" stroke-width="2"/>
+<line x1="881.0" y1="1596" x2="881.0" y2="1624" stroke="#840000" stroke-width="2.6" stroke-linecap="round"/>
+<line x1="857.0" y1="1620" x2="881.0" y2="1620" stroke="#840000" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="889.0" y1="1595" x2="889.0" y2="1604" stroke="#840000" stroke-width="2.6" stroke-linecap="round"/>
+<line x1="889.0" y1="1607" x2="889.0" y2="1614" stroke="#840000" stroke-width="2.6" stroke-linecap="round"/>
+<line x1="889.0" y1="1617" x2="889.0" y2="1625" stroke="#840000" stroke-width="2.6" stroke-linecap="round"/>
+<line x1="889.0" y1="1600" x2="905.0" y2="1600" stroke="#840000" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="905.0" y1="1600" x2="905.0" y2="1578" stroke="#840000" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="889.0" y1="1620" x2="905.0" y2="1620" stroke="#840000" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="889.0" y1="1610" x2="905.0" y2="1610" stroke="#840000" stroke-width="2" stroke-linecap="round"/>
+<line x1="905.0" y1="1610" x2="905.0" y2="1642" stroke="#840000" stroke-width="2.4" stroke-linecap="round"/>
+<polygon points="890.0,1610 898.0,1606 898.0,1614" fill="#840000"/>
+<text x="909.0" y="1594" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="10.5" font-weight="700" fill="#475569" text-anchor="start">D</text>
+<text x="877.0" y="1614" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="10.5" font-weight="700" fill="#475569" text-anchor="end">G</text>
+<text x="909.0" y="1634" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="10.5" font-weight="700" fill="#475569" text-anchor="start">S</text>
+<text x="925.0" y="1606" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="13" font-weight="800" fill="#840000" text-anchor="start">Q2</text>
+<text x="925.0" y="1623" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="12.5" font-weight="800" fill="#0F172A" text-anchor="start">AO3400</text>
+<line x1="905.0" y1="1642" x2="905.0" y2="1730" stroke="#1E293B" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="905.0" y1="1730" x2="905.0" y2="1742" stroke="#1E293B" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="890.0" y1="1742" x2="920.0" y2="1742" stroke="#1E293B" stroke-width="2.8" stroke-linecap="round"/>
+<line x1="895.0" y1="1748" x2="915.0" y2="1748" stroke="#1E293B" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="900.5" y1="1754" x2="909.5" y2="1754" stroke="#1E293B" stroke-width="2.2" stroke-linecap="round"/>
+<text x="905.0" y="1769" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="12" font-weight="800" fill="#1E293B" text-anchor="middle">GND</text>
+</g>
+<g data-group="eyes" data-item="w_eye_g" class="checkable">
+<polygon points="687,1620 675,1607.0 601,1607.0 601,1633.0 675,1633.0" fill="#DCFCE7" stroke="#16A34A" stroke-width="2"/>
+<text x="636.0" y="1624.5" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="12.5" font-weight="800" fill="#15803D" text-anchor="middle">EYE_G</text>
+<line x1="687" y1="1620" x2="725" y2="1620" stroke="transparent" stroke-width="16" stroke-linecap="round"/>
+<line x1="687" y1="1620" x2="725" y2="1620" stroke="#16A34A" stroke-width="2.4" stroke-linecap="round"/>
+</g>
+<g data-group="eyes" data-item="c_gate_res" class="checkable">
+<line x1="725" y1="1620" x2="741" y2="1620" stroke="#840000" stroke-width="2.2" stroke-linecap="round"/>
+<rect x="741" y="1610" width="44" height="20" fill="#FFFDF0" stroke="#840000" stroke-width="2.2" rx="2"/>
+<line x1="785" y1="1620" x2="801" y2="1620" stroke="#840000" stroke-width="2.2" stroke-linecap="round"/>
+<text x="763" y="1592" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="12.5" font-weight="800" fill="#840000" text-anchor="middle">R5</text>
+<text x="763" y="1606" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="13" font-weight="800" fill="#0F172A" text-anchor="middle">100 Ω</text>
+<line x1="801" y1="1620" x2="857.0" y2="1620" stroke="transparent" stroke-width="16" stroke-linecap="round"/>
+<line x1="801" y1="1620" x2="857.0" y2="1620" stroke="#16A34A" stroke-width="2.4" stroke-linecap="round"/>
+<circle cx="825" cy="1620" r="4" fill="#16A34A" stroke="#16A34A" stroke-width="1.4"/>
+<line x1="825" y1="1620" x2="825" y2="1642" stroke="#840000" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="825" y1="1642" x2="825" y2="1656" stroke="#840000" stroke-width="2.2" stroke-linecap="round"/>
+<rect x="815" y="1656" width="20" height="44" fill="#FFFDF0" stroke="#840000" stroke-width="2.2" rx="2"/>
+<line x1="825" y1="1700" x2="825" y2="1714" stroke="#840000" stroke-width="2.2" stroke-linecap="round"/>
+<text x="809" y="1672" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="12.5" font-weight="800" fill="#840000" text-anchor="end">R9</text>
+<text x="809" y="1689" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="13" font-weight="800" fill="#0F172A" text-anchor="end">10 kΩ</text>
+<line x1="825" y1="1714" x2="825" y2="1730" stroke="#1E293B" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="825" y1="1730" x2="825" y2="1742" stroke="#1E293B" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="810" y1="1742" x2="840" y2="1742" stroke="#1E293B" stroke-width="2.8" stroke-linecap="round"/>
+<line x1="815" y1="1748" x2="835" y2="1748" stroke="#1E293B" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="820.5" y1="1754" x2="829.5" y2="1754" stroke="#1E293B" stroke-width="2.2" stroke-linecap="round"/>
+<text x="825" y="1769" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="12" font-weight="800" fill="#1E293B" text-anchor="middle">GND</text>
+</g>
+<text x="617" y="1840" font-family="'Segoe UI', Arial, sans-serif" font-size="11" font-weight="400" fill="#475569" text-anchor="start">* G/B: starting values, measure current per branch.</text>
+<text x="617" y="1858" font-family="'Segoe UI', Arial, sans-serif" font-size="11" font-weight="400" fill="#475569" text-anchor="start">  W: size series resistor for your white LEDs.</text>
+<rect x="1106" y="1215" width="480" height="680" fill="#FAFCFF" stroke="#E2E8F0" stroke-width="1.4" rx="6"/>
+<text x="1122" y="1244" font-family="'Segoe UI', Arial, sans-serif" font-size="14.5" font-weight="800" fill="#2563EB" text-anchor="start">CHANNEL BLUE (B)</text>
+<g data-group="eyes" data-item="w_eye_anode" class="checkable">
+<line x1="1335" y1="1295" x2="1485" y2="1295" stroke="transparent" stroke-width="16" stroke-linecap="round"/>
+<line x1="1335" y1="1295" x2="1485" y2="1295" stroke="#C81E1E" stroke-width="2.8" stroke-linecap="round"/>
+<line x1="1410.0" y1="1295" x2="1410.0" y2="1279" stroke="#C81E1E" stroke-width="2.6" stroke-linecap="round"/>
+<line x1="1395.0" y1="1279" x2="1425.0" y2="1279" stroke="#C81E1E" stroke-width="3.2" stroke-linecap="round"/>
+<text x="1410.0" y="1273" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="12.5" font-weight="800" fill="#C81E1E" text-anchor="middle">+3.3V (CA)</text>
+<circle cx="1335" cy="1295" r="3.8" fill="#C81E1E" stroke="none" stroke-width="1.5"/>
+<circle cx="1485" cy="1295" r="3.8" fill="#C81E1E" stroke="none" stroke-width="1.5"/>
+</g>
+<g data-group="eyes" data-item="c_leds" class="checkable">
+<line x1="1335" y1="1295" x2="1335" y2="1320" stroke="#C81E1E" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="1335" y1="1320" x2="1335" y2="1335" stroke="#840000" stroke-width="2.2" stroke-linecap="round"/>
+<polygon points="1324,1335 1346,1335 1335,1353" fill="#2563EB" stroke="#840000" stroke-width="1.8"/>
+<line x1="1324" y1="1353" x2="1346" y2="1353" stroke="#840000" stroke-width="2.6" stroke-linecap="round"/>
+<line x1="1335" y1="1353" x2="1335" y2="1368" stroke="#840000" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="1347" y1="1342" x2="1356" y2="1334" stroke="#2563EB" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="1348" y1="1349" x2="1357" y2="1341" stroke="#2563EB" stroke-width="1.8" stroke-linecap="round"/>
+<text x="1320" y="1341" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="11.5" font-weight="800" fill="#840000" text-anchor="end">D1L</text>
+<text x="1320" y="1356" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="11" font-weight="700" fill="#0F172A" text-anchor="end">Left</text>
+<line x1="1485" y1="1295" x2="1485" y2="1320" stroke="#C81E1E" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="1485" y1="1320" x2="1485" y2="1335" stroke="#840000" stroke-width="2.2" stroke-linecap="round"/>
+<polygon points="1474,1335 1496,1335 1485,1353" fill="#2563EB" stroke="#840000" stroke-width="1.8"/>
+<line x1="1474" y1="1353" x2="1496" y2="1353" stroke="#840000" stroke-width="2.6" stroke-linecap="round"/>
+<line x1="1485" y1="1353" x2="1485" y2="1368" stroke="#840000" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="1497" y1="1342" x2="1506" y2="1334" stroke="#2563EB" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="1498" y1="1349" x2="1507" y2="1341" stroke="#2563EB" stroke-width="1.8" stroke-linecap="round"/>
+<text x="1470" y="1341" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="11.5" font-weight="800" fill="#840000" text-anchor="end">D1R</text>
+<text x="1470" y="1356" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="11" font-weight="700" fill="#0F172A" text-anchor="end">Right</text>
+</g>
+<g data-group="eyes" data-item="c_led_res" class="checkable">
+<line x1="1335" y1="1368" x2="1335" y2="1414" stroke="#840000" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="1335" y1="1414" x2="1335" y2="1428" stroke="#840000" stroke-width="2.2" stroke-linecap="round"/>
+<rect x="1325" y="1428" width="20" height="44" fill="#FFFDF0" stroke="#840000" stroke-width="2.2" rx="2"/>
+<line x1="1335" y1="1472" x2="1335" y2="1486" stroke="#840000" stroke-width="2.2" stroke-linecap="round"/>
+<text x="1351" y="1444" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="12.5" font-weight="800" fill="#840000" text-anchor="start">R16</text>
+<text x="1351" y="1461" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="13" font-weight="800" fill="#0F172A" text-anchor="start">10–15 Ω*</text>
+<line x1="1335" y1="1486" x2="1335" y2="1525" stroke="transparent" stroke-width="16" stroke-linecap="round"/>
+<line x1="1335" y1="1486" x2="1335" y2="1525" stroke="#2563EB" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="1485" y1="1368" x2="1485" y2="1414" stroke="#840000" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="1485" y1="1414" x2="1485" y2="1428" stroke="#840000" stroke-width="2.2" stroke-linecap="round"/>
+<rect x="1475" y="1428" width="20" height="44" fill="#FFFDF0" stroke="#840000" stroke-width="2.2" rx="2"/>
+<line x1="1485" y1="1472" x2="1485" y2="1486" stroke="#840000" stroke-width="2.2" stroke-linecap="round"/>
+<text x="1501" y="1444" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="12.5" font-weight="800" fill="#840000" text-anchor="start">R17</text>
+<text x="1501" y="1461" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="13" font-weight="800" fill="#0F172A" text-anchor="start">10–15 Ω*</text>
+<line x1="1485" y1="1486" x2="1485" y2="1525" stroke="transparent" stroke-width="16" stroke-linecap="round"/>
+<line x1="1485" y1="1486" x2="1485" y2="1525" stroke="#2563EB" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="1335" y1="1525" x2="1485" y2="1525" stroke="transparent" stroke-width="16" stroke-linecap="round"/>
+<line x1="1335" y1="1525" x2="1485" y2="1525" stroke="#2563EB" stroke-width="2.6" stroke-linecap="round"/>
+<circle cx="1410.0" cy="1525" r="4.2" fill="#2563EB" stroke="#2563EB" stroke-width="1.4"/>
+<line x1="1410.0" y1="1525" x2="1410.0" y2="1578" stroke="transparent" stroke-width="16" stroke-linecap="round"/>
+<line x1="1410.0" y1="1525" x2="1410.0" y2="1578" stroke="#2563EB" stroke-width="2.6" stroke-linecap="round"/>
+</g>
+<g data-group="eyes" data-item="c_mosfets" class="checkable">
+<circle cx="1398.0" cy="1610" r="26" fill="#FFFDF0" stroke="#840000" stroke-width="2"/>
+<line x1="1386.0" y1="1596" x2="1386.0" y2="1624" stroke="#840000" stroke-width="2.6" stroke-linecap="round"/>
+<line x1="1362.0" y1="1620" x2="1386.0" y2="1620" stroke="#840000" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="1394.0" y1="1595" x2="1394.0" y2="1604" stroke="#840000" stroke-width="2.6" stroke-linecap="round"/>
+<line x1="1394.0" y1="1607" x2="1394.0" y2="1614" stroke="#840000" stroke-width="2.6" stroke-linecap="round"/>
+<line x1="1394.0" y1="1617" x2="1394.0" y2="1625" stroke="#840000" stroke-width="2.6" stroke-linecap="round"/>
+<line x1="1394.0" y1="1600" x2="1410.0" y2="1600" stroke="#840000" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="1410.0" y1="1600" x2="1410.0" y2="1578" stroke="#840000" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="1394.0" y1="1620" x2="1410.0" y2="1620" stroke="#840000" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="1394.0" y1="1610" x2="1410.0" y2="1610" stroke="#840000" stroke-width="2" stroke-linecap="round"/>
+<line x1="1410.0" y1="1610" x2="1410.0" y2="1642" stroke="#840000" stroke-width="2.4" stroke-linecap="round"/>
+<polygon points="1395.0,1610 1403.0,1606 1403.0,1614" fill="#840000"/>
+<text x="1414.0" y="1594" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="10.5" font-weight="700" fill="#475569" text-anchor="start">D</text>
+<text x="1382.0" y="1614" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="10.5" font-weight="700" fill="#475569" text-anchor="end">G</text>
+<text x="1414.0" y="1634" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="10.5" font-weight="700" fill="#475569" text-anchor="start">S</text>
+<text x="1430.0" y="1606" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="13" font-weight="800" fill="#840000" text-anchor="start">Q3</text>
+<text x="1430.0" y="1623" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="12.5" font-weight="800" fill="#0F172A" text-anchor="start">AO3400</text>
+<line x1="1410.0" y1="1642" x2="1410.0" y2="1730" stroke="#1E293B" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="1410.0" y1="1730" x2="1410.0" y2="1742" stroke="#1E293B" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="1395.0" y1="1742" x2="1425.0" y2="1742" stroke="#1E293B" stroke-width="2.8" stroke-linecap="round"/>
+<line x1="1400.0" y1="1748" x2="1420.0" y2="1748" stroke="#1E293B" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="1405.5" y1="1754" x2="1414.5" y2="1754" stroke="#1E293B" stroke-width="2.2" stroke-linecap="round"/>
+<text x="1410.0" y="1769" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="12" font-weight="800" fill="#1E293B" text-anchor="middle">GND</text>
+</g>
+<g data-group="eyes" data-item="w_eye_b" class="checkable">
+<polygon points="1192,1620 1180,1607.0 1106,1607.0 1106,1633.0 1180,1633.0" fill="#DBEAFE" stroke="#2563EB" stroke-width="2"/>
+<text x="1141.0" y="1624.5" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="12.5" font-weight="800" fill="#1D4ED8" text-anchor="middle">EYE_B</text>
+<line x1="1192" y1="1620" x2="1230" y2="1620" stroke="transparent" stroke-width="16" stroke-linecap="round"/>
+<line x1="1192" y1="1620" x2="1230" y2="1620" stroke="#2563EB" stroke-width="2.4" stroke-linecap="round"/>
+</g>
+<g data-group="eyes" data-item="c_gate_res" class="checkable">
+<line x1="1230" y1="1620" x2="1246" y2="1620" stroke="#840000" stroke-width="2.2" stroke-linecap="round"/>
+<rect x="1246" y="1610" width="44" height="20" fill="#FFFDF0" stroke="#840000" stroke-width="2.2" rx="2"/>
+<line x1="1290" y1="1620" x2="1306" y2="1620" stroke="#840000" stroke-width="2.2" stroke-linecap="round"/>
+<text x="1268" y="1592" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="12.5" font-weight="800" fill="#840000" text-anchor="middle">R6</text>
+<text x="1268" y="1606" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="13" font-weight="800" fill="#0F172A" text-anchor="middle">100 Ω</text>
+<line x1="1306" y1="1620" x2="1362.0" y2="1620" stroke="transparent" stroke-width="16" stroke-linecap="round"/>
+<line x1="1306" y1="1620" x2="1362.0" y2="1620" stroke="#2563EB" stroke-width="2.4" stroke-linecap="round"/>
+<circle cx="1330" cy="1620" r="4" fill="#2563EB" stroke="#2563EB" stroke-width="1.4"/>
+<line x1="1330" y1="1620" x2="1330" y2="1642" stroke="#840000" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="1330" y1="1642" x2="1330" y2="1656" stroke="#840000" stroke-width="2.2" stroke-linecap="round"/>
+<rect x="1320" y="1656" width="20" height="44" fill="#FFFDF0" stroke="#840000" stroke-width="2.2" rx="2"/>
+<line x1="1330" y1="1700" x2="1330" y2="1714" stroke="#840000" stroke-width="2.2" stroke-linecap="round"/>
+<text x="1314" y="1672" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="12.5" font-weight="800" fill="#840000" text-anchor="end">R10</text>
+<text x="1314" y="1689" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="13" font-weight="800" fill="#0F172A" text-anchor="end">10 kΩ</text>
+<line x1="1330" y1="1714" x2="1330" y2="1730" stroke="#1E293B" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="1330" y1="1730" x2="1330" y2="1742" stroke="#1E293B" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="1315" y1="1742" x2="1345" y2="1742" stroke="#1E293B" stroke-width="2.8" stroke-linecap="round"/>
+<line x1="1320" y1="1748" x2="1340" y2="1748" stroke="#1E293B" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="1325.5" y1="1754" x2="1334.5" y2="1754" stroke="#1E293B" stroke-width="2.2" stroke-linecap="round"/>
+<text x="1330" y="1769" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="12" font-weight="800" fill="#1E293B" text-anchor="middle">GND</text>
+</g>
+<text x="1122" y="1840" font-family="'Segoe UI', Arial, sans-serif" font-size="11" font-weight="400" fill="#475569" text-anchor="start">* G/B: starting values, measure current per branch.</text>
+<text x="1122" y="1858" font-family="'Segoe UI', Arial, sans-serif" font-size="11" font-weight="400" fill="#475569" text-anchor="start">  W: size series resistor for your white LEDs.</text>
+<rect x="1611" y="1215" width="480" height="680" fill="#FAFCFF" stroke="#E2E8F0" stroke-width="1.4" rx="6"/>
+<text x="1627" y="1244" font-family="'Segoe UI', Arial, sans-serif" font-size="14.5" font-weight="800" fill="#475569" text-anchor="start">CHANNEL WHITE (W)</text>
+<g data-group="eyes" data-item="w_eye_anode" class="checkable">
+<line x1="1840" y1="1295" x2="1990" y2="1295" stroke="transparent" stroke-width="16" stroke-linecap="round"/>
+<line x1="1840" y1="1295" x2="1990" y2="1295" stroke="#C81E1E" stroke-width="2.8" stroke-linecap="round"/>
+<line x1="1915.0" y1="1295" x2="1915.0" y2="1279" stroke="#C81E1E" stroke-width="2.6" stroke-linecap="round"/>
+<line x1="1900.0" y1="1279" x2="1930.0" y2="1279" stroke="#C81E1E" stroke-width="3.2" stroke-linecap="round"/>
+<text x="1915.0" y="1273" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="12.5" font-weight="800" fill="#C81E1E" text-anchor="middle">+3.3V (CA)</text>
+<circle cx="1840" cy="1295" r="3.8" fill="#C81E1E" stroke="none" stroke-width="1.5"/>
+<circle cx="1990" cy="1295" r="3.8" fill="#C81E1E" stroke="none" stroke-width="1.5"/>
+</g>
+<g data-group="eyes" data-item="c_leds" class="checkable">
+<line x1="1840" y1="1295" x2="1840" y2="1320" stroke="#C81E1E" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="1840" y1="1320" x2="1840" y2="1335" stroke="#840000" stroke-width="2.2" stroke-linecap="round"/>
+<polygon points="1829,1335 1851,1335 1840,1353" fill="#475569" stroke="#840000" stroke-width="1.8"/>
+<line x1="1829" y1="1353" x2="1851" y2="1353" stroke="#840000" stroke-width="2.6" stroke-linecap="round"/>
+<line x1="1840" y1="1353" x2="1840" y2="1368" stroke="#840000" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="1852" y1="1342" x2="1861" y2="1334" stroke="#475569" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="1853" y1="1349" x2="1862" y2="1341" stroke="#475569" stroke-width="1.8" stroke-linecap="round"/>
+<text x="1825" y="1341" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="11.5" font-weight="800" fill="#840000" text-anchor="end">D2L</text>
+<text x="1825" y="1356" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="11" font-weight="700" fill="#0F172A" text-anchor="end">Left</text>
+<line x1="1990" y1="1295" x2="1990" y2="1320" stroke="#C81E1E" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="1990" y1="1320" x2="1990" y2="1335" stroke="#840000" stroke-width="2.2" stroke-linecap="round"/>
+<polygon points="1979,1335 2001,1335 1990,1353" fill="#475569" stroke="#840000" stroke-width="1.8"/>
+<line x1="1979" y1="1353" x2="2001" y2="1353" stroke="#840000" stroke-width="2.6" stroke-linecap="round"/>
+<line x1="1990" y1="1353" x2="1990" y2="1368" stroke="#840000" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="2002" y1="1342" x2="2011" y2="1334" stroke="#475569" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="2003" y1="1349" x2="2012" y2="1341" stroke="#475569" stroke-width="1.8" stroke-linecap="round"/>
+<text x="1975" y="1341" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="11.5" font-weight="800" fill="#840000" text-anchor="end">D2R</text>
+<text x="1975" y="1356" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="11" font-weight="700" fill="#0F172A" text-anchor="end">Right</text>
+</g>
+<g data-group="eyes" data-item="c_led_res" class="checkable">
+<line x1="1840" y1="1368" x2="1840" y2="1414" stroke="#840000" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="1840" y1="1414" x2="1840" y2="1428" stroke="#840000" stroke-width="2.2" stroke-linecap="round"/>
+<rect x="1830" y="1428" width="20" height="44" fill="#FFFDF0" stroke="#840000" stroke-width="2.2" rx="2"/>
+<line x1="1840" y1="1472" x2="1840" y2="1486" stroke="#840000" stroke-width="2.2" stroke-linecap="round"/>
+<text x="1856" y="1444" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="12.5" font-weight="800" fill="#840000" text-anchor="start">R18</text>
+<text x="1856" y="1461" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="13" font-weight="800" fill="#0F172A" text-anchor="start">per LED</text>
+<line x1="1840" y1="1486" x2="1840" y2="1525" stroke="transparent" stroke-width="16" stroke-linecap="round"/>
+<line x1="1840" y1="1486" x2="1840" y2="1525" stroke="#475569" stroke-width="3.4" stroke-linecap="round"/>
+<line x1="1840" y1="1486" x2="1840" y2="1525" stroke="#F8FAFC" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="1990" y1="1368" x2="1990" y2="1414" stroke="#840000" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="1990" y1="1414" x2="1990" y2="1428" stroke="#840000" stroke-width="2.2" stroke-linecap="round"/>
+<rect x="1980" y="1428" width="20" height="44" fill="#FFFDF0" stroke="#840000" stroke-width="2.2" rx="2"/>
+<line x1="1990" y1="1472" x2="1990" y2="1486" stroke="#840000" stroke-width="2.2" stroke-linecap="round"/>
+<text x="2006" y="1444" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="12.5" font-weight="800" fill="#840000" text-anchor="start">R19</text>
+<text x="2006" y="1461" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="13" font-weight="800" fill="#0F172A" text-anchor="start">per LED</text>
+<line x1="1990" y1="1486" x2="1990" y2="1525" stroke="transparent" stroke-width="16" stroke-linecap="round"/>
+<line x1="1990" y1="1486" x2="1990" y2="1525" stroke="#475569" stroke-width="3.4" stroke-linecap="round"/>
+<line x1="1990" y1="1486" x2="1990" y2="1525" stroke="#F8FAFC" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="1840" y1="1525" x2="1990" y2="1525" stroke="transparent" stroke-width="16" stroke-linecap="round"/>
+<line x1="1840" y1="1525" x2="1990" y2="1525" stroke="#475569" stroke-width="3.6" stroke-linecap="round"/>
+<line x1="1840" y1="1525" x2="1990" y2="1525" stroke="#F8FAFC" stroke-width="1.7000000000000002" stroke-linecap="round"/>
+<circle cx="1915.0" cy="1525" r="4.2" fill="#F8FAFC" stroke="#475569" stroke-width="1.4"/>
+<line x1="1915.0" y1="1525" x2="1915.0" y2="1578" stroke="transparent" stroke-width="16" stroke-linecap="round"/>
+<line x1="1915.0" y1="1525" x2="1915.0" y2="1578" stroke="#475569" stroke-width="3.6" stroke-linecap="round"/>
+<line x1="1915.0" y1="1525" x2="1915.0" y2="1578" stroke="#F8FAFC" stroke-width="1.7000000000000002" stroke-linecap="round"/>
+</g>
+<g data-group="eyes" data-item="c_mosfets" class="checkable">
+<circle cx="1903.0" cy="1610" r="26" fill="#FFFDF0" stroke="#840000" stroke-width="2"/>
+<line x1="1891.0" y1="1596" x2="1891.0" y2="1624" stroke="#840000" stroke-width="2.6" stroke-linecap="round"/>
+<line x1="1867.0" y1="1620" x2="1891.0" y2="1620" stroke="#840000" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="1899.0" y1="1595" x2="1899.0" y2="1604" stroke="#840000" stroke-width="2.6" stroke-linecap="round"/>
+<line x1="1899.0" y1="1607" x2="1899.0" y2="1614" stroke="#840000" stroke-width="2.6" stroke-linecap="round"/>
+<line x1="1899.0" y1="1617" x2="1899.0" y2="1625" stroke="#840000" stroke-width="2.6" stroke-linecap="round"/>
+<line x1="1899.0" y1="1600" x2="1915.0" y2="1600" stroke="#840000" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="1915.0" y1="1600" x2="1915.0" y2="1578" stroke="#840000" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="1899.0" y1="1620" x2="1915.0" y2="1620" stroke="#840000" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="1899.0" y1="1610" x2="1915.0" y2="1610" stroke="#840000" stroke-width="2" stroke-linecap="round"/>
+<line x1="1915.0" y1="1610" x2="1915.0" y2="1642" stroke="#840000" stroke-width="2.4" stroke-linecap="round"/>
+<polygon points="1900.0,1610 1908.0,1606 1908.0,1614" fill="#840000"/>
+<text x="1919.0" y="1594" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="10.5" font-weight="700" fill="#475569" text-anchor="start">D</text>
+<text x="1887.0" y="1614" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="10.5" font-weight="700" fill="#475569" text-anchor="end">G</text>
+<text x="1919.0" y="1634" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="10.5" font-weight="700" fill="#475569" text-anchor="start">S</text>
+<text x="1935.0" y="1606" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="13" font-weight="800" fill="#840000" text-anchor="start">Q4</text>
+<text x="1935.0" y="1623" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="12.5" font-weight="800" fill="#0F172A" text-anchor="start">AO3400</text>
+<line x1="1915.0" y1="1642" x2="1915.0" y2="1730" stroke="#1E293B" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="1915.0" y1="1730" x2="1915.0" y2="1742" stroke="#1E293B" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="1900.0" y1="1742" x2="1930.0" y2="1742" stroke="#1E293B" stroke-width="2.8" stroke-linecap="round"/>
+<line x1="1905.0" y1="1748" x2="1925.0" y2="1748" stroke="#1E293B" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="1910.5" y1="1754" x2="1919.5" y2="1754" stroke="#1E293B" stroke-width="2.2" stroke-linecap="round"/>
+<text x="1915.0" y="1769" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="12" font-weight="800" fill="#1E293B" text-anchor="middle">GND</text>
+</g>
+<g data-group="eyes" data-item="w_eye_w" class="checkable">
+<polygon points="1697,1620 1685,1607.0 1611,1607.0 1611,1633.0 1685,1633.0" fill="#F8FAFC" stroke="#475569" stroke-width="2"/>
+<text x="1646.0" y="1624.5" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="12.5" font-weight="800" fill="#334155" text-anchor="middle">EYE_W</text>
+<line x1="1697" y1="1620" x2="1735" y2="1620" stroke="transparent" stroke-width="16" stroke-linecap="round"/>
+<line x1="1697" y1="1620" x2="1735" y2="1620" stroke="#475569" stroke-width="3.4" stroke-linecap="round"/>
+<line x1="1697" y1="1620" x2="1735" y2="1620" stroke="#F8FAFC" stroke-width="1.5" stroke-linecap="round"/>
+</g>
+<g data-group="eyes" data-item="c_gate_res" class="checkable">
+<line x1="1735" y1="1620" x2="1751" y2="1620" stroke="#840000" stroke-width="2.2" stroke-linecap="round"/>
+<rect x="1751" y="1610" width="44" height="20" fill="#FFFDF0" stroke="#840000" stroke-width="2.2" rx="2"/>
+<line x1="1795" y1="1620" x2="1811" y2="1620" stroke="#840000" stroke-width="2.2" stroke-linecap="round"/>
+<text x="1773" y="1592" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="12.5" font-weight="800" fill="#840000" text-anchor="middle">R7</text>
+<text x="1773" y="1606" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="13" font-weight="800" fill="#0F172A" text-anchor="middle">100 Ω</text>
+<line x1="1811" y1="1620" x2="1867.0" y2="1620" stroke="transparent" stroke-width="16" stroke-linecap="round"/>
+<line x1="1811" y1="1620" x2="1867.0" y2="1620" stroke="#475569" stroke-width="3.4" stroke-linecap="round"/>
+<line x1="1811" y1="1620" x2="1867.0" y2="1620" stroke="#F8FAFC" stroke-width="1.5" stroke-linecap="round"/>
+<circle cx="1835" cy="1620" r="4" fill="#F8FAFC" stroke="#475569" stroke-width="1.4"/>
+<line x1="1835" y1="1620" x2="1835" y2="1642" stroke="#840000" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="1835" y1="1642" x2="1835" y2="1656" stroke="#840000" stroke-width="2.2" stroke-linecap="round"/>
+<rect x="1825" y="1656" width="20" height="44" fill="#FFFDF0" stroke="#840000" stroke-width="2.2" rx="2"/>
+<line x1="1835" y1="1700" x2="1835" y2="1714" stroke="#840000" stroke-width="2.2" stroke-linecap="round"/>
+<text x="1819" y="1672" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="12.5" font-weight="800" fill="#840000" text-anchor="end">R11</text>
+<text x="1819" y="1689" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="13" font-weight="800" fill="#0F172A" text-anchor="end">10 kΩ</text>
+<line x1="1835" y1="1714" x2="1835" y2="1730" stroke="#1E293B" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="1835" y1="1730" x2="1835" y2="1742" stroke="#1E293B" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="1820" y1="1742" x2="1850" y2="1742" stroke="#1E293B" stroke-width="2.8" stroke-linecap="round"/>
+<line x1="1825" y1="1748" x2="1845" y2="1748" stroke="#1E293B" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="1830.5" y1="1754" x2="1839.5" y2="1754" stroke="#1E293B" stroke-width="2.2" stroke-linecap="round"/>
+<text x="1835" y="1769" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="12" font-weight="800" fill="#1E293B" text-anchor="middle">GND</text>
+</g>
+<text x="1627" y="1840" font-family="'Segoe UI', Arial, sans-serif" font-size="11" font-weight="400" fill="#475569" text-anchor="start">* G/B: starting values, measure current per branch.</text>
+<text x="1627" y="1858" font-family="'Segoe UI', Arial, sans-serif" font-size="11" font-weight="400" fill="#475569" text-anchor="start">  W: size series resistor for your white LEDs.</text>
+</g>
+<rect x="2130" y="1215" width="600" height="315" fill="#FAFCFF" stroke="#334155" stroke-width="1.5" rx="4"/>
+<text x="2148" y="1243" font-family="'Segoe UI', Arial, sans-serif" font-size="13.5" font-weight="800" fill="#334155" text-anchor="start">COMPONENT PINOUTS (TOP VIEW)</text>
+<line x1="2146" y1="1253" x2="2714" y2="1253" stroke="#CBD5E1" stroke-width="1.2" stroke-linecap="round"/>
+<text x="2265" y="1281" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="12.5" font-weight="800" fill="#840000" text-anchor="middle">AO3400 (SOT-23)</text>
+<rect x="2231" y="1340" width="68" height="40" fill="#1E293B" stroke="#0F172A" stroke-width="1.5" rx="3"/>
+<text x="2265" y="1364" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="11" font-weight="700" fill="#F8FAFC" text-anchor="middle">AO3400</text>
+<rect x="2257" y="1326" width="16" height="14" fill="#CBD5E1" stroke="#334155" stroke-width="1"/>
+<text x="2265" y="1320" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="11" font-weight="800" fill="#004B8D" text-anchor="middle">3: Drain (R_ser L+R)</text>
+<rect x="2237" y="1380" width="16" height="14" fill="#CBD5E1" stroke="#334155" stroke-width="1"/>
+<rect x="2277" y="1380" width="16" height="14" fill="#CBD5E1" stroke="#334155" stroke-width="1"/>
+<text x="2154" y="1412" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="11" font-weight="800" fill="#004B8D" text-anchor="start">1: Gate (100Ω)</text>
+<text x="2382" y="1412" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="11" font-weight="800" fill="#1E293B" text-anchor="end">2: Source-&gt;GND</text>
+<text x="2265" y="1442" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="10.5" font-weight="400" fill="#475569" text-anchor="middle">R_DS(on) &lt; 50 mΩ (~2 mV @ 40 mA)</text>
+<line x1="2416" y1="1267" x2="2416" y2="1513" stroke="#CBD5E1" stroke-width="1.2" stroke-linecap="round"/>
+<text x="2436" y="1283" font-family="'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="800" fill="#0F172A" text-anchor="start">4-Pin RGB LED (2×5×5 mm)</text>
+<text x="2436" y="1317" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="11.5" font-weight="700" fill="#DC2626" text-anchor="start">Pin 1: R− (Cathode -&gt; 68 Ω)</text>
+<text x="2436" y="1345" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="11.5" font-weight="800" fill="#C81E1E" text-anchor="start">Pin 2: +CA (+3.3 V · longest leg)</text>
+<text x="2436" y="1373" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="11.5" font-weight="700" fill="#16A34A" text-anchor="start">Pin 3: G− (Cathode -&gt; 10–15 Ω*)</text>
+<text x="2436" y="1401" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="11.5" font-weight="700" fill="#2563EB" text-anchor="start">Pin 4: B− (Cathode -&gt; 10–15 Ω*)</text>
+<text x="2436" y="1439" font-family="'Segoe UI', Arial, sans-serif" font-size="11" font-weight="400" fill="#475569" text-anchor="start">White LEDs (D2L/R): check Vf &amp; current</text>
+<text x="2436" y="1467" font-family="'Segoe UI', Arial, sans-serif" font-size="11" font-weight="700" fill="#C81E1E" text-anchor="start">Total budget: ~300 mA cont. @ 3.3 V</text>
+<text x="2436" y="1491" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="10.5" font-weight="400" fill="#004B8D" text-anchor="start">Sorted list: docs/mask-verbindungsliste.md</text>
+<rect x="2130" y="1560" width="600" height="355" fill="#FFFFFF" stroke="#334155" stroke-width="2.2"/>
+<line x1="2130" y1="1632" x2="2730" y2="1632" stroke="#334155" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="2130" y1="1725" x2="2730" y2="1725" stroke="#334155" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="2130" y1="1805" x2="2730" y2="1805" stroke="#334155" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="2430" y1="1725" x2="2430" y2="1915" stroke="#334155" stroke-width="1.4" stroke-linecap="round"/>
+<text x="2148" y="1590" font-family="'Segoe UI', Arial, sans-serif" font-size="18" font-weight="800" fill="#0F172A" text-anchor="start">IRON MAN HELMET HUD — MASK (SCHEMATIC)</text>
+<text x="2148" y="1616" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="12.5" font-weight="700" fill="#004B8D" text-anchor="start">ESP32-S3-WROOM-1/1U-N16R8 · ST7789 · MPU-92.65 · 4× AO3400</text>
+<text x="2148" y="1658" font-family="'Segoe UI', Arial, sans-serif" font-size="11" font-weight="700" fill="#64748B" text-anchor="start">ARCHITECTURE &amp; POWER</text>
+<text x="2148" y="1682" font-family="'Segoe UI', Arial, sans-serif" font-size="12" font-weight="700" fill="#0F172A" text-anchor="start">• 3.3 V buck regulator (&gt;= 800 mA) sits in HELMET (no regulator in mask)</text>
+<text x="2148" y="1705" font-family="'Segoe UI', Arial, sans-serif" font-size="12" font-weight="400" fill="#0F172A" text-anchor="start">• 4-wire hinge (J1): +3.3 V, GND, UART TX (P10), UART RX (P11)</text>
+<text x="2148" y="1750" font-family="'Segoe UI', Arial, sans-serif" font-size="10.5" font-weight="700" fill="#64748B" text-anchor="start">COMPONENT COUNT</text>
+<text x="2148" y="1774" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="12" font-weight="700" fill="#0F172A" text-anchor="start">U1-U3, J1-J2, Q1-Q4 (4× AO3400)</text>
+<text x="2148" y="1794" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="12" font-weight="700" fill="#0F172A" text-anchor="start">R1-R19 (19× R), C1-C3 (3× C)</text>
+<text x="2448" y="1750" font-family="'Segoe UI', Arial, sans-serif" font-size="10.5" font-weight="700" fill="#64748B" text-anchor="start">SIMPLIFICATIONS</text>
+<text x="2448" y="1774" font-family="'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="700" fill="#047857" text-anchor="start">• No ext. I²C pull-ups</text>
+<text x="2448" y="1794" font-family="'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="700" fill="#047857" text-anchor="start">• No RST/BOOT buttons</text>
+<text x="2148" y="1832" font-family="'Segoe UI', Arial, sans-serif" font-size="10.5" font-weight="700" fill="#64748B" text-anchor="start">DOCUMENT</text>
+<text x="2148" y="1858" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="12.5" font-weight="700" fill="#0F172A" text-anchor="start">esp32s3-mask-complete-wiring</text>
+<text x="2148" y="1884" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="11" font-weight="400" fill="#004B8D" text-anchor="start">Solder list: docs/mask-verbindungsliste.md</text>
+<text x="2448" y="1832" font-family="'Segoe UI', Arial, sans-serif" font-size="10.5" font-weight="700" fill="#64748B" text-anchor="start">SHEET / LICENSE</text>
+<text x="2448" y="1858" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="12.5" font-weight="700" fill="#0F172A" text-anchor="start">Sheet 1 / 1  (2800 × 1980)</text>
+<text x="2448" y="1884" font-family="'Segoe UI', Arial, sans-serif" font-size="11" font-weight="400" fill="#475569" text-anchor="start">MIT License · Iron Man Helmet HUD</text>
+</svg>

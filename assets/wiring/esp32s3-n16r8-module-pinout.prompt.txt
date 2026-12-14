@@ -1,0 +1,66 @@
+Built-in Imagegen edit of a rendered atomic14 source PDF. Adapted graphic: CC BY-SA 4.0.
+
+Use case: precise-object-edit, engineering pinout annotation.
+Edit target: the rendered original atomic14 ESP32-S3 pinout. The user wants THIS kind of true physical module pinout, not a block-diagram infographic. Keep the module centered with ANTENNA AT TOP, 14 physical pads on LEFT, 12 physical pads along BOTTOM, 14 physical pads on RIGHT, EXACTLY the reference footprint. Preserve pad order, leadouts and positions rigorously. Do not relocate all pins into side rows. No phantom pads. Cleanly replace the ADC/RTC/touch alternate-function tags with OUR project signal labels below, color-coded by function. Make a crisp large high-resolution poster, white background, legible labels. Expand whitespace/canvas if needed, show ALL pins. Physical pad numbers MUST be distinct from GPIO numbers. Header "Iron Man Maske · ESP32-S3-WROOM-1-N16R8". Subtitle "Draufsicht · Antenne oben · Modul-Padnummer ≠ GPIO".
+Module shield text should say "ESP32-S3-WROOM-1" and "N16R8 · 16 MB Flash / 8 MB PSRAM", not WROOM-2. Remove fake QR/code/Chinese text to create space. A small actual EPAD inset or dashed marker inside shield may say "Pad 41 (Unterseite) → GND", clearly NOT another external edge pad.
+
+EXACT physical pad order and project assignment:
+LEFT side, TOP to BOTTOM (14 pads):
+1 GND — PSU− / gemeinsame Masse
+2 3V3 — PSU+ 3,3 V
+3 EN — Reset / RC
+4 GPIO4 — Augen R (beide)
+5 GPIO5 — Augen G (beide)
+6 GPIO6 — Augen B (beide)
+7 GPIO7 — Augen W (beide)
+8 GPIO15 — frei
+9 GPIO16 — frei
+10 GPIO17 — UART TX → Hauptcontroller RX
+11 GPIO18 — UART RX ← Hauptcontroller TX
+12 GPIO8 — IMU SDA
+13 GPIO19 — USB D− (über 22 Ω)
+14 GPIO20 — USB D+ (über 22 Ω)
+
+RIGHT side TOP to BOTTOM (pad numbers descend, 14 pads):
+40 GND — gemeinsame Masse
+39 GPIO1 — frei
+38 GPIO2 — frei
+37 GPIO43 — Reserve / UART0 TX
+36 GPIO44 — Reserve / UART0 RX
+35 GPIO42 — frei
+34 GPIO41 — frei
+33 GPIO40 — frei
+32 GPIO39 — frei
+31 GPIO38 — frei
+30 GPIO37 — PSRAM · NICHT VERBINDEN
+29 GPIO36 — PSRAM · NICHT VERBINDEN
+28 GPIO35 — PSRAM · NICHT VERBINDEN
+27 GPIO0 — BOOT-Taster nach GND
+
+BOTTOM edge LEFT to RIGHT (12 pads):
+15 GPIO3 — Boot-Pin reserviert
+16 GPIO46 — Boot-Pin / Download LOW
+17 GPIO9 — IMU SCL
+18 GPIO10 — frei
+19 GPIO11 — Display MOSI
+20 GPIO12 — Display SCLK
+21 GPIO13 — Display DC
+22 GPIO14 — Display RST
+23 GPIO21 — frei
+24 GPIO47 — frei
+25 GPIO48 — frei
+26 GPIO45 — Boot-Pin reserviert
+
+Bottom pad leadouts and labels may be vertical like the reference or neatly staggered, but MUST each connect to the exact corresponding physical pad with no crossings or ambiguity. Include all twelve, no missing/duplicated GPIO. Color assignment labels: display cyan; eyes violet; UART orange; IMU green; USB blue; power red/black; unused pale grey; internal PSRAM red with warning mark. The small numbers 1..40 are MODULE PADS, not GPIO.
+Concise separate footer notes, readable:
+"Display CS direkt an GND · kein MISO"
+"Augen: 4 gemeinsame Steuersignale → Transistorstufen, keine LEDs direkt an GPIO"
+"IMU: SDA/SCL mit Pull-ups nach 3,3 V"
+"USB-Stecker: 1 VBUS = NC · 2 D− · 3 D+ · 4 GND"
+"Versorgung nur vom Labornetzteil: 3,3 V · USB-5 V nicht ans Modul"
+"EN: 10 kΩ nach 3,3 V + 1 µF nach GND; RESET-Taster EN–GND"
+"GPIO0: 10 kΩ nach 3,3 V; BOOT nach GND. GPIO46 für Download LOW."
+"Geplante Belegung · UART/IMU-Treiber noch offen · Aufbau noch nicht geprüft"
+
+Attribution small but readable at bottom: "Vorlage: atomic14/esp32-s3-pinouts · angepasst für dieses Projekt · CC BY-SA 4.0".
+Do not include inaccurate current ratings from source. Keep this a PHYSICAL module pinout. Do not convert to cards circling a symbolic module. No power circuit drawing, no invented power connectors, no waveform embellishments. Every assigned GPIO and physical pad must match the exact list.

@@ -1,0 +1,247 @@
+[
+  {
+    "path": "/app.js",
+    "raw": 42389,
+    "gzip": 12648
+  },
+  {
+    "path": "/apple-touch-icon.png",
+    "raw": 27146,
+    "gzip": 27174
+  },
+  {
+    "path": "/assets/eyes-0.webp",
+    "raw": 2466,
+    "gzip": 2379
+  },
+  {
+    "path": "/assets/eyes-1.webp",
+    "raw": 2504,
+    "gzip": 2471
+  },
+  {
+    "path": "/assets/eyes-10.webp",
+    "raw": 1846,
+    "gzip": 1813
+  },
+  {
+    "path": "/assets/eyes-11.webp",
+    "raw": 2174,
+    "gzip": 2141
+  },
+  {
+    "path": "/assets/eyes-12.webp",
+    "raw": 2206,
+    "gzip": 2117
+  },
+  {
+    "path": "/assets/eyes-13.webp",
+    "raw": 2432,
+    "gzip": 2348
+  },
+  {
+    "path": "/assets/eyes-14.webp",
+    "raw": 2290,
+    "gzip": 2203
+  },
+  {
+    "path": "/assets/eyes-15.webp",
+    "raw": 2126,
+    "gzip": 2039
+  },
+  {
+    "path": "/assets/eyes-16.webp",
+    "raw": 2088,
+    "gzip": 2051
+  },
+  {
+    "path": "/assets/eyes-17.webp",
+    "raw": 2214,
+    "gzip": 2180
+  },
+  {
+    "path": "/assets/eyes-18.webp",
+    "raw": 2204,
+    "gzip": 2167
+  },
+  {
+    "path": "/assets/eyes-19.webp",
+    "raw": 2502,
+    "gzip": 2418
+  },
+  {
+    "path": "/assets/eyes-2.webp",
+    "raw": 2416,
+    "gzip": 2325
+  },
+  {
+    "path": "/assets/eyes-20.webp",
+    "raw": 2300,
+    "gzip": 2215
+  },
+  {
+    "path": "/assets/eyes-3.webp",
+    "raw": 2392,
+    "gzip": 2300
+  },
+  {
+    "path": "/assets/eyes-4.webp",
+    "raw": 2004,
+    "gzip": 1969
+  },
+  {
+    "path": "/assets/eyes-5.webp",
+    "raw": 2192,
+    "gzip": 2158
+  },
+  {
+    "path": "/assets/eyes-6.webp",
+    "raw": 2070,
+    "gzip": 2034
+  },
+  {
+    "path": "/assets/eyes-7.webp",
+    "raw": 2162,
+    "gzip": 2127
+  },
+  {
+    "path": "/assets/eyes-8.webp",
+    "raw": 2308,
+    "gzip": 2269
+  },
+  {
+    "path": "/assets/eyes-9.webp",
+    "raw": 2294,
+    "gzip": 2199
+  },
+  {
+    "path": "/assets/helmet-0.webp",
+    "raw": 14894,
+    "gzip": 14637
+  },
+  {
+    "path": "/assets/helmet-1.webp",
+    "raw": 15114,
+    "gzip": 14849
+  },
+  {
+    "path": "/assets/helmet-10.webp",
+    "raw": 17104,
+    "gzip": 16930
+  },
+  {
+    "path": "/assets/helmet-11.webp",
+    "raw": 17258,
+    "gzip": 17107
+  },
+  {
+    "path": "/assets/helmet-12.webp",
+    "raw": 17560,
+    "gzip": 17446
+  },
+  {
+    "path": "/assets/helmet-13.webp",
+    "raw": 17766,
+    "gzip": 17656
+  },
+  {
+    "path": "/assets/helmet-14.webp",
+    "raw": 17874,
+    "gzip": 17790
+  },
+  {
+    "path": "/assets/helmet-15.webp",
+    "raw": 17978,
+    "gzip": 17922
+  },
+  {
+    "path": "/assets/helmet-16.webp",
+    "raw": 18298,
+    "gzip": 18264
+  },
+  {
+    "path": "/assets/helmet-17.webp",
+    "raw": 18320,
+    "gzip": 18293
+  },
+  {
+    "path": "/assets/helmet-18.webp",
+    "raw": 18618,
+    "gzip": 18609
+  },
+  {
+    "path": "/assets/helmet-19.webp",
+    "raw": 18804,
+    "gzip": 18799
+  },
+  {
+    "path": "/assets/helmet-2.webp",
+    "raw": 15252,
+    "gzip": 15001
+  },
+  {
+    "path": "/assets/helmet-20.webp",
+    "raw": 18816,
+    "gzip": 18815
+  },
+  {
+    "path": "/assets/helmet-3.webp",
+    "raw": 15726,
+    "gzip": 15481
+  },
+  {
+    "path": "/assets/helmet-4.webp",
+    "raw": 16244,
+    "gzip": 16000
+  },
+  {
+    "path": "/assets/helmet-5.webp",
+    "raw": 16180,
+    "gzip": 15949
+  },
+  {
+    "path": "/assets/helmet-6.webp",
+    "raw": 16728,
+    "gzip": 16473
+  },
+  {
+    "path": "/assets/helmet-7.webp",
+    "raw": 17000,
+    "gzip": 16761
+  },
+  {
+    "path": "/assets/helmet-8.webp",
+    "raw": 17084,
+    "gzip": 16861
+  },
+  {
+    "path": "/assets/helmet-9.webp",
+    "raw": 17068,
+    "gzip": 16880
+  },
+  {
+    "path": "/assets/images.json",
+    "raw": 328,
+    "gzip": 252
+  },
+  {
+    "path": "/eyes.json",
+    "raw": 227,
+    "gzip": 175
+  },
+  {
+    "path": "/index.html",
+    "raw": 29706,
+    "gzip": 6493
+  },
+  {
+    "path": "/state.js",
+    "raw": 2581,
+    "gzip": 1016
+  },
+  {
+    "path": "/style.css",
+    "raw": 28301,
+    "gzip": 5969
+  }
+]

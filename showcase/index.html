@@ -1,0 +1,398 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Iron Man helmet project — sculpt, print, motorised faceplate, RGBW eyes and a beam-splitter HUD.">
+  <title>MARK · Iron Man Helmet &amp; HUD</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><polygon points='16,2 29,9.5 29,22.5 16,30 3,22.5 3,9.5' fill='none' stroke='%2300e5ff' stroke-width='2.5'/></svg>">
+  <link rel="stylesheet" href="./styles.css">
+  <script>
+    // Opened from disk? Browsers refuse to load ES modules over file://, which
+    // used to leave the loading overlay up forever with no explanation.
+    (function () {
+      function explain(message) {
+        var loader = document.getElementById('loader');
+        if (!loader || loader.classList.contains('done')) return;
+        var label = loader.querySelector('.loader-label');
+        var detail = loader.querySelector('.loader-detail');
+        if (label) label.textContent = 'LOCAL SERVER REQUIRED';
+        if (detail) detail.innerHTML = message;
+      }
+      window.__showcaseBootHint = function () {
+        explain('Browsers block 3D modules on <code>file://</code>. Start <code>open_showcase.bat</code> and open ' +
+          '<a href="http://127.0.0.1:8780/showcase/">http://127.0.0.1:8780/showcase/</a>.');
+      };
+      window.addEventListener('error', function (event) {
+        if (event.target && event.target.tagName === 'SCRIPT') window.__showcaseBootHint();
+      }, true);
+      if (location.protocol === 'file:') window.addEventListener('DOMContentLoaded', window.__showcaseBootHint);
+    })();
+  </script>
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "/node_modules/three/build/three.module.js",
+        "three/addons/": "/node_modules/three/examples/jsm/"
+      }
+    }
+  </script>
+</head>
+<body>
+  <!-- Fixed 3D Studio Viewport -->
+  <div id="stage-wrap" aria-hidden="true">
+    <canvas id="helmet-canvas"></canvas>
+    <div class="stage-vignette"></div>
+    <div class="stage-grid"></div>
+    <div class="reticle-corners">
+      <span></span><span></span><span></span><span></span>
+    </div>
+  </div>
+
+  <!-- Loading Overlay -->
+  <div id="loader" class="loader-overlay" role="status" aria-live="polite">
+    <div class="loader-card">
+      <div class="hex-spinner">
+        <svg viewBox="0 0 100 100">
+          <polygon class="hex-outer" points="50,6 90,28 90,72 50,94 10,72 10,28"/>
+          <polygon class="hex-inner" points="50,22 76,36 76,64 50,78 24,64 24,36"/>
+        </svg>
+      </div>
+      <div class="loader-label" data-i18n="loader.label">LOADING HELMET</div>
+      <div class="loader-bar"><div id="loader-fill"></div></div>
+      <div id="loader-detail" class="loader-detail" data-i18n="loader.detail">Blender geometry &amp; PBR textures …</div>
+    </div>
+  </div>
+
+  <!-- Top Navigation & Quick Mode Controls -->
+  <header class="topbar">
+    <a href="#chapter-hero" class="brand">
+      <span class="brand-hex"></span>
+      <span>
+        <strong>MARK · HELMET HUD</strong>
+        <small data-i18n="brand.sub">3D SCULPT · DUAL ESP32</small>
+      </span>
+    </a>
+
+    <nav class="chapter-nav" aria-label="Chapters">
+      <button data-target="chapter-hero" class="active" data-i18n="nav.overview">01 Overview</button>
+      <button data-target="chapter-eyes" data-i18n="nav.eyes">02 Eyes</button>
+      <button data-target="chapter-faceplate" data-i18n="nav.faceplate">03 Faceplate</button>
+      <button data-target="chapter-mcu" data-i18n="nav.electronics">04 Electronics</button>
+      <button data-target="chapter-hud" data-i18n="nav.hud">05 HUD</button>
+      <button data-target="chapter-arch" data-i18n="nav.system">06 System</button>
+    </nav>
+
+    <div class="topbar-actions">
+      <button id="btn-xray" class="pill-btn" aria-pressed="false" title="X-ray view of the shell" data-i18n-title="btn.xray.title">
+        <span class="dot"></span><span data-i18n="btn.xray">X-ray</span>
+      </button>
+      <button id="btn-pov" class="pill-btn accent" aria-pressed="false" title="Inside-the-helmet HUD view" data-i18n-title="btn.pov.title">
+        <span class="dot"></span><span data-i18n="btn.pov">Helmet POV</span>
+      </button>
+      <button id="btn-orbit" class="pill-btn accent" aria-pressed="false" title="Free 360° camera" data-i18n-title="btn.orbit.title">
+        <span class="dot"></span><span data-i18n="btn.orbit">360° Inspect</span>
+      </button>
+      <div class="lang-switch" role="group" aria-label="Language / Sprache" title="Language / Sprache">
+        <svg class="lang-globe" viewBox="0 0 24 24" aria-hidden="true">
+          <circle cx="12" cy="12" r="9"/>
+          <path d="M3 12h18M12 3c2.6 2.6 2.6 15.4 0 18M12 3c-2.6 2.6-2.6 15.4 0 18"/>
+        </svg>
+        <button class="lang-btn" data-lang="en" aria-pressed="true">EN</button>
+        <button class="lang-btn" data-lang="de" aria-pressed="false">DE</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Live Telemetry Status Pill (Bottom Left) -->
+  <aside class="telemetry-hud" aria-label="Live model status">
+    <div class="tele-row">
+      <span class="tele-k" data-i18n="tele.eyes">EYES</span>
+      <span id="tele-eyes" class="tele-v">STANDBY</span>
+    </div>
+    <div class="tele-row">
+      <span class="tele-k" data-i18n="tele.face">FACEPLATE</span>
+      <span id="tele-face" class="tele-v">CLOSED</span>
+    </div>
+    <div class="tele-row">
+      <span class="tele-k">MCU</span>
+      <span id="tele-mcu" class="tele-v">S3-N16R8 · MPU-92.65</span>
+    </div>
+    <div class="tele-row">
+      <span class="tele-k">HUD</span>
+      <span id="tele-hud" class="tele-v">ST7789 · 240×135</span>
+    </div>
+  </aside>
+
+  <!-- Orbit Hint Banner (visible only in 360° Free Explore Mode) -->
+  <div id="orbit-banner" class="orbit-banner" hidden>
+    <span><strong data-i18n="orbit.title">360° INSPECTION</strong> · <span data-i18n="orbit.hint">Drag · Wheel · Right click</span></span>
+    <div class="orbit-quick-toggles">
+      <button id="orbit-eyes-btn" class="mini-btn" data-i18n="orbit.eyes">Eyes</button>
+      <button id="orbit-face-btn" class="mini-btn" data-i18n="orbit.mask">Mask</button>
+      <button id="orbit-hud-btn" class="mini-btn" data-i18n="orbit.hud">HUD</button>
+      <button id="orbit-exit-btn" class="mini-btn close" data-i18n="orbit.exit">Back ✕</button>
+    </div>
+  </div>
+
+  <!-- In-Helmet HUD POV Banner (visible only in Helmet POV Mode) -->
+  <div id="pov-banner" class="orbit-banner" hidden>
+    <span><strong data-i18n="pov.title">IN-HELMET HUD POV</strong> · <span data-i18n="pov.hint">Move mouse for head parallax</span></span>
+    <div class="orbit-quick-toggles">
+      <button id="pov-face-btn" class="mini-btn" data-i18n="orbit.mask">Mask</button>
+      <button id="pov-exit-btn" class="mini-btn close" data-i18n="orbit.exit">Back ✕</button>
+    </div>
+  </div>
+
+  <!-- Right Side Vertical Scroll Rail -->
+  <div class="scroll-rail" aria-hidden="true">
+    <div class="scroll-rail-track"><div id="scroll-rail-fill"></div></div>
+    <span id="scroll-pct">00%</span>
+  </div>
+
+  <!-- Scrollytelling Chapters -->
+  <main id="story">
+    <!-- CHAPTER 0: HERO -->
+    <section id="chapter-hero" class="chapter align-left" data-chapter="0">
+      <div class="story-card hero-card">
+        <div class="eyebrow">
+          <span class="tag" data-i18n="hero.tag">01 / OVERVIEW</span>
+          <span class="tag subtle" data-i18n="hero.sub">MARK 46 INSPIRED</span>
+        </div>
+        <h1><span data-i18n="hero.h1a">Iron Man helmet.</span><br><span class="grad-text" data-i18n="hero.h1b">Sculpt → HUD.</span></h1>
+        <p class="lead" data-i18n="hero.lead">
+          Hand-sculpted, printed and motorised — faceplate, RGBW eyes, beam-splitter HUD.
+        </p>
+
+        <div class="spec-grid">
+          <div class="spec-item">
+            <span class="spec-label" data-i18n="spec.model.k">3D MODEL</span>
+            <strong data-i18n="spec.model.v">Blender custom mesh</strong>
+            <small data-i18n="spec.model.s">6 assemblies</small>
+          </div>
+          <div class="spec-item">
+            <span class="spec-label" data-i18n="spec.mcu.k">CONTROLLER</span>
+            <strong>ESP32-S3-N16R8</strong>
+            <small data-i18n="spec.mcu.s">16 MB flash · 8 MB PSRAM · I²C IMU</small>
+          </div>
+          <div class="spec-item">
+            <span class="spec-label" data-i18n="spec.optics.k">OPTICS</span>
+            <strong>240 × 135 ST7789</strong>
+            <small data-i18n="spec.optics.s">Mark 8.5 tunnel · Fresnel · 45° combiner</small>
+          </div>
+          <div class="spec-item">
+            <span class="spec-label" data-i18n="spec.eyes.k">EYES</span>
+            <strong data-i18n="spec.eyes.v">RGB + white</strong>
+            <small data-i18n="spec.eyes.s">5 kHz · gamma 2.0</small>
+          </div>
+        </div>
+
+        <div class="hero-footer">
+          <a href="#chapter-eyes" class="cta-btn">
+            <span data-i18n="hero.cta">Start exploring</span>
+            <svg viewBox="0 0 24 24"><path d="M12 5v14m-6-6 6 6 6-6"/></svg>
+          </a>
+          <span class="scroll-hint" data-i18n="hero.hint">or just scroll</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- CHAPTER 1: EYES POWER ON -->
+    <section id="chapter-eyes" class="chapter align-right" data-chapter="1">
+      <div class="story-card">
+        <div class="eyebrow">
+          <span class="tag cyan" data-i18n="eyes.tag">02 / EYES</span>
+          <span class="tag subtle" data-i18n="eyes.sub">LEDC · 4 CHANNELS</span>
+        </div>
+        <h2><span data-i18n="eyes.h2a">Eyes on.</span><br><span data-i18n="eyes.h2b">RGBW in 780 ms.</span></h2>
+        <p data-i18n-html="eyes.body">
+          <strong>780 ms</strong> of flicker, then steady RGBW light.
+        </p>
+
+        <div class="interactive-panel">
+          <div class="panel-head">
+            <span data-i18n="eyes.panel">EYE COLOUR</span>
+            <button id="btn-flicker-test" class="mini-btn" data-i18n="eyes.flicker">⚡ Flicker</button>
+          </div>
+          <div class="swatch-row" role="group" aria-label="Eye colour">
+            <button class="swatch-btn active" data-color="ice" style="--sw:#52d6ff">
+              <span class="sw-dot"></span><span data-i18n="eye.ice">Ice blue</span>
+            </button>
+            <button class="swatch-btn" data-color="white" style="--sw:#eef8ff">
+              <span class="sw-dot"></span><span data-i18n="eye.white">White</span>
+            </button>
+            <button class="swatch-btn" data-color="red" style="--sw:#ff2e43">
+              <span class="sw-dot"></span><span data-i18n="eye.red">Red</span>
+            </button>
+            <button class="swatch-btn" data-color="ota" style="--sw:#36ff8f">
+              <span class="sw-dot"></span><span data-i18n="eye.green">Green</span>
+            </button>
+          </div>
+          <label class="slider-row">
+            <span data-i18n="eyes.brightness">BRIGHTNESS</span>
+            <input id="eyes-brightness" type="range" min="20" max="255" value="220">
+            <output id="eyes-brightness-out">86%</output>
+          </label>
+        </div>
+
+        <ul class="tech-list">
+          <li><span data-i18n="eyes.driver">Driver</span><strong>8× AO3400 · 5 kHz PWM</strong></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- CHAPTER 2: FACEPLATE OPENS (LIGHTS OFF) -->
+    <section id="chapter-faceplate" class="chapter align-left" data-chapter="2">
+      <div class="story-card">
+        <div class="eyebrow">
+          <span class="tag gold" data-i18n="face.tag">03 / MECHANICS</span>
+          <span class="tag subtle" data-i18n="face.sub">FACEPLATE LIFT</span>
+        </div>
+        <h2><span data-i18n="face.h2a">The mask lifts.</span><br><span data-i18n="face.h2b">The light dies.</span></h2>
+        <p data-i18n="face.body">
+          Clears the seam, then swings over the brow — eyes off.
+        </p>
+
+        <div class="interactive-panel">
+          <div class="panel-head">
+            <span data-i18n="face.panel">KINEMATICS</span>
+            <span id="face-angle-readout" class="mono-pill">0.0°</span>
+          </div>
+          <label class="slider-row">
+            <span data-i18n="face.opening">OPENING</span>
+            <input id="face-manual-slider" type="range" min="0" max="100" value="100">
+            <output id="face-manual-out">100%</output>
+          </label>
+          <div class="btn-row">
+            <button id="btn-face-open" class="mini-btn active" data-i18n="face.open">Open ↗</button>
+            <button id="btn-face-close" class="mini-btn" data-i18n="face.close">Close ↙</button>
+          </div>
+        </div>
+
+        <ul class="tech-list">
+          <li><span data-i18n="face.drive">Drive</span><strong data-i18n="face.drive.v">Servos over hinge UART</strong></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- CHAPTER 3: MICROCONTROLLER & IMU HIGHLIGHT -->
+    <section id="chapter-mcu" class="chapter align-right" data-chapter="3">
+      <div class="story-card">
+        <div class="eyebrow">
+          <span class="tag crimson" data-i18n="mcu.tag">04 / ELECTRONICS</span>
+          <span class="tag subtle">S3-N16R8 · MPU-92.65</span>
+        </div>
+        <h2><span data-i18n="mcu.h2a">S3 &amp; IMU sit</span><br><span data-i18n="mcu.h2b">behind the nose bridge.</span></h2>
+        <p data-i18n="mcu.body">
+          In the moving faceplate’s dual-bay pocket: bare ESP32-S3 (shield seated forward) above the MPU-92.65 gyro/accel sensor via local I²C — only UART, 3.3 V and GND cross the hinge.
+        </p>
+
+        <div class="interactive-panel">
+          <div class="panel-head">
+            <span data-i18n="mcu.panel">PIN GROUPS</span>
+          </div>
+          <div class="pin-filter-grid">
+            <button class="pin-btn span-full active" data-pingroup="all" data-i18n="mcu.all">All rails</button>
+            <button class="pin-btn" data-pingroup="eyes" data-i18n="mcu.eyes">Eyes 4–7</button>
+            <button class="pin-btn" data-pingroup="spi" data-i18n="mcu.spi">SPI 11–14</button>
+            <button class="pin-btn" data-pingroup="imu" data-i18n="mcu.imu">I²C IMU 8/9</button>
+            <button class="pin-btn" data-pingroup="uart" data-i18n="mcu.uart">UART 17/18</button>
+          </div>
+          <div id="pin-detail-box" class="pin-detail-box">
+            <strong>ESP32-S3-N16R8 + MPU-92.65</strong> · 240 MHz · 16 MB flash · 8 MB PSRAM · I²C IMU.
+          </div>
+        </div>
+
+        <ul class="tech-list">
+          <li><span>IMU</span><strong>MPU-92.65 · I²C GPIO 8 / 9 · 0x68</strong></li>
+          <li><span>USB</span><strong>D− 19 · D+ 20 · 22 Ω</strong></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- CHAPTER 4: HUD MODULE VISIBLE -->
+    <section id="chapter-hud" class="chapter align-left" data-chapter="4">
+      <div class="story-card hud-story-card">
+        <div class="eyebrow">
+          <span class="tag cyan" data-i18n="hud.tag">05 / HUD</span>
+          <span class="tag subtle" data-i18n="hud.sub">MARK 8.5 TUNNEL · FRESNEL</span>
+        </div>
+        <h2><span data-i18n="hud.h2a">Mark 46 HUD</span><br><span data-i18n="hud.h2b">on beam splitter.</span></h2>
+        <p data-i18n="hud.body">
+          ST7789 240 × 135 inside the Mark 8.5 tunnel — through the Fresnel lens onto the 45° half-mirror combiner.
+        </p>
+
+        <div class="hud-mirror-frame">
+          <div class="hud-mirror-bar">
+            <span>ST7789 · 240×135</span>
+            <span class="live-dot" data-i18n="hud.live">LIVE PARALLAX</span>
+          </div>
+          <canvas id="hud-mirror" width="480" height="270"></canvas>
+          <div class="hud-mirror-foot">
+            <span>EMA 0.8 / 0.2</span>
+            <span id="hud-dist-chip">LIDAR 1250 mm</span>
+            <span id="hud-gyro-chip">GYRO 0.0°/s</span>
+          </div>
+        </div>
+
+        <ul class="tech-list">
+          <li><span data-i18n="hud.engine">UI engine</span><strong>LVGL 8.x · polylines</strong></li>
+          <li><span data-i18n="hud.optics">Optics</span><strong data-i18n="hud.optics.v">Mark 8.5 Tunnel · Fresnel · 45° Combiner</strong></li>
+          <li><span data-i18n="hud.parallax">Parallax</span><strong>MPU-92.65 Gyro · I²C 8/9</strong></li>
+        </ul>
+
+        <div class="btn-row">
+          <button id="btn-enter-pov" class="cta-btn">
+            <span data-i18n="hud.povCta">Inside Helmet POV ↗</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- CHAPTER 5: SYSTEM ARCHITECTURE & FREE INSPECT -->
+    <section id="chapter-arch" class="chapter align-left" data-chapter="5">
+      <div class="story-card arch-card">
+        <div class="eyebrow">
+          <span class="tag gold" data-i18n="arch.tag">06 / SYSTEM</span>
+          <span class="tag subtle" data-i18n="arch.sub">TWO CONTROLLERS</span>
+        </div>
+        <h2><span data-i18n="arch.h2a">Two controllers.</span><br><span data-i18n="arch.h2b">One helmet.</span></h2>
+
+        <div class="arch-diagram">
+          <div class="arch-node mask">
+            <span class="node-badge" data-i18n="arch.mask.badge">FACEPLATE</span>
+            <h3 data-i18n="arch.mask.title">Mask controller</h3>
+            <ul>
+              <li data-i18n="arch.mask.l1">ESP32-S3 · Mark 46 HUD · MPU-92.65</li>
+              <li data-i18n="arch.mask.l2">RGBW eyes · OTA AP · nose-bridge bay</li>
+            </ul>
+          </div>
+
+          <div class="arch-link">
+            <div class="wire-line"></div>
+            <span data-i18n="arch.link">UART · 3.3 V</span>
+          </div>
+
+          <div class="arch-node main">
+            <span class="node-badge" data-i18n="arch.main.badge">SHELL</span>
+            <h3 data-i18n="arch.main.title">Main controller</h3>
+            <ul>
+              <li data-i18n="arch.main.l1">Servos · limit switches</li>
+              <li data-i18n="arch.main.l2">ToF · battery · state</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="arch-actions">
+          <button id="btn-start-orbit-end" class="cta-btn">
+            <span data-i18n="arch.cta">Inspect in 360°</span>
+          </button>
+          <button id="btn-back-top" class="pill-btn" data-i18n="arch.top">↑ Back to top</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script type="module" src="./main.js"></script>
+</body>
+</html>

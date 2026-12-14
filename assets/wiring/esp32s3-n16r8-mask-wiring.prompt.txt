@@ -1,0 +1,106 @@
+Built-in Imagegen. Final S3-N16R8 GPIO/pad connection illustration.
+The confirmed module assumption is WROOM-1/1U-N16R8. The final safety correction supersedes the draft PSU miniature schematic.
+
+INITIAL GPIO DRAFT
+
+Use case: scientific-educational infographic-diagram.
+Generate a beautiful, exceptionally precise German wiring infographic for an ESP32-S3 bare MODULE on a bench PSU, landscape 1900x1200 or similar, white/light background, dark navy text, restrained cyan/violet/amber/green group colors. Engineering pin plan, not a photographic mockup. Large central rectangular module SYMBOL with a metal shield illustration and abstract antenna region at TOP. Label it "ESP32-S3 · GPIO-PLAN". This is explicitly a logical block diagram: do NOT depict a real numbered footprint, do NOT invent module pad numbers, do NOT identify a specific WROOM model. Grouped connector cards surround the central module, with neat noncrossing leader lines. Clear large typography with plenty of whitespace, all details readable.
+Title: "ESP32-S3 · Maske am Labornetzteil"
+Subtitle: "GPIO-Anschlussplan · Modulvariante und Padnummern noch offen"
+
+Main precise assignments, show each in a compact readable group card. No duplicates or mistaken assignments:
+DISPLAY (ST7789, SPI)
+"GPIO11 → MOSI / SDA"
+"GPIO12 → SCLK"
+"GPIO13 → DC"
+"GPIO14 → RST"
+"CS → GND"
+"MISO: nicht verbunden"
+AUGEN (BEIDE SYNCHRON)
+"GPIO4 → R"
+"GPIO5 → G"
+"GPIO6 → B"
+"GPIO7 → W"
+"Nur Steuersignale zu Transistorstufen"
+UART ZUM HAUPTCONTROLLER
+"GPIO17 TX → Hauptcontroller RX"
+"GPIO18 RX ← Hauptcontroller TX"
+"Gemeinsame GND · 3,3-V-Logik"
+IMU (I²C)
+"GPIO8 → SDA"
+"GPIO9 → SCL"
+"Pull-ups nach 3,3 V"
+"IMU-Modell noch offen"
+
+Power card with clearly drawn supply to MODULE 3V3 and ground:
+"LABORNETZTEIL"
+"3,3 V → Modul 3V3"
+"GND → alle GND"
+"10 µF + 100 nF nahe am Modul"
+"Kein 5 V direkt ans Modul!"
+Show the capacitors as parallel shunts between the 3.3 V rail and GND, never in series with the power feed.
+
+USB card with a distinct, clearly NUMBERED custom 4-PIN HEADER labelled "J_USB · eigene Pinreihenfolge":
+"1  VBUS / USB 5 V → NC"
+"2  D− → 22 Ω → GPIO19"
+"3  D+ → 22 Ω → GPIO20"
+"4  GND → GND"
+"USB nur Daten · Versorgung vom Netzteil"
+Make NC an open-ended connection with NO path to 3.3 V or PSU. USB D−19 and D+20 are CRITICAL; do not swap. Use two separate 22 ohm series resistors near module.
+
+Boot/reset card with small accurate circuits:
+"EN: 10 kΩ nach 3,3 V · 1 µF nach GND"
+"RESET-Taster: EN → GND"
+"BOOT-Taster: GPIO0 → GND"
+"GPIO0: 10 kΩ nach 3,3 V"
+"Flashen: BOOT halten, RESET tippen, BOOT loslassen"
+Additional concise note: "GPIO46 für Download LOW lassen."
+
+Footer notes, readable:
+"GPIO0/3/45/46 für Boot-Konfiguration freihalten."
+"GPIO26–37 nicht für diesen Plan verwenden: Flash/PSRAM je nach Modul."
+"UART und IMU sind geplant; keine bereits implementierten Funktionen."
+"Logischer Anschlussplan, kein maßstäbliches Modul-Pinout. Aufbau noch nicht geprüft."
+
+Do not include raw LEDs connected to MCU outputs. No board-mounted regulator or USB connector on the bare module. Module is powered at 3.3 V; USB VBUS explicitly unconnected. Do not show 3.3 V going to USB VBUS. Do not add external flash/crystals, since this is a radio module, not a bare IC. Prioritize exact text, electrical correctness and clear visual grouping over decoration.
+
+N16R8 AND MODULE PAD CORRECTION
+
+Edit this existing German S3 wiring infographic, keeping its clear grouped layout and all correct signal mappings. Now the user confirmed N16R8. Finalize for an ESP32-S3-WROOM-1 / WROOM-1U-N16R8 module. This is a logical module connection diagram with exact physical module pad numbers, NOT a chip pinout or footprint.
+CRITICAL CORRECTIONS:
+- Replace title with "ESP32-S3-WROOM-1 · N16R8".
+- Replace subtitle with "Masken-Verkabelung · 16 MB Flash / 8 MB PSRAM · Versorgung vom Labornetzteil".
+- The bench PSU NEGATIVE/BLACK output must visibly connect to the black GND rail. In the current draft that black PSU terminal is floating; draw its wire down to the common GND rail. Keep capacitors in PARALLEL between 3.3 V and GND and make the positive PSU terminal feed the 3.3 V rail. Both rails must visibly connect to module 3V3/GND, not only a red generic module edge.
+- Distinguish the current grouped function connectors from physical pad geometry: retain symbolic module layout, label the bottom note "Logischer Anschlussplan; Padnummern laut WROOM-1/1U-Datenblatt. Aufbau noch nicht geprüft."
+- Add physical MODULE pad numbers as small clear suffixes in each signal line, with these EXACT mappings:
+Display GPIO11 (Pad 19) MOSI; GPIO12 (Pad 20) SCLK; GPIO13 (Pad 21) DC; GPIO14 (Pad 22) RST; CS -> GND; MISO unconnected.
+Eyes GPIO4 (Pad 4) R, GPIO5 (Pad 5) G, GPIO6 (Pad 6) B, GPIO7 (Pad 7) W; both eyes share four signals through transistor stages.
+UART GPIO17 (Pad 10) TX -> Hauptcontroller RX; GPIO18 (Pad 11) RX <- Hauptcontroller TX.
+IMU GPIO8 (Pad 12) SDA; GPIO9 (Pad 17) SCL; pullups3.3V; model stillopen.
+USB connector remains a numbered custom 4-pin header:
+1 VBUS / USB 5 V -> NC
+2 D- ->22ohm ->GPIO19 (Pad13)
+3 D+ ->22ohm ->GPIO20 (Pad14)
+4 GND ->moduleGND.
+Keep VBUS open circuit with no wire to power, PSU ormodule.
+Power: 3.3V to module pad2, GND to module pads1/40/41, capacitors10uF+100nF near module. No5V into module!
+EN (Pad3) 10kohm to3.3V and1uF toGND; RESET button shorts EN toGND. BOOT button shorts GPIO0 (Pad27) toGND; GPIO0 also has10kohm pullup3.3V. Clearly label the reset button net EN, not an unexplained unrelated RESET signal.
+GPIO46 (Pad16) must remainLOW fordownload. Do not connect flash/PSRAMGPIO35/36/37 (Pads28/29/30).
+- Replace footer memory note with "N16R8: GPIO35/36/37 intern durch PSRAM belegt – nicht anschließen."
+- Keep GPIO0/3/45/46 reserved forboot config.
+- Keep UART and IMU explicitly planned, not implemented.
+- Include very small note "WROOM-1U: gleiche Pads, externe Antenne." ifspaceallows.
+Keep everything legible; enlarge canvas if necessary. Increase fontspace rather thancramming. Prioritize correct wires and exact numbers. NO invented pads, no connections fromUSB VBUS to3.3V, no swappedD-/D+.
+
+
+FINAL POWER-PANEL CORRECTION
+
+Make ONLY one safety-critical correction in this diagram: fix the BENCH PSU panel (upper right green card). The current black negative PSU wire touches the red positive rail, which is WRONG. Remove the entire PSU icon, terminals, capacitor schematic, red rail and black rail INSIDE that green panel. Replace that miniature schematic with clean TEXT ONLY and two independent colored connection rows, so there are NO drawn terminal circuits and absolutely NO shared junction between positive and negative:
+RED row: "PSU + → 3V3 (Pad 2)"
+BLACK row: "PSU − → GND (Pads 1/40/41)"
+Additional rows in that panel:
+"Ausgangsspannung: 3,3 V"
+"10 µF + 100 nF parallel zwischen 3V3 und GND, nahe am Modul"
+"Kein 5 V direkt ans Modul!"
+Keep the existing separate red and black module leadouts labelled 3V3 and GND, ending at the green power card's left edge, with no connection between those leadouts.
+All other groups, pin assignments, pad numbers, USB pin table including VBUS NC, boot/reset section, module name N16R8, and footer text MUST remain unchanged. Preserve exact existing text and layout outside the green PSU card. No other creative changes. This correction avoids ambiguous or erroneous power schematics; the text rows are the authoritative electrical wiring.

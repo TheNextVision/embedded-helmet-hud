@@ -1,0 +1,557 @@
+<!doctype html>
+<html lang="de"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#04080f"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="apple-mobile-web-app-title" content="Mark 42">
+<title>Mark 42</title><link rel="icon" type="image/png" href="/apple-touch-icon.png"><link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png"><link rel="stylesheet" href="/style.css?v=4">
+</head><body>
+<svg class="symbols" xmlns="http://www.w3.org/2000/svg"><defs>
+<symbol id="ico-helmet" viewBox="0 0 24 24"><path d="M5 10.5 6.8 3.8 12 2l5.2 1.8L19 10.5 17 19.5 12 22l-5-2.5z"/><path d="M5.6 9.5 10.2 12M18.4 9.5 13.8 12M8.5 17h7M9 4.2 10 8h4l1-3.8"/></symbol>
+<symbol id="ico-light" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2.5M12 19v2.5M2.5 12H5M19 12h2.5M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M5.3 18.7l1.8-1.8M16.9 7.1l1.8-1.8"/></symbol>
+<symbol id="ico-system" viewBox="0 0 24 24"><rect x="3.5" y="4.5" width="17" height="15" rx="3.5"/><path d="M8 9.5h8M8 14.5h5"/></symbol>
+<symbol id="ico-power" viewBox="0 0 24 24"><path d="M12 2.5v9.5M6.3 5.7a8.5 8.5 0 1 0 11.4 0"/></symbol>
+<symbol id="ico-visor" viewBox="0 0 24 24"><path d="M4 13c0-4.4 3.6-8 8-8s8 3.6 8 8"/><path d="M4 13h16v3.5a2.5 2.5 0 0 1-2.5 2.5h-11A2.5 2.5 0 0 1 4 16.5z"/><path d="M8 16h8"/></symbol>
+<symbol id="ico-update" viewBox="0 0 24 24"><path d="M12 15.5V4M7.5 8.5 12 4l4.5 4.5"/><path d="M4.5 15.5v2.5a2 2 0 0 0 2 2h11a2 2 0 0 0 2-2v-2.5"/></symbol>
+<symbol id="ico-check" viewBox="0 0 24 24"><path d="m5.5 12.5 4.2 4.2L18.5 8"/></symbol>
+<symbol id="ico-chevron" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+<symbol id="ico-copy" viewBox="0 0 24 24"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15H4.5A1.5 1.5 0 0 1 3 13.5v-9A1.5 1.5 0 0 1 4.5 3h9A1.5 1.5 0 0 1 15 4.5V5"/></symbol>
+<symbol id="ico-bolt" viewBox="0 0 24 24"><path d="M13 2 5.5 13H12l-1 9 7.5-11H12z"/></symbol>
+<symbol id="ico-hud" viewBox="0 0 24 24"><path d="M4 9V6.5A2.5 2.5 0 0 1 6.5 4H9M15 4h2.5A2.5 2.5 0 0 1 20 6.5V9M20 15v2.5a2.5 2.5 0 0 1-2.5 2.5H15M9 20H6.5A2.5 2.5 0 0 1 4 17.5V15"/><polygon points="12,7 16.5,9.5 16.5,14.5 12,17 7.5,14.5 7.5,9.5"/><circle cx="12" cy="12" r="1.5"/></symbol>
+</defs></svg>
+
+<div class="ambient-bg" aria-hidden="true"></div>
+<div class="app-shell">
+  <header class="app-header">
+    <div class="brand">
+      <span class="brand-word">MARK</span>
+      <span class="brand-tag" data-i18n="HELM">HELM</span>
+    </div>
+    <div id="connection-pill" class="status-pill" role="status">
+      <span class="status-dot" aria-hidden="true"></span>
+      <span id="connection" data-i18n="Verbinde …">Verbinde …</span>
+    </div>
+  </header>
+
+  <main class="views">
+    <section id="screen-helmet" class="view active" role="tabpanel" aria-labelledby="nav-helmet">
+      <div class="hero-stage">
+        <div class="stage-halo" aria-hidden="true"></div>
+        <div class="hud-backdrop" aria-hidden="true">
+          <div class="hud-grid"></div>
+          <svg class="hud-svg" viewBox="0 0 360 284" preserveAspectRatio="xMidYMid slice">
+            <defs>
+              <linearGradient id="hudSweepGrad" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0%" stop-color="currentColor" stop-opacity="0.22"/>
+                <stop offset="100%" stop-color="currentColor" stop-opacity="0"/>
+              </linearGradient>
+            </defs>
+            <g class="hud-frame">
+              <path d="M14 26V14h12M346 26V14h-12M14 258v12h12M346 258v12h-12"/>
+              <path d="M18 142h36M306 142h36M180 12v14M180 258v14" opacity="0.55"/>
+              <path d="M22 60v164M338 60v164" opacity="0.45"/>
+              <path d="M18 60h8M18 92h5M18 124h7M18 160h7M18 192h5M18 224h8M334 60h8M337 92h5M335 124h7M335 160h7M337 192h5M334 224h8" opacity="0.65"/>
+              <polygon points="180,76 276,108 276,176 180,208 84,176 84,108" opacity="0.26" stroke-dasharray="16 8 6 8"/>
+              <path d="M98 114 108 118M262 114 252 118M98 170 108 166M262 170 252 166" opacity="0.55"/>
+            </g>
+            <g class="hud-ring-ccw">
+              <circle cx="180" cy="142" r="124" stroke-dasharray="1.4 20.242" stroke-width="4" opacity="0.45"/>
+              <circle cx="180" cy="142" r="132" stroke-dasharray="144 63.345" stroke-width="1" opacity="0.32"/>
+            </g>
+            <g class="hud-ring-cw">
+              <circle cx="180" cy="142" r="106" stroke-dasharray="92 38 44 48 110 38" stroke-width="1.8" opacity="0.52"/>
+              <circle cx="180" cy="142" r="100" stroke-width="0.8" opacity="0.24"/>
+              <path d="M180 34v8M180 242v8M72 142h8M280 142h8" stroke-width="1.5" opacity="0.72"/>
+            </g>
+            <g class="hud-sweep">
+              <circle cx="180" cy="142" r="84" stroke-dasharray="4 6" stroke-width="1" opacity="0.36"/>
+              <path d="M180 142 L180 54 A88 88 0 0 1 256 98 Z" stroke="none" fill="url(#hudSweepGrad)"/>
+            </g>
+          </svg>
+          <span class="hud-tag">MK·42 // HUD</span>
+        </div>
+        <div class="stage-pedestal" aria-hidden="true"></div>
+        <div id="stage-status" class="stage-pill" role="status">Augen aus</div>
+        <button id="helmet-tap" class="helmet-stage-wrap" type="button" aria-label="Maske öffnen" aria-pressed="false">
+          <canvas id="helmet-canvas" width="600" height="720"></canvas>
+        </button>
+        <p id="image-status" class="image-status" role="status" hidden></p>
+      </div>
+
+      <div class="power-dock">
+        <button id="power-toggle" class="power-button" type="button" disabled aria-label="Augen einschalten" aria-pressed="false">
+          <svg><use href="#ico-power"/></svg>
+        </button>
+        <p id="power-caption" class="power-caption">Augen einschalten</p>
+      </div>
+
+      <div id="quick-swatches" class="preset-pills" role="group" data-i18n-aria="Lichtfarbe" aria-label="Lichtfarbe"></div>
+
+      <div class="glass-card slider-card">
+        <div class="slider-head">
+          <label for="brightness"><svg><use href="#ico-light"/></svg><span data-i18n="Helligkeit">Helligkeit</span></label>
+          <output id="brightness-value" for="brightness">—</output>
+        </div>
+        <input id="brightness" class="range-input" type="range" min="0" max="255" value="200" disabled>
+      </div>
+
+      <div class="glass-card faceplate-card">
+        <div class="faceplate-info">
+          <span class="tile-icon"><svg><use href="#ico-visor"/></svg></span>
+          <div>
+            <div class="faceplate-title-row">
+              <strong data-i18n="Maske">Maske</strong>
+              <span class="micro-badge" data-i18n="HUD">HUD</span>
+            </div>
+            <p id="face-preview-state">Geschlossen</p>
+          </div>
+        </div>
+        <button id="face-toggle" class="pill-action" type="button" aria-pressed="false">Öffnen</button>
+      </div>
+    </section>
+
+    <section id="screen-hud" class="view" role="tabpanel" aria-labelledby="nav-hud" hidden>
+      <div class="view-header">
+        <h1>HUD</h1>
+      </div>
+
+      <div class="glass-card light-summary-card">
+        <div class="light-summary-left">
+          <span class="tile-icon"><svg><use href="#ico-hud"/></svg></span>
+          <div>
+            <strong id="hud-summary-title">Mark 46 Pro</strong>
+            <p id="hud-summary-sub">95 % · IMU Offline</p>
+          </div>
+        </div>
+        <span id="hud-fps-badge" class="status-tag">40 FPS</span>
+      </div>
+
+      <h2 class="group-title" data-i18n="HUD-Interface">HUD-Interface</h2>
+      <div id="hud-modes" class="grouped-card" role="group" data-i18n-aria="HUD-Interface wählen" aria-label="HUD-Interface wählen"></div>
+
+      <div class="glass-card slider-card">
+        <div class="slider-head">
+          <label for="hud-backlight"><svg><use href="#ico-light"/></svg><span data-i18n="Display-Helligkeit">Display-Helligkeit</span></label>
+          <output id="hud-backlight-value" for="hud-backlight">—</output>
+        </div>
+        <input id="hud-backlight" class="range-input" type="range" min="25" max="255" value="242" disabled>
+      </div>
+
+      <h2 class="group-title" data-i18n="Aktionen">Aktionen</h2>
+      <div class="hud-actions-grid">
+        <button id="hud-act-boot" class="pill-action" type="button" disabled data-i18n="Boot-Sequenz">Boot-Sequenz</button>
+        <button id="hud-act-open" class="pill-action" type="button" disabled data-i18n="Helm öffnen" aria-pressed="false">Helm öffnen</button>
+        <button id="hud-act-glitch" class="pill-action" type="button" disabled data-i18n="Glitch">Glitch</button>
+        <button id="hud-act-lock" class="pill-action" type="button" disabled data-i18n="Distanz-Lock">Distanz-Lock</button>
+      </div>
+
+      <h2 class="group-title" data-i18n="J.A.R.V.I.S. Nachricht">J.A.R.V.I.S. Nachricht</h2>
+      <div class="glass-card hud-alert-card">
+        <div class="hud-alert-row">
+          <input id="hud-alert-text" type="text" maxlength="28" value="INCOMING CALL: PEPPER" data-i18n-placeholder="ASCII-Text (max. 28 Zeichen)" placeholder="ASCII-Text (max. 28 Zeichen)">
+          <button id="hud-act-alert" class="pill-action" type="button" disabled data-i18n="Senden">Senden</button>
+          <button id="hud-act-ack" class="pill-action" type="button" disabled data-i18n="Quittieren">Quittieren</button>
+        </div>
+        <div class="hud-quick-chips">
+          <button type="button" class="hud-chip" data-alert="BAT LOW 15%" disabled>BAT LOW 15%</button>
+          <button type="button" class="hud-chip" data-alert="FACEPLATE READY" disabled>FACEPLATE READY</button>
+          <button type="button" class="hud-chip" data-alert="SYSTEM CHECK" disabled>SYSTEM CHECK</button>
+        </div>
+      </div>
+
+      <h2 class="group-title" data-i18n="Optik &amp; Sensorik">Optik &amp; Sensorik</h2>
+      <div class="grouped-card">
+        <div class="setting-row setting-select">
+          <div class="setting-copy">
+            <div>
+              <strong data-i18n="Boot-Animation">Boot-Animation</strong>
+              <p data-i18n="Startsequenz beim Einschalten">Startsequenz beim Einschalten</p>
+            </div>
+          </div>
+          <select id="hud-boot-style" class="pill-action" data-i18n-aria="Boot-Animation" aria-label="Boot-Animation" disabled>
+            <option value="0" data-i18n="Mark VII Montage">Mark VII Montage</option>
+            <option value="1" data-i18n="J.A.R.V.I.S. Neural Iris">J.A.R.V.I.S. Neural Iris</option>
+            <option value="2" data-i18n="Arc-Reaktor Overdrive">Arc-Reaktor Overdrive</option>
+            <option value="3" data-i18n="Nanotech-Gewebe">Nanotech-Gewebe</option>
+            <option value="4" data-i18n="Mark 42 Modular-Lock">Mark 42 Modular-Lock</option>
+          </select>
+        </div>
+        <div class="row-divider"></div>
+        <div class="setting-row">
+          <div class="setting-copy">
+            <div>
+              <strong data-i18n="3-Stufen-Glow">3-Stufen-Glow</strong>
+              <p data-i18n="Optischer Bloom-Halo für die Strahlteiler-Linse">Optischer Bloom-Halo für die Strahlteiler-Linse</p>
+            </div>
+          </div>
+          <label class="switch" data-i18n-aria="3-Stufen-Glow" aria-label="3-Stufen-Glow">
+            <input id="hud-glow" type="checkbox" checked disabled>
+            <span></span>
+          </label>
+        </div>
+        <div class="row-divider"></div>
+        <div class="setting-row">
+          <div class="setting-copy">
+            <div>
+              <strong data-i18n="Augen-Sync">Augen-Sync</strong>
+              <p data-i18n="Augenfarbe automatisch an HUD-Modus anpassen">Augenfarbe automatisch an HUD-Modus anpassen</p>
+            </div>
+          </div>
+          <label class="switch" data-i18n-aria="Augen-Sync" aria-label="Augen-Sync">
+            <input id="hud-eye-sync" type="checkbox" checked disabled>
+            <span></span>
+          </label>
+        </div>
+        <div class="row-divider"></div>
+        <div class="setting-row">
+          <div class="setting-copy">
+            <div>
+              <strong data-i18n="Impact-Glitch">Impact-Glitch</strong>
+              <p data-i18n="Störungs-Effekt bei starken Stößen (IMU)">Störungs-Effekt bei starken Stößen (IMU)</p>
+            </div>
+          </div>
+          <label class="switch" data-i18n-aria="Impact-Glitch" aria-label="Impact-Glitch">
+            <input id="hud-impact-glitch" type="checkbox" checked disabled>
+            <span></span>
+          </label>
+        </div>
+        <div class="row-divider"></div>
+        <div class="setting-row">
+          <div class="setting-copy">
+            <div>
+              <strong data-i18n="Battle-Damage">Battle-Damage</strong>
+              <p data-i18n="Aktives HUD permanent verglitchen &amp; verzerren">Aktives HUD permanent verglitchen &amp; verzerren</p>
+            </div>
+          </div>
+          <label class="switch" data-i18n-aria="Battle-Damage" aria-label="Battle-Damage">
+            <input id="hud-battle-damage" type="checkbox" disabled>
+            <span></span>
+          </label>
+        </div>
+        <div class="row-divider"></div>
+        <div class="setting-row setting-select">
+          <div class="setting-copy">
+            <div>
+              <strong data-i18n="Schadensart">Schadensart</strong>
+              <p data-i18n="Optik-Ausfall, Hitze oder Signalverlust">Optik-Ausfall, Hitze oder Signalverlust</p>
+              <p id="hud-damage-source" class="damage-source">SRC: MARK XLVI // CIVIL WAR</p>
+            </div>
+          </div>
+          <select id="hud-damage-style" class="pill-action" data-i18n-aria="Schadensart" aria-label="Schadensart" disabled>
+            <option value="0" data-i18n="Optik-Ausfall">Optik-Ausfall</option>
+            <option value="1" data-i18n="Thermischer Schaden">Thermischer Schaden</option>
+            <option value="2" data-i18n="Signalverlust">Signalverlust</option>
+          </select>
+        </div>
+        <div class="row-divider"></div>
+        <div class="setting-row">
+          <div class="setting-copy">
+            <div>
+              <strong data-i18n="Auto-Standby">Auto-Standby</strong>
+              <p data-i18n="Display dimmen, wenn Maske hochgeklappt ist">Display dimmen, wenn Maske hochgeklappt ist</p>
+            </div>
+          </div>
+          <label class="switch" data-i18n-aria="Auto-Standby" aria-label="Auto-Standby">
+            <input id="hud-auto-sleep" type="checkbox" disabled>
+            <span></span>
+          </label>
+        </div>
+        <div class="row-divider"></div>
+        <div class="setting-row">
+          <div class="setting-copy">
+            <div>
+              <strong data-i18n="Kanten-Glättung">Kanten-Glättung</strong>
+              <p data-i18n="Weiche Linien und Bögen (Anti-Aliasing)">Weiche Linien und Bögen (Anti-Aliasing)</p>
+            </div>
+          </div>
+          <label class="switch" data-i18n-aria="Kanten-Glättung" aria-label="Kanten-Glättung">
+            <input id="hud-aa-lines" type="checkbox" checked disabled>
+            <span></span>
+          </label>
+        </div>
+        <div class="row-divider"></div>
+        <div class="setting-row">
+          <div class="setting-copy">
+            <div>
+              <strong data-i18n="Kopf-Gesten">Kopf-Gesten</strong>
+              <p data-i18n="Nicken quittiert, Kopfschütteln schließt, Neigen wechselt den Modus">Nicken quittiert, Kopfschütteln schließt, Neigen wechselt den Modus</p>
+            </div>
+          </div>
+          <label class="switch" data-i18n-aria="Kopf-Gesten" aria-label="Kopf-Gesten">
+            <input id="hud-gestures" type="checkbox" disabled>
+            <span></span>
+          </label>
+        </div>
+        <div class="row-divider"></div>
+        <div class="setting-row">
+          <div class="setting-copy">
+            <div>
+              <strong data-i18n="Lesbarkeits-Profil">Lesbarkeits-Profil</strong>
+              <p data-i18n="Tag, Nacht oder automatisch nach Uhrzeit">Tag, Nacht oder automatisch nach Uhrzeit</p>
+            </div>
+          </div>
+          <select id="hud-profile" class="pill-action" data-i18n-aria="Lesbarkeits-Profil" aria-label="Lesbarkeits-Profil" disabled>
+            <option value="0" data-i18n="Standard">Standard</option>
+            <option value="1" data-i18n="Tag">Tag</option>
+            <option value="2" data-i18n="Nacht">Nacht</option>
+            <option value="3" data-i18n="Auto (Uhr)">Auto (Uhr)</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="glass-card">
+        <details class="disclosure hud-disclosure">
+          <summary>
+            <span data-i18n="Live Parallax-Tuner">Live Parallax-Tuner</span>
+            <svg class="chevron"><use href="#ico-chevron"/></svg>
+          </summary>
+          <div class="disclosure-body">
+            <div class="slider-row compact-slider">
+              <div class="slider-head">
+                <label for="hud-max-x" data-i18n="Max. Auslenkung X">Max. Auslenkung X</label>
+                <output id="hud-max-x-value" for="hud-max-x">60 px</output>
+              </div>
+              <input id="hud-max-x" class="range-input" type="range" min="10" max="60" value="60" disabled>
+            </div>
+            <div class="slider-row compact-slider">
+              <div class="slider-head">
+                <label for="hud-max-y" data-i18n="Max. Auslenkung Y">Max. Auslenkung Y</label>
+                <output id="hud-max-y-value" for="hud-max-y">24 px</output>
+              </div>
+              <input id="hud-max-y" class="range-input" type="range" min="6" max="30" value="24" disabled>
+            </div>
+            <div class="slider-row compact-slider">
+              <div class="slider-head">
+                <label for="hud-return-ms" data-i18n="Rückkehrzeit">Rückkehrzeit</label>
+                <output id="hud-return-ms-value" for="hud-return-ms">380 ms</output>
+              </div>
+              <input id="hud-return-ms" class="range-input" type="range" min="120" max="700" step="10" value="380" disabled>
+            </div>
+            <div class="slider-row compact-slider">
+              <div class="slider-head">
+                <label for="hud-damping" data-i18n="Dämpfung">Dämpfung</label>
+                <output id="hud-damping-value" for="hud-damping">1.05</output>
+              </div>
+              <input id="hud-damping" class="range-input" type="range" min="60" max="150" step="5" value="105" disabled>
+            </div>
+            <div class="slider-row compact-slider">
+              <div class="slider-head">
+                <label for="hud-center-x" data-i18n="Optik-Versatz X">Optik-Versatz X</label>
+                <output id="hud-center-x-value" for="hud-center-x">0 px</output>
+              </div>
+              <input id="hud-center-x" class="range-input" type="range" min="-20" max="20" step="1" value="0" disabled>
+            </div>
+            <div class="slider-row compact-slider">
+              <div class="slider-head">
+                <label for="hud-center-y" data-i18n="Optik-Versatz Y">Optik-Versatz Y</label>
+                <output id="hud-center-y-value" for="hud-center-y">0 px</output>
+              </div>
+              <input id="hud-center-y" class="range-input" type="range" min="-12" max="12" step="1" value="0" disabled>
+            </div>
+            <div class="setting-row">
+              <div class="setting-copy">
+                <div>
+                  <strong data-i18n="Kalibrierraster">Kalibrierraster</strong>
+                  <p data-i18n="10-px-Raster zum Ausrichten der Optik">10-px-Raster zum Ausrichten der Optik</p>
+                </div>
+              </div>
+              <label class="switch" data-i18n-aria="Kalibrierraster" aria-label="Kalibrierraster">
+                <input id="hud-calib-grid" type="checkbox" disabled>
+                <span></span>
+              </label>
+            </div>
+          </div>
+        </details>
+      </div>
+    </section>
+
+    <section id="screen-light" class="view" role="tabpanel" aria-labelledby="nav-light" hidden>
+      <div class="view-header">
+        <h1 data-i18n="Licht">Licht</h1>
+      </div>
+
+      <div class="glass-card light-summary-card">
+        <div class="light-summary-left">
+          <span id="light-orb" class="color-orb large" aria-hidden="true"></span>
+          <div>
+            <strong id="light-summary-title">Augen aus</strong>
+            <p id="light-summary-sub">78 % · Startflackern aktiv</p>
+          </div>
+        </div>
+        <label class="switch" data-i18n-aria="Augen ein- oder ausschalten" aria-label="Augen ein- oder ausschalten">
+          <input id="power-switch-light" type="checkbox" disabled>
+          <span></span>
+        </label>
+      </div>
+
+      <h2 class="group-title" data-i18n="Farbmodus">Farbmodus</h2>
+      <div id="light-presets" class="grouped-card" role="group" data-i18n-aria="Farbmodus wählen" aria-label="Farbmodus wählen"></div>
+
+      <h2 class="group-title" data-i18n="Feinabstimmung">Feinabstimmung</h2>
+      <div class="grouped-card sliders-group">
+        <div class="slider-row">
+          <div class="slider-head">
+            <label for="brightness-light" data-i18n="Gesamthelligkeit">Gesamthelligkeit</label>
+            <output id="brightness-light-value" for="brightness-light">—</output>
+          </div>
+          <input id="brightness-light" class="range-input" type="range" min="0" max="255" value="200" disabled>
+        </div>
+        <div class="row-divider"></div>
+        <div class="slider-row">
+          <div class="slider-head">
+            <label for="white" data-i18n="Weißkanal">Weißkanal</label>
+            <output id="white-value" for="white">—</output>
+          </div>
+          <input id="white" class="range-input" type="range" min="0" max="255" value="160" disabled>
+        </div>
+      </div>
+
+      <h2 class="group-title" data-i18n="Verhalten">Verhalten</h2>
+      <div class="grouped-card">
+        <div class="setting-row">
+          <div class="setting-copy">
+            <span class="tile-icon subtle"><svg><use href="#ico-bolt"/></svg></span>
+            <div>
+              <strong data-i18n="Einschalt-Flackern">Einschalt-Flackern</strong>
+              <p data-i18n="Authentischer Startimpuls beim Einschalten">Authentischer Startimpuls beim Einschalten</p>
+            </div>
+          </div>
+          <label class="switch" data-i18n-aria="Einschalt-Flackern" aria-label="Einschalt-Flackern">
+            <input id="startup-flicker" type="checkbox" checked disabled>
+            <span></span>
+          </label>
+        </div>
+      </div>
+    </section>
+
+    <section id="screen-system" class="view" role="tabpanel" aria-labelledby="nav-system" hidden>
+      <div class="view-header">
+        <h1 data-i18n="System">System</h1>
+      </div>
+
+      <div class="glass-card device-hero-card">
+        <img class="device-avatar" src="/apple-touch-icon.png" alt="Mark 42" width="52" height="52">
+        <div class="device-meta">
+          <strong>Mark 42</strong>
+          <p id="system-sub">Direkt-WLAN · 192.168.4.1</p>
+        </div>
+        <div class="signal-chip">
+          <span class="signal-bars" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+          <span id="link-state">Offline</span>
+        </div>
+      </div>
+
+      <h2 class="group-title" data-i18n="Software-Update">Software-Update</h2>
+      <div class="glass-card ota-card">
+        <div class="ota-head">
+          <div class="ota-title-wrap">
+            <span class="tile-icon"><svg><use href="#ico-update"/></svg></span>
+            <div>
+              <strong data-i18n="Kabelloses Update">Kabelloses Update</strong>
+              <p data-i18n="5-Minuten-Fenster über das Helm-WLAN">5-Minuten-Fenster über das Helm-WLAN</p>
+            </div>
+          </div>
+          <span id="ota-badge" class="status-tag">Aus</span>
+        </div>
+
+        <p class="ota-desc" data-i18n="Schaltet den Empfang für eine neue Helm-Firmware frei. Während der Übertragung pulsieren die Augen grün.">Schaltet den Empfang für eine neue Helm-Firmware frei. Während der Übertragung pulsieren die Augen grün.</p>
+
+        <div id="ota-status-row" class="ota-status-row" role="status" hidden>
+          <span class="ota-pulse-dot" aria-hidden="true"></span>
+          <span id="ota-status-text"></span>
+        </div>
+
+        <p id="ota-error" class="ota-error" role="alert" hidden></p>
+
+        <div id="ota-progress-wrap" class="ota-progress-wrap" hidden>
+          <div class="slider-head">
+            <span data-i18n="Firmware wird übertragen …">Firmware wird übertragen …</span>
+            <output id="ota-progress-pct">0 %</output>
+          </div>
+          <div class="progress-track" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+            <div id="ota-progress-fill" class="progress-fill"></div>
+          </div>
+        </div>
+
+        <div class="ota-actions">
+          <button id="ota-enable" class="btn-primary" type="button" disabled data-i18n="Update-Modus aktivieren">Update-Modus aktivieren</button>
+          <button id="ota-disable" class="btn-secondary" type="button" disabled hidden data-i18n="Update-Modus beenden">Update-Modus beenden</button>
+        </div>
+
+        <details id="ota-advanced" class="disclosure">
+          <summary>
+            <span data-i18n="Erweiterte Optionen">Erweiterte Optionen</span>
+            <svg class="chevron"><use href="#ico-chevron"/></svg>
+          </summary>
+          <div class="disclosure-body">
+
+            <div id="ota-password-wrap" class="password-wrap">
+              <label for="ota-password" data-i18n="Eigenes Sitzungspasswort">Eigenes Sitzungspasswort</label>
+              <input id="ota-password" type="password" minlength="8" maxlength="64" autocomplete="new-password" data-i18n-placeholder="8–64 Zeichen, ohne Leerzeichen" placeholder="8–64 Zeichen, ohne Leerzeichen">
+            </div>
+
+            <div class="cmd-box">
+              <code id="ota-cmd">pio run -e mask_esp32s3_ota -t upload</code>
+              <button id="copy-ota-cmd" class="copy-btn" type="button" data-i18n-aria="Befehl kopieren" aria-label="Befehl kopieren">
+                <svg><use href="#ico-copy"/></svg>
+                <span id="copy-ota-label">Kopieren</span>
+              </button>
+            </div>
+          </div>
+        </details>
+      </div>
+
+      <h2 class="group-title" data-i18n="Horizont-Kalibrierung">Horizont-Kalibrierung</h2>
+      <div class="glass-card hud-cal-card">
+        <div class="hud-cal-meta">
+          <p class="hud-cal-desc" data-i18n="Maske gerade halten und aktuelle Lage dauerhaft als 0° speichern">Maske gerade halten und aktuelle Lage dauerhaft als 0° speichern</p>
+          <p id="hud-cal-status" class="hud-cal-status">Offset: P +0.0° · R +0.0°</p>
+        </div>
+        <div class="hud-cal-actions">
+          <button id="hud-act-level" class="btn-primary hud-cal-btn" type="button" disabled data-i18n="Kalibrieren">Kalibrieren</button>
+          <button id="hud-act-level-reset" class="pill-action hud-cal-btn" type="button" disabled data-i18n="Zurücksetzen">Zurücksetzen</button>
+        </div>
+      </div>
+
+      <h2 class="group-title" data-i18n="Gerätedaten">Gerätedaten</h2>
+      <dl class="grouped-card info-list">
+        <div class="info-row"><dt data-i18n="WLAN-Netzwerk">WLAN-Netzwerk</dt><dd>Helmet-HUD</dd></div>
+        <div class="info-row"><dt data-i18n="Adresse">Adresse</dt><dd>192.168.4.1</dd></div>
+        <div class="info-row"><dt>Controller</dt><dd>ESP32-S3 · N16R8</dd></div>
+        <div class="info-row"><dt data-i18n="Maskenantrieb">Maskenantrieb</dt><dd data-i18n="Vorschau">Vorschau</dd></div>
+        <div class="info-row"><dt data-i18n="Betrieb">Betrieb</dt><dd id="system-mode">Lokal · Offline</dd></div>
+      </dl>
+    </section>
+  </main>
+
+  <footer class="app-footer">
+    <span class="footer-brand">Mark 42 · ESP32-S3</span>
+    <button class="language-toggle" id="languageToggle" type="button" aria-label="Switch to English">
+      <span id="langDe" class="selected" lang="de">DE</span>
+      <span class="separator" aria-hidden="true">/</span>
+      <span id="langEn" lang="en">EN</span>
+    </button>
+  </footer>
+
+  <p id="message" class="toast" role="status" aria-live="polite" hidden></p>
+
+  <nav class="tab-bar" role="tablist" data-i18n-aria="Hauptnavigation" aria-label="Hauptnavigation">
+    <button id="nav-helmet" class="tab-btn selected" type="button" role="tab" aria-selected="true" aria-controls="screen-helmet">
+      <svg><use href="#ico-helmet"/></svg>
+      <span data-i18n="Helm">Helm</span>
+    </button>
+    <button id="nav-hud" class="tab-btn" type="button" role="tab" aria-selected="false" aria-controls="screen-hud">
+      <svg><use href="#ico-hud"/></svg>
+      <span>HUD</span>
+    </button>
+    <button id="nav-light" class="tab-btn" type="button" role="tab" aria-selected="false" aria-controls="screen-light">
+      <svg><use href="#ico-light"/></svg>
+      <span data-i18n="Licht">Licht</span>
+    </button>
+    <button id="nav-system" class="tab-btn" type="button" role="tab" aria-selected="false" aria-controls="screen-system">
+      <svg><use href="#ico-system"/></svg>
+      <span data-i18n="System">System</span>
+    </button>
+  </nav>
+</div>
+
+<script type="module" src="/app.js?v=4"></script>
+</body></html>

@@ -1,0 +1,17 @@
+# Normalize line endings in the repository, native endings on checkout.
+* text=auto
+
+# Windows batch files must keep CRLF.
+*.bat text eol=crlf
+
+# Binary assets
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.pdf binary
+*.stl binary
+
+# Vendored libraries: keep diffs out of review noise
+docs/archive/tft-config/** linguist-vendored
+lib/lv_sdl/** linguist-vendored

@@ -1,0 +1,8 @@
+{
+  "frames": 21,
+  "width": 600,
+  "height": 720,
+  "source": "AI_eigenerHelm-45_Satiniert_Bereinigt.blend",
+  "renderer": "Blender Cycles, original geometry; mobile red/gold PBR finish",
+  "motion": "Release outward, lift upward and slide back with slight tilt; visual approximation, not calibrated servo kinematics."
+}

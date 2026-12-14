@@ -1,0 +1,1062 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2120 1280" width="2120" height="1280">
+
+<defs>
+  <pattern id="sheetGrid" width="40" height="40" patternUnits="userSpaceOnUse">
+    <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#E6EDF5" stroke-width="1"/>
+  </pattern>
+  <filter id="cardShadow" x="-4%" y="-4%" width="108%" height="108%">
+    <feDropShadow dx="0" dy="3" stdDeviation="5" flood-color="#0F172A" flood-opacity="0.08"/>
+  </filter>
+  <linearGradient id="shieldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+    <stop offset="0%" stop-color="#E2E8F0"/>
+    <stop offset="45%" stop-color="#CBD5E1"/>
+    <stop offset="100%" stop-color="#94A3B8"/>
+  </linearGradient>
+  <linearGradient id="headerGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+    <stop offset="0%" stop-color="#0B1324"/>
+    <stop offset="65%" stop-color="#13223D"/>
+    <stop offset="100%" stop-color="#0F172A"/>
+  </linearGradient>
+</defs>
+
+<rect x="0" y="0" width="2120" height="1280" fill="#F8FAFC" stroke="none" stroke-width="1"/>
+<rect x="0" y="0" width="2120" height="1280" fill="url(#sheetGrid)" stroke="none" stroke-width="1"/>
+<rect x="0" y="0" width="2120" height="80" fill="url(#headerGrad)" stroke="none" stroke-width="1"/>
+<rect x="0" y="76" width="2120" height="4" fill="#38BDF8" stroke="none" stroke-width="1"/>
+<rect x="0" y="80" width="360" height="4" fill="#F59E0B" stroke="none" stroke-width="1"/>
+<text x="28" y="34" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="23" font-weight="800" fill="#F8FAFC" text-anchor="start">IRON MAN MASK  ·  SOLDERING &amp; WIRING DIAGRAM (NO DUPLICATES)</text>
+<text x="28" y="60" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="13" font-weight="500" fill="#CBD5E1" text-anchor="start">ESP32-S3-WROOM-1/1U-N16R8  ·  Pad-to-pad passives directly at module  ·  4× AO3400 eyes  ·  ST7789  ·  MPU-92.65 (no ext. pull-ups)  ·  USB auto-reset (no buttons)</text>
+<rect x="1832" y="22" width="260" height="28" fill="#451A03" stroke="#F59E0B" stroke-width="1" rx="4"/>
+<text x="1962.0" y="40.14" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="11.5" font-weight="700" fill="#FCD34D" text-anchor="middle">3.3 V LOGIC · REGULATOR IN HELMET</text>
+<g id="grp-power" data-group="power">
+<rect x="24" y="98" width="434" height="290" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5" rx="10" filter="url(#cardShadow)"/>
+<rect x="24" y="98" width="434" height="36" fill="#991B1B" stroke="none" stroke-width="1" rx="10"/>
+<rect x="24" y="120" width="434" height="14" fill="#991B1B" stroke="none" stroke-width="1"/>
+<text x="39" y="121" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="14.5" font-weight="800" fill="#FFFFFF" text-anchor="start">1 · HINGE (J_HELM)</text>
+<text x="443" y="121" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="11" font-weight="700" fill="#E2E8F0" text-anchor="end">REGULATOR IN HELMET</text>
+<g data-group="power" data-item="c_helm_conn" class="checkable">
+<rect x="38" y="148" width="152" height="226" fill="#FEF2F2" stroke="#DC2626" stroke-width="1.6" rx="8" stroke-dasharray="6,4"/>
+<text x="114" y="170" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="12.5" font-weight="800" fill="#991B1B" text-anchor="middle">IN HELMET</text>
+<rect x="48" y="184" width="132" height="76" fill="#FFFFFF" stroke="#FCA5A5" stroke-width="1.2" rx="6"/>
+<text x="114" y="206" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="11.5" font-weight="700" fill="#0F172A" text-anchor="middle">3.3 V Buck Regulator</text>
+<text x="114" y="224" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="10.5" font-weight="800" fill="#B91C1C" text-anchor="middle">rec. &gt;= 800 mA</text>
+<text x="114" y="242" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="9.8" font-weight="400" fill="#475569" text-anchor="middle">(min. 500 mA S3)</text>
+<rect x="48" y="272" width="132" height="90" fill="#FFF7ED" stroke="#FDBA74" stroke-width="1.2" rx="6"/>
+<text x="114" y="293" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="11.5" font-weight="700" fill="#0F172A" text-anchor="middle">Main Controller</text>
+<text x="114" y="313" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="10.2" font-weight="700" fill="#EA580C" text-anchor="middle">RX &lt;- Mask TX</text>
+<text x="114" y="331" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="10.2" font-weight="700" fill="#EA580C" text-anchor="middle">TX -&gt; Mask RX</text>
+<text x="114" y="350" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="9.8" font-weight="400" fill="#475569" text-anchor="middle">3.3 V UART direct</text>
+<rect x="207" y="164" width="26" height="200" fill="#E2E8F0" stroke="#0F172A" stroke-width="1.5" rx="5"/>
+<text x="220" y="155" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="10.5" font-weight="800" fill="#0F172A" text-anchor="middle">J_HELM</text>
+</g>
+<g data-group="power" data-item="w_helm_3v3" class="checkable">
+<line x1="190" y1="192" x2="207" y2="192" stroke="transparent" stroke-width="14" stroke-linecap="round"/>
+<line x1="190" y1="192" x2="207" y2="192" stroke="#DC2626" stroke-width="3" stroke-linecap="round"/>
+<circle cx="220" cy="192" r="8.5" fill="#DC2626" stroke="#FFFFFF" stroke-width="1.5"/>
+<text x="220" y="196" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="10.5" font-weight="800" fill="#FFFFFF" text-anchor="middle">1</text>
+<line x1="233" y1="192" x2="458" y2="192" stroke="transparent" stroke-width="14" stroke-linecap="round"/>
+<line x1="233" y1="192" x2="458" y2="192" stroke="#DC2626" stroke-width="2.6" stroke-linecap="round"/>
+<text x="240" y="186" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="11" font-weight="800" fill="#DC2626" text-anchor="start">+3.3 V (Red · AWG22-24)</text>
+<text x="240" y="205" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="10.2" font-weight="600" fill="#475569" text-anchor="start">-&gt; to Pad 2 rail</text>
+</g>
+<g data-group="power" data-item="w_helm_gnd" class="checkable">
+<line x1="190" y1="238" x2="207" y2="238" stroke="transparent" stroke-width="14" stroke-linecap="round"/>
+<line x1="190" y1="238" x2="207" y2="238" stroke="#1E293B" stroke-width="3" stroke-linecap="round"/>
+<circle cx="220" cy="238" r="8.5" fill="#1E293B" stroke="#FFFFFF" stroke-width="1.5"/>
+<text x="220" y="242" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="10.5" font-weight="800" fill="#FFFFFF" text-anchor="middle">2</text>
+<line x1="233" y1="238" x2="458" y2="238" stroke="transparent" stroke-width="14" stroke-linecap="round"/>
+<line x1="233" y1="238" x2="458" y2="238" stroke="#1E293B" stroke-width="2.6" stroke-linecap="round"/>
+<text x="240" y="232" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="11" font-weight="800" fill="#1E293B" text-anchor="start">GND (Black · AWG22-24)</text>
+<text x="240" y="251" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="10.2" font-weight="600" fill="#475569" text-anchor="start">-&gt; to Pad 1 rail</text>
+</g>
+<g data-group="power" data-item="w_helm_tx" class="checkable">
+<line x1="190" y1="284" x2="207" y2="284" stroke="transparent" stroke-width="14" stroke-linecap="round"/>
+<line x1="190" y1="284" x2="207" y2="284" stroke="#16A34A" stroke-width="3" stroke-linecap="round"/>
+<circle cx="220" cy="284" r="8.5" fill="#16A34A" stroke="#FFFFFF" stroke-width="1.5"/>
+<text x="220" y="288" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="10.5" font-weight="800" fill="#FFFFFF" text-anchor="middle">3</text>
+<line x1="233" y1="284" x2="458" y2="284" stroke="transparent" stroke-width="14" stroke-linecap="round"/>
+<line x1="233" y1="284" x2="458" y2="284" stroke="#16A34A" stroke-width="2.6" stroke-linecap="round"/>
+<text x="240" y="278" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="11" font-weight="800" fill="#16A34A" text-anchor="start">UART TX (Green · 3.3 V)</text>
+<text x="240" y="297" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="10.2" font-weight="600" fill="#475569" text-anchor="start">&lt;- Pad 10 (GPIO17)</text>
+</g>
+<g data-group="power" data-item="w_helm_rx" class="checkable">
+<line x1="190" y1="330" x2="207" y2="330" stroke="transparent" stroke-width="14" stroke-linecap="round"/>
+<line x1="190" y1="330" x2="207" y2="330" stroke="#475569" stroke-width="3.6" stroke-linecap="round"/>
+<line x1="190" y1="330" x2="207" y2="330" stroke="#F8FAFC" stroke-width="1.4" stroke-linecap="round"/>
+<circle cx="220" cy="330" r="8.5" fill="#F8FAFC" stroke="#475569" stroke-width="1.8"/>
+<text x="220" y="334" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="10.5" font-weight="800" fill="#0F172A" text-anchor="middle">4</text>
+<line x1="233" y1="330" x2="458" y2="330" stroke="transparent" stroke-width="14" stroke-linecap="round"/>
+<line x1="233" y1="330" x2="458" y2="330" stroke="#475569" stroke-width="3.2" stroke-linecap="round"/>
+<line x1="233" y1="330" x2="458" y2="330" stroke="#F8FAFC" stroke-width="1.4" stroke-linecap="round"/>
+<text x="240" y="324" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="11" font-weight="800" fill="#334155" text-anchor="start">UART RX (White · 3.3 V)</text>
+<text x="240" y="343" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="10.2" font-weight="600" fill="#475569" text-anchor="start">-&gt; Pad 11 (GPIO18)</text>
+</g>
+</g>
+<g id="grp-pads123" data-group="power">
+<rect x="478" y="98" width="314" height="290" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5" rx="10" filter="url(#cardShadow)"/>
+<rect x="478" y="98" width="314" height="36" fill="#CA8A04" stroke="none" stroke-width="1" rx="10"/>
+<rect x="478" y="120" width="314" height="14" fill="#CA8A04" stroke="none" stroke-width="1"/>
+<text x="493" y="121" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="14.5" font-weight="800" fill="#FFFFFF" text-anchor="start">DIRECT AT PADS 1–3</text>
+<text x="777" y="121" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="11" font-weight="700" fill="#E2E8F0" text-anchor="end">PAD-TO-PAD</text>
+<line x1="492" y1="166" x2="792" y2="166" stroke="#DC2626" stroke-width="3" stroke-linecap="round"/>
+<rect x="492" y="144" width="86" height="18" fill="#DC2626" stroke="none" stroke-width="1" rx="4"/>
+<text x="535.0" y="156.6" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="10" font-weight="700" fill="#FFFFFF" text-anchor="middle">Pad 2 · 3V3</text>
+<line x1="492" y1="338" x2="792" y2="338" stroke="#1E293B" stroke-width="3" stroke-linecap="round"/>
+<rect x="492" y="344" width="86" height="18" fill="#1E293B" stroke="none" stroke-width="1" rx="4"/>
+<text x="535.0" y="356.6" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="10" font-weight="700" fill="#FFFFFF" text-anchor="middle">Pad 1 · GND</text>
+<line x1="646" y1="248" x2="792" y2="248" stroke="#CA8A04" stroke-width="3" stroke-linecap="round"/>
+<rect x="646" y="226" width="82" height="18" fill="#CA8A04" stroke="none" stroke-width="1" rx="4"/>
+<text x="687.0" y="238.6" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="10" font-weight="700" fill="#FFFFFF" text-anchor="middle">Pad 3 · EN</text>
+<g data-group="power" data-item="c_decouple" class="checkable">
+<circle cx="516" cy="166" r="3.8" fill="#DC2626" stroke="none" stroke-width="1"/>
+<circle cx="516" cy="338" r="3.8" fill="#1E293B" stroke="none" stroke-width="1"/>
+<line x1="516" y1="166" x2="516" y2="226" stroke="transparent" stroke-width="14" stroke-linecap="round"/>
+<line x1="516" y1="166" x2="516" y2="226" stroke="#0F172A" stroke-width="2" stroke-linecap="round"/>
+<line x1="516" y1="226" x2="516" y2="244" stroke="#0F172A" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="505" y1="244" x2="527" y2="244" stroke="#0F172A" stroke-width="2.5" stroke-linecap="round"/>
+<text x="503" y="242" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="11" font-weight="800" fill="#DC2626" text-anchor="end">+</text>
+<path d="M 505 254 Q 516 249 527 254" fill="none" stroke="#0F172A" stroke-width="2.4"/>
+<line x1="516" y1="252" x2="516" y2="270" stroke="#0F172A" stroke-width="2.2" stroke-linecap="round"/>
+<text x="530" y="244" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="10" font-weight="700" fill="#475569" text-anchor="start">C1 (≥6,3V)</text>
+<text x="530" y="258" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="11.5" font-weight="800" fill="#0F172A" text-anchor="start">10 µF</text>
+<text x="530" y="271" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="9.2" font-weight="600" fill="#475569" text-anchor="start">P2↔P1</text>
+<line x1="516" y1="270" x2="516" y2="338" stroke="transparent" stroke-width="14" stroke-linecap="round"/>
+<line x1="516" y1="270" x2="516" y2="338" stroke="#0F172A" stroke-width="2" stroke-linecap="round"/>
+<circle cx="592" cy="166" r="3.8" fill="#DC2626" stroke="none" stroke-width="1"/>
+<circle cx="592" cy="338" r="3.8" fill="#1E293B" stroke="none" stroke-width="1"/>
+<line x1="592" y1="166" x2="592" y2="226" stroke="transparent" stroke-width="14" stroke-linecap="round"/>
+<line x1="592" y1="166" x2="592" y2="226" stroke="#0F172A" stroke-width="2" stroke-linecap="round"/>
+<line x1="592" y1="226" x2="592" y2="244" stroke="#0F172A" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="581" y1="244" x2="603" y2="244" stroke="#0F172A" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="581" y1="252" x2="603" y2="252" stroke="#0F172A" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="592" y1="252" x2="592" y2="270" stroke="#0F172A" stroke-width="2.2" stroke-linecap="round"/>
+<text x="606" y="244" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="10" font-weight="700" fill="#475569" text-anchor="start">C2</text>
+<text x="606" y="258" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="11.5" font-weight="800" fill="#0F172A" text-anchor="start">100 nF</text>
+<text x="606" y="271" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="9.2" font-weight="600" fill="#475569" text-anchor="start">P2↔P1</text>
+<line x1="592" y1="270" x2="592" y2="338" stroke="transparent" stroke-width="14" stroke-linecap="round"/>
+<line x1="592" y1="270" x2="592" y2="338" stroke="#0F172A" stroke-width="2" stroke-linecap="round"/>
+</g>
+<g data-group="power" data-item="c_en_rc" class="checkable">
+<circle cx="736" cy="166" r="3.8" fill="#DC2626" stroke="none" stroke-width="1"/>
+<circle cx="736" cy="248" r="3.8" fill="#CA8A04" stroke="none" stroke-width="1"/>
+<line x1="736" y1="166" x2="736" y2="182" stroke="transparent" stroke-width="14" stroke-linecap="round"/>
+<line x1="736" y1="166" x2="736" y2="182" stroke="#0F172A" stroke-width="2" stroke-linecap="round"/>
+<line x1="736" y1="181" x2="736" y2="192" stroke="#0F172A" stroke-width="2.2" stroke-linecap="round"/>
+<rect x="728" y="192" width="16" height="30" fill="#FFFBEB" stroke="#0F172A" stroke-width="2" rx="2"/>
+<line x1="736" y1="222" x2="736" y2="233" stroke="#0F172A" stroke-width="2.2" stroke-linecap="round"/>
+<text x="749" y="203" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="10" font-weight="700" fill="#475569" text-anchor="start">R_EN</text>
+<text x="749" y="217" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="11.5" font-weight="800" fill="#0F172A" text-anchor="start">10 kΩ</text>
+<text x="749" y="230" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="9.2" font-weight="600" fill="#475569" text-anchor="start">P2↔P3</text>
+<line x1="736" y1="233" x2="736" y2="248" stroke="transparent" stroke-width="14" stroke-linecap="round"/>
+<line x1="736" y1="233" x2="736" y2="248" stroke="#0F172A" stroke-width="2" stroke-linecap="round"/>
+<circle cx="736" cy="248" r="3.8" fill="#CA8A04" stroke="none" stroke-width="1"/>
+<circle cx="736" cy="338" r="3.8" fill="#1E293B" stroke="none" stroke-width="1"/>
+<line x1="736" y1="248" x2="736" y2="271" stroke="transparent" stroke-width="14" stroke-linecap="round"/>
+<line x1="736" y1="248" x2="736" y2="271" stroke="#0F172A" stroke-width="2" stroke-linecap="round"/>
+<line x1="736" y1="271" x2="736" y2="289" stroke="#0F172A" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="725" y1="289" x2="747" y2="289" stroke="#0F172A" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="725" y1="297" x2="747" y2="297" stroke="#0F172A" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="736" y1="297" x2="736" y2="315" stroke="#0F172A" stroke-width="2.2" stroke-linecap="round"/>
+<text x="750" y="289" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="10" font-weight="700" fill="#475569" text-anchor="start">C3</text>
+<text x="750" y="303" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="11.5" font-weight="800" fill="#0F172A" text-anchor="start">1 µF</text>
+<text x="750" y="316" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="9.2" font-weight="600" fill="#475569" text-anchor="start">P3↔P1</text>
+<line x1="736" y1="315" x2="736" y2="338" stroke="transparent" stroke-width="14" stroke-linecap="round"/>
+<line x1="736" y1="315" x2="736" y2="338" stroke="#0F172A" stroke-width="2" stroke-linecap="round"/>
+</g>
+<text x="492" y="376" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="9.8" font-weight="700" fill="#475569" text-anchor="start">Each dot = direct solder bridge between these pads</text>
+</g>
+<g id="grp-eyes" data-group="eyes">
+<rect x="24" y="404" width="768" height="560" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5" rx="10" filter="url(#cardShadow)"/>
+<rect x="24" y="404" width="768" height="36" fill="#7C3AED" stroke="none" stroke-width="1" rx="10"/>
+<rect x="24" y="426" width="768" height="14" fill="#7C3AED" stroke="none" stroke-width="1"/>
+<text x="39" y="427" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="14.5" font-weight="800" fill="#FFFFFF" text-anchor="start">2 · EYE LIGHTING (4× AO3400 · 1 MOSFET PER COLOR)</text>
+<text x="777" y="427" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="11" font-weight="700" fill="#E2E8F0" text-anchor="end">L + R SYNCED</text>
+<text x="240" y="494" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="11" font-weight="800" fill="#DC2626" text-anchor="end">+3.3 V Anodes</text>
+<line x1="248" y1="490" x2="472" y2="490" stroke="#DC2626" stroke-width="2.8" stroke-linecap="round"/>
+<g data-group="eyes" data-item="c_leds" class="checkable">
+<rect x="266" y="460" width="68" height="18" fill="#F3E8FF" stroke="#D8B4FE" stroke-width="1" rx="4"/>
+<text x="300.0" y="472.6" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="10" font-weight="700" fill="#7C3AED" text-anchor="middle">Eye L</text>
+<line x1="300" y1="490" x2="300" y2="498" stroke="#DC2626" stroke-width="2.2" stroke-linecap="round"/>
+<circle cx="300" cy="490" r="3.2" fill="#DC2626" stroke="none" stroke-width="1"/>
+<line x1="300" y1="498" x2="300" y2="509" stroke="#0F172A" stroke-width="2" stroke-linecap="round"/>
+<polygon points="291,509 309,509 300,523" fill="#7C3AED" stroke="#0F172A" stroke-width="1.6"/>
+<line x1="291" y1="523" x2="309" y2="523" stroke="#0F172A" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="300" y1="523" x2="300" y2="534" stroke="#0F172A" stroke-width="2" stroke-linecap="round"/>
+<line x1="310" y1="514" x2="317" y2="508" stroke="#7C3AED" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="311" y1="520" x2="318" y2="514" stroke="#7C3AED" stroke-width="1.6" stroke-linecap="round"/>
+<text x="288" y="519" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="10" font-weight="700" fill="#0F172A" text-anchor="end">LED</text>
+<rect x="392" y="460" width="68" height="18" fill="#F3E8FF" stroke="#D8B4FE" stroke-width="1" rx="4"/>
+<text x="426.0" y="472.6" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="10" font-weight="700" fill="#7C3AED" text-anchor="middle">Eye R</text>
+<line x1="426" y1="490" x2="426" y2="498" stroke="#DC2626" stroke-width="2.2" stroke-linecap="round"/>
+<circle cx="426" cy="490" r="3.2" fill="#DC2626" stroke="none" stroke-width="1"/>
+<line x1="426" y1="498" x2="426" y2="509" stroke="#0F172A" stroke-width="2" stroke-linecap="round"/>
+<polygon points="417,509 435,509 426,523" fill="#7C3AED" stroke="#0F172A" stroke-width="1.6"/>
+<line x1="417" y1="523" x2="435" y2="523" stroke="#0F172A" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="426" y1="523" x2="426" y2="534" stroke="#0F172A" stroke-width="2" stroke-linecap="round"/>
+<line x1="436" y1="514" x2="443" y2="508" stroke="#7C3AED" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="437" y1="520" x2="444" y2="514" stroke="#7C3AED" stroke-width="1.6" stroke-linecap="round"/>
+<text x="414" y="519" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="10" font-weight="700" fill="#0F172A" text-anchor="end">LED</text>
+</g>
+<g data-group="eyes" data-item="c_led_res" class="checkable">
+<line x1="300" y1="534" x2="300" y2="538" stroke="#0F172A" stroke-width="2" stroke-linecap="round"/>
+<line x1="300" y1="538" x2="300" y2="549" stroke="#0F172A" stroke-width="2.2" stroke-linecap="round"/>
+<rect x="292" y="549" width="16" height="30" fill="#FFFBEB" stroke="#0F172A" stroke-width="2" rx="2"/>
+<line x1="300" y1="579" x2="300" y2="590" stroke="#0F172A" stroke-width="2.2" stroke-linecap="round"/>
+<text x="313" y="560" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="10" font-weight="700" fill="#475569" text-anchor="start">Series</text>
+<text x="313" y="574" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="11.5" font-weight="800" fill="#0F172A" text-anchor="start">R_ser</text>
+<line x1="300" y1="590" x2="300" y2="606" stroke="#0F172A" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="426" y1="534" x2="426" y2="538" stroke="#0F172A" stroke-width="2" stroke-linecap="round"/>
+<line x1="426" y1="538" x2="426" y2="549" stroke="#0F172A" stroke-width="2.2" stroke-linecap="round"/>
+<rect x="418" y="549" width="16" height="30" fill="#FFFBEB" stroke="#0F172A" stroke-width="2" rx="2"/>
+<line x1="426" y1="579" x2="426" y2="590" stroke="#0F172A" stroke-width="2.2" stroke-linecap="round"/>
+<text x="439" y="560" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="10" font-weight="700" fill="#475569" text-anchor="start">Series</text>
+<text x="439" y="574" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="11.5" font-weight="800" fill="#0F172A" text-anchor="start">R_ser</text>
+<line x1="426" y1="590" x2="426" y2="606" stroke="#0F172A" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="300" y1="606" x2="426" y2="606" stroke="#7C3AED" stroke-width="2.6" stroke-linecap="round"/>
+<circle cx="363.0" cy="606" r="4" fill="#7C3AED" stroke="none" stroke-width="1"/>
+<line x1="363.0" y1="606" x2="363.0" y2="630" stroke="#7C3AED" stroke-width="2.6" stroke-linecap="round"/>
+</g>
+<g data-group="eyes" data-item="c_mosfets" class="checkable">
+<circle cx="353.0" cy="656" r="22" fill="#FAF5FF" stroke="#7C3AED" stroke-width="2"/>
+<line x1="343.0" y1="644" x2="343.0" y2="668" stroke="#0F172A" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="323.0" y1="664" x2="343.0" y2="664" stroke="#7C3AED" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="349.0" y1="643" x2="349.0" y2="651" stroke="#0F172A" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="349.0" y1="653" x2="349.0" y2="660" stroke="#0F172A" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="349.0" y1="662" x2="349.0" y2="669" stroke="#0F172A" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="349.0" y1="647" x2="363.0" y2="647" stroke="#0F172A" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="363.0" y1="647" x2="363.0" y2="630" stroke="#0F172A" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="349.0" y1="665" x2="363.0" y2="665" stroke="#0F172A" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="349.0" y1="656" x2="363.0" y2="656" stroke="#0F172A" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="363.0" y1="656" x2="363.0" y2="682" stroke="#0F172A" stroke-width="2.2" stroke-linecap="round"/>
+<polygon points="350.0,656 357.0,652.5 357.0,659.5" fill="#0F172A"/>
+<text x="367.0" y="642" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="9.5" font-weight="700" fill="#475569" text-anchor="start">D (3)</text>
+<text x="331.0" y="659" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="9.5" font-weight="700" fill="#7C3AED" text-anchor="end">G(1)</text>
+<text x="367.0" y="676" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="9.5" font-weight="700" fill="#475569" text-anchor="start">S (2)</text>
+<text x="379.0" y="660" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="11.5" font-weight="800" fill="#7C3AED" text-anchor="start">1× AO3400</text>
+<line x1="363.0" y1="682" x2="363.0" y2="696" stroke="#1E293B" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="363.0" y1="696" x2="363.0" y2="703" stroke="#1E293B" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="352.0" y1="703" x2="374.0" y2="703" stroke="#1E293B" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="356.0" y1="708" x2="370.0" y2="708" stroke="#1E293B" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="359.5" y1="713" x2="366.5" y2="713" stroke="#1E293B" stroke-width="2" stroke-linecap="round"/>
+<text x="363.0" y="726" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="10.5" font-weight="800" fill="#1E293B" text-anchor="middle">GND</text>
+</g>
+<g data-group="eyes" data-item="c_gate_res" class="checkable">
+<rect x="40" y="653" width="144" height="22" fill="#7C3AED" stroke="none" stroke-width="1" rx="4"/>
+<text x="112.0" y="667.78" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="10.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">GPIO 4/5/6/7 (PWM)</text>
+<line x1="184" y1="664" x2="229.0" y2="664" stroke="#7C3AED" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="229.0" y1="664" x2="241.0" y2="664" stroke="#7C3AED" stroke-width="2.2" stroke-linecap="round"/>
+<rect x="241.0" y="656" width="36" height="16" fill="#FFFBEB" stroke="#7C3AED" stroke-width="2" rx="2"/>
+<line x1="277.0" y1="664" x2="289.0" y2="664" stroke="#7C3AED" stroke-width="2.2" stroke-linecap="round"/>
+<text x="259.0" y="641" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="10" font-weight="700" fill="#475569" text-anchor="middle">R_gate</text>
+<text x="259.0" y="653" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="11.5" font-weight="800" fill="#0F172A" text-anchor="middle">100 Ω</text>
+<line x1="289.0" y1="664" x2="323.0" y2="664" stroke="#7C3AED" stroke-width="2.4" stroke-linecap="round"/>
+<circle cx="311.0" cy="664" r="3.2" fill="#7C3AED" stroke="none" stroke-width="1"/>
+<line x1="311.0" y1="664" x2="311.0" y2="672" stroke="#0F172A" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="311.0" y1="672" x2="311.0" y2="683" stroke="#0F172A" stroke-width="2.2" stroke-linecap="round"/>
+<rect x="303.0" y="683" width="16" height="30" fill="#FFFBEB" stroke="#0F172A" stroke-width="2" rx="2"/>
+<line x1="311.0" y1="713" x2="311.0" y2="724" stroke="#0F172A" stroke-width="2.2" stroke-linecap="round"/>
+<text x="298.0" y="694" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="10" font-weight="700" fill="#475569" text-anchor="end">R_pd</text>
+<text x="298.0" y="708" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="11.5" font-weight="800" fill="#0F172A" text-anchor="end">10 kΩ</text>
+<line x1="311.0" y1="724" x2="311.0" y2="731" stroke="#1E293B" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="300.0" y1="731" x2="322.0" y2="731" stroke="#1E293B" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="304.0" y1="736" x2="318.0" y2="736" stroke="#1E293B" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="307.5" y1="741" x2="314.5" y2="741" stroke="#1E293B" stroke-width="2" stroke-linecap="round"/>
+</g>
+<g data-group="eyes" data-item="c_mosfets" class="checkable">
+<rect x="504" y="456" width="272" height="132" fill="#FAF5FF" stroke="#C4B5FD" stroke-width="1.3" rx="8"/>
+<text x="640" y="474" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="11.5" font-weight="800" fill="#5B21B6" text-anchor="middle">AO3400 SOT-23 (Top View)</text>
+<rect x="608" y="508" width="64" height="36" fill="#1E293B" stroke="#0F172A" stroke-width="1.4" rx="3"/>
+<text x="640" y="530" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="10.5" font-weight="700" fill="#E2E8F0" text-anchor="middle">AO3400</text>
+<rect x="633" y="496" width="14" height="12" fill="#CBD5E1" stroke="#0F172A" stroke-width="1"/>
+<text x="640" y="492" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="10" font-weight="800" fill="#7C3AED" text-anchor="middle">3: Drain (R_ser L+R)</text>
+<rect x="614" y="544" width="14" height="12" fill="#CBD5E1" stroke="#0F172A" stroke-width="1"/>
+<rect x="652" y="544" width="14" height="12" fill="#CBD5E1" stroke="#0F172A" stroke-width="1"/>
+<text x="520" y="572" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="10" font-weight="800" fill="#7C3AED" text-anchor="start">1: Gate (100Ω)</text>
+<text x="760" y="572" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="10" font-weight="800" fill="#0F172A" text-anchor="end">2: Source-&gt;GND</text>
+</g>
+<g data-group="eyes" data-item="c_leds" class="checkable">
+<rect x="504" y="598" width="272" height="126" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.2" rx="8"/>
+<text x="640" y="617" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="11.5" font-weight="800" fill="#0F172A" text-anchor="middle">4-Pin RGB LED &amp; White LED</text>
+<text x="520" y="639" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="10.5" font-weight="700" fill="#DC2626" text-anchor="start">Pin 1: R− (Cathode -&gt; 68 Ω)</text>
+<text x="520" y="657" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="10.5" font-weight="800" fill="#DC2626" text-anchor="start">Pin 2: +CA (+3.3 V · longest leg)</text>
+<text x="520" y="675" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="10.5" font-weight="700" fill="#16A34A" text-anchor="start">Pin 3: G− (Cathode -&gt; 10–15 Ω*)</text>
+<text x="520" y="693" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="10.5" font-weight="700" fill="#2563EB" text-anchor="start">Pin 4: B− (Cathode -&gt; 10–15 Ω*)</text>
+<text x="520" y="712" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="10" font-weight="400" fill="#475569" text-anchor="start">White LEDs (L+R): check Vf &amp; current</text>
+</g>
+<g data-group="eyes" data-item="w_eye_anode" class="checkable">
+<rect x="40" y="736" width="736" height="30" fill="#F5F3FF" stroke="#DDD6FE" stroke-width="1.2" rx="6"/>
+<text x="52" y="755" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="10.8" font-weight="800" fill="#5B21B6" text-anchor="start">Anodes (+CA &amp; White+) directly to +3.3 V · Own R_ser per eye · Join at shared Drain after R_ser (1 MOSFET/color)!</text>
+</g>
+<rect x="40" y="776" width="736" height="172" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2" rx="6"/>
+<rect x="40" y="776" width="736" height="28" fill="#EDE9FE" stroke="none" stroke-width="1" rx="6"/>
+<rect x="40" y="794" width="736" height="10" fill="#EDE9FE" stroke="none" stroke-width="1"/>
+<text x="54" y="794" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="10.8" font-weight="800" fill="#4C1D95" text-anchor="start">Channel</text>
+<text x="144" y="794" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="10.8" font-weight="800" fill="#4C1D95" text-anchor="start">ESP32 Pad / GPIO</text>
+<text x="292" y="794" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="10.8" font-weight="800" fill="#4C1D95" text-anchor="start">1× MOSFET</text>
+<text x="412" y="794" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="10.8" font-weight="800" fill="#4C1D95" text-anchor="start">Gate / PD</text>
+<text x="538" y="794" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="10.8" font-weight="800" fill="#4C1D95" text-anchor="start">R_ser (L &amp; R)</text>
+<text x="668" y="794" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="10.8" font-weight="800" fill="#4C1D95" text-anchor="start">Current (L+R)</text>
+<g data-group="eyes" data-item="w_eye_r" class="checkable">
+<rect x="44" y="810" width="728" height="28" fill="transparent" stroke="none" stroke-width="1" rx="4"/>
+<circle cx="58" cy="824" r="5" fill="#DC2626" stroke="none" stroke-width="1"/>
+<text x="70" y="828" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="11.5" font-weight="700" fill="#0F172A" text-anchor="start">R (Red)</text>
+<text x="144" y="828" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="11.2" font-weight="800" fill="#7C3AED" text-anchor="start">Pad 4 (GPIO4)</text>
+<text x="292" y="828" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="11" font-weight="700" fill="#0F172A" text-anchor="start">Q_R (AO3400)</text>
+<text x="412" y="828" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="10.8" font-weight="400" fill="#475569" text-anchor="start">100 Ω / 10 kΩ</text>
+<text x="538" y="828" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="11.5" font-weight="800" fill="#0F172A" text-anchor="start">2× 68 Ω</text>
+<text x="668" y="828" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="10.8" font-weight="400" fill="#475569" text-anchor="start">~38 mA</text>
+</g>
+<g data-group="eyes" data-item="w_eye_g" class="checkable">
+<rect x="44" y="841" width="728" height="28" fill="transparent" stroke="none" stroke-width="1" rx="4"/>
+<line x1="48" y1="839" x2="768" y2="839" stroke="#F1F5F9" stroke-width="1" stroke-linecap="round"/>
+<circle cx="58" cy="855" r="5" fill="#16A34A" stroke="none" stroke-width="1"/>
+<text x="70" y="859" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="11.5" font-weight="700" fill="#0F172A" text-anchor="start">G (Green)</text>
+<text x="144" y="859" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="11.2" font-weight="800" fill="#7C3AED" text-anchor="start">Pad 5 (GPIO5)</text>
+<text x="292" y="859" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="11" font-weight="700" fill="#0F172A" text-anchor="start">Q_G (AO3400)</text>
+<text x="412" y="859" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="10.8" font-weight="400" fill="#475569" text-anchor="start">100 Ω / 10 kΩ</text>
+<text x="538" y="859" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="11.5" font-weight="800" fill="#991B1B" text-anchor="start">2× 10–15 Ω*</text>
+<text x="668" y="859" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="10.8" font-weight="400" fill="#475569" text-anchor="start">~40 mA*</text>
+</g>
+<g data-group="eyes" data-item="w_eye_b" class="checkable">
+<rect x="44" y="872" width="728" height="28" fill="transparent" stroke="none" stroke-width="1" rx="4"/>
+<line x1="48" y1="870" x2="768" y2="870" stroke="#F1F5F9" stroke-width="1" stroke-linecap="round"/>
+<circle cx="58" cy="886" r="5" fill="#2563EB" stroke="none" stroke-width="1"/>
+<text x="70" y="890" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="11.5" font-weight="700" fill="#0F172A" text-anchor="start">B (Blue)</text>
+<text x="144" y="890" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="11.2" font-weight="800" fill="#7C3AED" text-anchor="start">Pad 6 (GPIO6)</text>
+<text x="292" y="890" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="11" font-weight="700" fill="#0F172A" text-anchor="start">Q_B (AO3400)</text>
+<text x="412" y="890" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="10.8" font-weight="400" fill="#475569" text-anchor="start">100 Ω / 10 kΩ</text>
+<text x="538" y="890" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="11.5" font-weight="800" fill="#991B1B" text-anchor="start">2× 10–15 Ω*</text>
+<text x="668" y="890" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="10.8" font-weight="400" fill="#475569" text-anchor="start">~40 mA*</text>
+</g>
+<g data-group="eyes" data-item="w_eye_w" class="checkable">
+<rect x="44" y="903" width="728" height="28" fill="transparent" stroke="none" stroke-width="1" rx="4"/>
+<line x1="48" y1="901" x2="768" y2="901" stroke="#F1F5F9" stroke-width="1" stroke-linecap="round"/>
+<circle cx="58" cy="917" r="5" fill="#475569" stroke="none" stroke-width="1"/>
+<text x="70" y="921" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="11.5" font-weight="700" fill="#0F172A" text-anchor="start">W (White)</text>
+<text x="144" y="921" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="11.2" font-weight="800" fill="#7C3AED" text-anchor="start">Pad 7 (GPIO7)</text>
+<text x="292" y="921" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="11" font-weight="700" fill="#0F172A" text-anchor="start">Q_W (AO3400)</text>
+<text x="412" y="921" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="10.8" font-weight="400" fill="#475569" text-anchor="start">100 Ω / 10 kΩ</text>
+<text x="538" y="921" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="11.5" font-weight="800" fill="#991B1B" text-anchor="start">2× per LED</text>
+<text x="668" y="921" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="10.8" font-weight="400" fill="#475569" text-anchor="start">~30 mA*</text>
+</g>
+</g>
+<g id="grp-usb" data-group="usb">
+<rect x="24" y="980" width="768" height="268" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5" rx="10" filter="url(#cardShadow)"/>
+<rect x="24" y="980" width="768" height="36" fill="#2563EB" stroke="none" stroke-width="1" rx="10"/>
+<rect x="24" y="1002" width="768" height="14" fill="#2563EB" stroke="none" stroke-width="1"/>
+<text x="39" y="1003" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="14.5" font-weight="800" fill="#FFFFFF" text-anchor="start">3 · NATIVE USB SERVICE PORT (J_USB)</text>
+<text x="777" y="1003" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="11" font-weight="700" fill="#E2E8F0" text-anchor="end">4-PIN · AUTO-RESET UPLOAD</text>
+<g data-group="usb" data-item="c_usb_parts" class="checkable">
+<rect x="40" y="1032" width="134" height="174" fill="#EFF6FF" stroke="#2563EB" stroke-width="1.8" rx="8"/>
+<text x="107" y="1050" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="11" font-weight="800" fill="#2563EB" text-anchor="middle">J_USB (keyed)</text>
+</g>
+<g data-group="usb" data-item="w_usb_gnd" class="checkable">
+<circle cx="60" cy="1076" r="9" fill="#DC2626" stroke="none" stroke-width="1"/>
+<text x="60" y="1080" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="10.5" font-weight="800" fill="#FFFFFF" text-anchor="middle">1</text>
+<text x="76" y="1080" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="11" font-weight="700" fill="#0F172A" text-anchor="start">VBUS +5V</text>
+<line x1="174" y1="1076" x2="244" y2="1076" stroke="#DC2626" stroke-width="2.4" stroke-linecap="round" stroke-dasharray="4,3"/>
+<text x="250" y="1080" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="14" font-weight="900" fill="#DC2626" text-anchor="middle">X</text>
+<rect x="268" y="1064" width="340" height="24" fill="#FEE2E2" stroke="#DC2626" stroke-width="1" rx="4"/>
+<text x="438.0" y="1079.888" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="10.8" font-weight="700" fill="#991B1B" text-anchor="middle">NC ❌ DO NOT CONNECT! (Insulated)</text>
+</g>
+<g data-group="usb" data-item="w_usb_dm" class="checkable">
+<circle cx="60" cy="1111" r="9" fill="#F8FAFC" stroke="#475569" stroke-width="1.8"/>
+<text x="60" y="1115" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="10.5" font-weight="800" fill="#0F172A" text-anchor="middle">2</text>
+<text x="76" y="1115" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="11" font-weight="700" fill="#0F172A" text-anchor="start">D− (White)</text>
+<line x1="174" y1="1111" x2="374" y2="1111" stroke="transparent" stroke-width="14" stroke-linecap="round"/>
+<line x1="174" y1="1111" x2="374" y2="1111" stroke="#475569" stroke-width="3.4" stroke-linecap="round"/>
+<line x1="174" y1="1111" x2="374" y2="1111" stroke="#F8FAFC" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="374" y1="1111" x2="386" y2="1111" stroke="#475569" stroke-width="2.4" stroke-linecap="round"/>
+<rect x="386" y="1103" width="36" height="16" fill="#FFFBEB" stroke="#475569" stroke-width="2" rx="2"/>
+<line x1="422" y1="1111" x2="434" y2="1111" stroke="#475569" stroke-width="2.4" stroke-linecap="round"/>
+<text x="404" y="1100" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="11.5" font-weight="800" fill="#0F172A" text-anchor="middle">22 Ω</text>
+<line x1="434" y1="1111" x2="582" y2="1111" stroke="transparent" stroke-width="14" stroke-linecap="round"/>
+<line x1="434" y1="1111" x2="582" y2="1111" stroke="#475569" stroke-width="3.4" stroke-linecap="round"/>
+<line x1="434" y1="1111" x2="582" y2="1111" stroke="#F8FAFC" stroke-width="1.6" stroke-linecap="round"/>
+<rect x="588" y="1100" width="184" height="22" fill="#F8FAFC" stroke="#475569" stroke-width="1" rx="4"/>
+<text x="680.0" y="1114.888" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="10.8" font-weight="700" fill="#334155" text-anchor="middle">Pad 13 (GPIO19) · White</text>
+</g>
+<g data-group="usb" data-item="w_usb_dp" class="checkable">
+<circle cx="60" cy="1146" r="9" fill="#16A34A" stroke="none" stroke-width="1"/>
+<text x="60" y="1150" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="10.5" font-weight="800" fill="#FFFFFF" text-anchor="middle">3</text>
+<text x="76" y="1150" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="11" font-weight="700" fill="#0F172A" text-anchor="start">D+ (Green)</text>
+<line x1="174" y1="1146" x2="374" y2="1146" stroke="transparent" stroke-width="14" stroke-linecap="round"/>
+<line x1="174" y1="1146" x2="374" y2="1146" stroke="#16A34A" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="374" y1="1146" x2="386" y2="1146" stroke="#16A34A" stroke-width="2.2" stroke-linecap="round"/>
+<rect x="386" y="1138" width="36" height="16" fill="#FFFBEB" stroke="#16A34A" stroke-width="2" rx="2"/>
+<line x1="422" y1="1146" x2="434" y2="1146" stroke="#16A34A" stroke-width="2.2" stroke-linecap="round"/>
+<text x="404" y="1166" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="11.5" font-weight="800" fill="#0F172A" text-anchor="middle">22 Ω</text>
+<line x1="434" y1="1146" x2="582" y2="1146" stroke="transparent" stroke-width="14" stroke-linecap="round"/>
+<line x1="434" y1="1146" x2="582" y2="1146" stroke="#16A34A" stroke-width="2.5" stroke-linecap="round"/>
+<rect x="588" y="1135" width="184" height="22" fill="#DCFCE7" stroke="#16A34A" stroke-width="1" rx="4"/>
+<text x="680.0" y="1149.888" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="10.8" font-weight="700" fill="#15803D" text-anchor="middle">Pad 14 (GPIO20) · Green</text>
+</g>
+<g data-group="usb" data-item="w_usb_gnd" class="checkable">
+<circle cx="60" cy="1181" r="9" fill="#1E293B" stroke="none" stroke-width="1"/>
+<text x="60" y="1185" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="10.5" font-weight="800" fill="#FFFFFF" text-anchor="middle">4</text>
+<text x="76" y="1185" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="11" font-weight="700" fill="#0F172A" text-anchor="start">GND (Blk)</text>
+<line x1="174" y1="1181" x2="582" y2="1181" stroke="transparent" stroke-width="14" stroke-linecap="round"/>
+<line x1="174" y1="1181" x2="582" y2="1181" stroke="#1E293B" stroke-width="2.6" stroke-linecap="round"/>
+<rect x="588" y="1170" width="184" height="22" fill="#E2E8F0" stroke="#0F172A" stroke-width="1" rx="4"/>
+<text x="680.0" y="1184.672" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="10.2" font-weight="700" fill="#0F172A" text-anchor="middle">GND (shared with PC &amp; helmet)</text>
+</g>
+<text x="40" y="1228" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="10.8" font-weight="700" fill="#1E3A8A" text-anchor="start">Solder both 22 Ω series resistors directly at Pad 13 (GPIO19 = D−) and Pad 14 (GPIO20 = D+). Do not swap D−/D+!</text>
+</g>
+<g id="grp-mcu" data-group="mcu">
+<rect x="824" y="98" width="612" height="658" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5" rx="10" filter="url(#cardShadow)"/>
+<rect x="824" y="98" width="612" height="36" fill="#0F172A" stroke="none" stroke-width="1" rx="10"/>
+<rect x="824" y="120" width="612" height="14" fill="#0F172A" stroke="none" stroke-width="1"/>
+<text x="839" y="121" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="14.5" font-weight="800" fill="#FFFFFF" text-anchor="start">4 · ESP32-S3-WROOM-1 / 1U-N16R8</text>
+<text x="1421" y="121" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="11" font-weight="700" fill="#E2E8F0" text-anchor="end">MODULE PAD ≠ GPIO</text>
+<rect x="1009.0" y="148" width="242" height="92" fill="#FEFCE8" stroke="#FACC15" stroke-width="1.2" rx="6" stroke-dasharray="5,4"/>
+<text x="1130.0" y="161" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="9.5" font-weight="800" fill="#854D0E" text-anchor="middle">ANTENNA KEEP-OUT</text>
+<g data-group="mcu" data-item="c_esp32" class="checkable">
+<rect x="1025.0" y="166" width="210" height="382" fill="#1E293B" stroke="#0F172A" stroke-width="2" rx="4"/>
+<polyline points="1053.0,232 1053.0,180 1081.0,180 1081.0,220 1109.0,220 1109.0,180 1137.0,180 1137.0,220 1165.0,220 1165.0,180 1207.0,180 1207.0,210" fill="none" stroke="#D97706" stroke-width="4.2" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="1035.0" y="240" width="190" height="298" fill="url(#shieldGrad)" stroke="#64748B" stroke-width="1.5" rx="4"/>
+<text x="1130.0" y="302" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="13" font-weight="800" fill="#334155" text-anchor="middle">ESPRESSIF</text>
+<text x="1130.0" y="330" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="13.5" font-weight="800" fill="#0F172A" text-anchor="middle">ESP32-S3-WROOM-1</text>
+<text x="1130.0" y="350" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="10" font-weight="700" fill="#334155" text-anchor="middle">N16R8 · 16MB / 8MB PSRAM</text>
+<text x="1130.0" y="370" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="9.5" font-weight="400" fill="#475569" text-anchor="middle">(1U: ext. antenna)</text>
+<rect x="1059.0" y="408" width="142" height="90" fill="none" stroke="#0F172A" stroke-width="1.5" rx="4" stroke-dasharray="5,4"/>
+<text x="1130.0" y="442" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="10.5" font-weight="800" fill="#0F172A" text-anchor="middle">Pad 41 (Bottom)</text>
+<text x="1130.0" y="462" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="11.5" font-weight="800" fill="#DC2626" text-anchor="middle">EPAD -&gt; GND!</text>
+<text x="1130.0" y="480" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="9.2" font-weight="400" fill="#334155" text-anchor="middle">(must solder cleanly)</text>
+<circle cx="1041.0" cy="250" r="4" fill="#FACC15" stroke="none" stroke-width="1"/>
+</g>
+<rect x="1019.0" y="249.5" width="10" height="9" fill="#F59E0B" stroke="#78350F" stroke-width="0.8" rx="1"/>
+<text x="1015.0" y="249.5" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="8.5" font-weight="700" fill="#0F172A" text-anchor="end">1</text>
+<g data-group="power" data-item="w_helm_gnd" class="checkable">
+<line x1="1019.0" y1="254.0" x2="1001.0" y2="254.0" stroke="#1E293B" stroke-width="2.2" stroke-linecap="round"/>
+<rect x="953.0" y="245.5" width="46" height="17" fill="#1E293B" stroke="none" stroke-width="1" rx="3"/>
+<text x="976.0" y="257.6" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="10" font-weight="700" fill="#FFFFFF" text-anchor="middle">GND</text>
+<rect x="836.0" y="245.5" width="112" height="17" fill="#FFFFFF" stroke="#1E293B" stroke-width="1.2" rx="3"/>
+<text x="943.0" y="258.0" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="10" font-weight="800" fill="#1E293B" text-anchor="end">Ground bus</text>
+</g>
+<rect x="1019.0" y="270.5" width="10" height="9" fill="#F59E0B" stroke="#78350F" stroke-width="0.8" rx="1"/>
+<text x="1015.0" y="270.5" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="8.5" font-weight="700" fill="#0F172A" text-anchor="end">2</text>
+<g data-group="power" data-item="w_helm_3v3" class="checkable">
+<line x1="1019.0" y1="275.0" x2="1001.0" y2="275.0" stroke="#DC2626" stroke-width="2.2" stroke-linecap="round"/>
+<rect x="953.0" y="266.5" width="46" height="17" fill="#DC2626" stroke="none" stroke-width="1" rx="3"/>
+<text x="976.0" y="278.6" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="10" font-weight="700" fill="#FFFFFF" text-anchor="middle">3V3</text>
+<rect x="836.0" y="266.5" width="112" height="17" fill="#FFFFFF" stroke="#DC2626" stroke-width="1.2" rx="3"/>
+<text x="943.0" y="279.0" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="10" font-weight="800" fill="#DC2626" text-anchor="end">+3.3 V bus</text>
+</g>
+<rect x="1019.0" y="291.5" width="10" height="9" fill="#F59E0B" stroke="#78350F" stroke-width="0.8" rx="1"/>
+<text x="1015.0" y="291.5" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="8.5" font-weight="700" fill="#0F172A" text-anchor="end">3</text>
+<g data-group="power" data-item="c_en_rc" class="checkable">
+<line x1="1019.0" y1="296.0" x2="1001.0" y2="296.0" stroke="#CA8A04" stroke-width="2.2" stroke-linecap="round"/>
+<rect x="953.0" y="287.5" width="46" height="17" fill="#CA8A04" stroke="none" stroke-width="1" rx="3"/>
+<text x="976.0" y="299.6" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="10" font-weight="700" fill="#FFFFFF" text-anchor="middle">EN</text>
+<rect x="836.0" y="287.5" width="112" height="17" fill="#FFFFFF" stroke="#CA8A04" stroke-width="1.2" rx="3"/>
+<text x="943.0" y="300.0" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="10" font-weight="800" fill="#CA8A04" text-anchor="end">Reset RC</text>
+</g>
+<rect x="1019.0" y="312.5" width="10" height="9" fill="#F59E0B" stroke="#78350F" stroke-width="0.8" rx="1"/>
+<text x="1015.0" y="312.5" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="8.5" font-weight="700" fill="#0F172A" text-anchor="end">4</text>
+<g data-group="eyes" data-item="w_eye_r" class="checkable">
+<line x1="1019.0" y1="317.0" x2="1001.0" y2="317.0" stroke="#DC2626" stroke-width="2.2" stroke-linecap="round"/>
+<rect x="953.0" y="308.5" width="46" height="17" fill="#DC2626" stroke="none" stroke-width="1" rx="3"/>
+<text x="976.0" y="320.6" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="10" font-weight="700" fill="#FFFFFF" text-anchor="middle">IO4</text>
+<rect x="836.0" y="308.5" width="112" height="17" fill="#FFFFFF" stroke="#DC2626" stroke-width="1.2" rx="3"/>
+<text x="943.0" y="321.0" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="10" font-weight="800" fill="#DC2626" text-anchor="end">Eyes R</text>
+</g>
+<rect x="1019.0" y="333.5" width="10" height="9" fill="#F59E0B" stroke="#78350F" stroke-width="0.8" rx="1"/>
+<text x="1015.0" y="333.5" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="8.5" font-weight="700" fill="#0F172A" text-anchor="end">5</text>
+<g data-group="eyes" data-item="w_eye_g" class="checkable">
+<line x1="1019.0" y1="338.0" x2="1001.0" y2="338.0" stroke="#16A34A" stroke-width="2.2" stroke-linecap="round"/>
+<rect x="953.0" y="329.5" width="46" height="17" fill="#16A34A" stroke="none" stroke-width="1" rx="3"/>
+<text x="976.0" y="341.6" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="10" font-weight="700" fill="#FFFFFF" text-anchor="middle">IO5</text>
+<rect x="836.0" y="329.5" width="112" height="17" fill="#FFFFFF" stroke="#16A34A" stroke-width="1.2" rx="3"/>
+<text x="943.0" y="342.0" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="10" font-weight="800" fill="#15803D" text-anchor="end">Eyes G</text>
+</g>
+<rect x="1019.0" y="354.5" width="10" height="9" fill="#F59E0B" stroke="#78350F" stroke-width="0.8" rx="1"/>
+<text x="1015.0" y="354.5" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="8.5" font-weight="700" fill="#0F172A" text-anchor="end">6</text>
+<g data-group="eyes" data-item="w_eye_b" class="checkable">
+<line x1="1019.0" y1="359.0" x2="1001.0" y2="359.0" stroke="#2563EB" stroke-width="2.2" stroke-linecap="round"/>
+<rect x="953.0" y="350.5" width="46" height="17" fill="#2563EB" stroke="none" stroke-width="1" rx="3"/>
+<text x="976.0" y="362.6" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="10" font-weight="700" fill="#FFFFFF" text-anchor="middle">IO6</text>
+<rect x="836.0" y="350.5" width="112" height="17" fill="#FFFFFF" stroke="#2563EB" stroke-width="1.2" rx="3"/>
+<text x="943.0" y="363.0" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="10" font-weight="800" fill="#2563EB" text-anchor="end">Eyes B</text>
+</g>
+<rect x="1019.0" y="375.5" width="10" height="9" fill="#F59E0B" stroke="#78350F" stroke-width="0.8" rx="1"/>
+<text x="1015.0" y="375.5" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="8.5" font-weight="700" fill="#0F172A" text-anchor="end">7</text>
+<g data-group="eyes" data-item="w_eye_w" class="checkable">
+<line x1="1019.0" y1="380.0" x2="1001.0" y2="380.0" stroke="#475569" stroke-width="2.2" stroke-linecap="round"/>
+<rect x="953.0" y="371.5" width="46" height="17" fill="#F8FAFC" stroke="#475569" stroke-width="1.2" rx="3"/>
+<text x="976.0" y="383.6" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="10" font-weight="700" fill="#0F172A" text-anchor="middle">IO7</text>
+<rect x="836.0" y="371.5" width="112" height="17" fill="#FFFFFF" stroke="#475569" stroke-width="1.2" rx="3"/>
+<text x="943.0" y="384.0" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="10" font-weight="800" fill="#334155" text-anchor="end">Eyes W</text>
+</g>
+<rect x="1019.0" y="396.5" width="10" height="9" fill="#CBD5E1" stroke="#94A3B8" stroke-width="0.8" rx="1"/>
+<text x="1015.0" y="396.5" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="8.5" font-weight="700" fill="#94A3B8" text-anchor="end">8</text>
+<text x="997.0" y="404.5" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="9" font-weight="400" fill="#94A3B8" text-anchor="end">IO15 (free)</text>
+<rect x="1019.0" y="417.5" width="10" height="9" fill="#CBD5E1" stroke="#94A3B8" stroke-width="0.8" rx="1"/>
+<text x="1015.0" y="417.5" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="8.5" font-weight="700" fill="#94A3B8" text-anchor="end">9</text>
+<text x="997.0" y="425.5" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="9" font-weight="400" fill="#94A3B8" text-anchor="end">IO16 (free)</text>
+<rect x="1019.0" y="438.5" width="10" height="9" fill="#F59E0B" stroke="#78350F" stroke-width="0.8" rx="1"/>
+<text x="1015.0" y="438.5" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="8.5" font-weight="700" fill="#0F172A" text-anchor="end">10</text>
+<g data-group="power" data-item="w_helm_tx" class="checkable">
+<line x1="1019.0" y1="443.0" x2="1001.0" y2="443.0" stroke="#16A34A" stroke-width="2.2" stroke-linecap="round"/>
+<rect x="953.0" y="434.5" width="46" height="17" fill="#16A34A" stroke="none" stroke-width="1" rx="3"/>
+<text x="976.0" y="446.6" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="10" font-weight="700" fill="#FFFFFF" text-anchor="middle">IO17</text>
+<rect x="836.0" y="434.5" width="112" height="17" fill="#FFFFFF" stroke="#16A34A" stroke-width="1.2" rx="3"/>
+<text x="943.0" y="447.0" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="10" font-weight="800" fill="#15803D" text-anchor="end">UART TX (Green)</text>
+</g>
+<rect x="1019.0" y="459.5" width="10" height="9" fill="#F59E0B" stroke="#78350F" stroke-width="0.8" rx="1"/>
+<text x="1015.0" y="459.5" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="8.5" font-weight="700" fill="#0F172A" text-anchor="end">11</text>
+<g data-group="power" data-item="w_helm_rx" class="checkable">
+<line x1="1019.0" y1="464.0" x2="1001.0" y2="464.0" stroke="#475569" stroke-width="2.2" stroke-linecap="round"/>
+<rect x="953.0" y="455.5" width="46" height="17" fill="#F8FAFC" stroke="#475569" stroke-width="1.2" rx="3"/>
+<text x="976.0" y="467.6" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="10" font-weight="700" fill="#0F172A" text-anchor="middle">IO18</text>
+<rect x="836.0" y="455.5" width="112" height="17" fill="#FFFFFF" stroke="#475569" stroke-width="1.2" rx="3"/>
+<text x="943.0" y="468.0" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="10" font-weight="800" fill="#334155" text-anchor="end">UART RX (White)</text>
+</g>
+<rect x="1019.0" y="480.5" width="10" height="9" fill="#F59E0B" stroke="#78350F" stroke-width="0.8" rx="1"/>
+<text x="1015.0" y="480.5" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="8.5" font-weight="700" fill="#0F172A" text-anchor="end">12</text>
+<g data-group="imu" data-item="w_imu_sda" class="checkable">
+<line x1="1019.0" y1="485.0" x2="1001.0" y2="485.0" stroke="#2563EB" stroke-width="2.2" stroke-linecap="round"/>
+<rect x="953.0" y="476.5" width="46" height="17" fill="#2563EB" stroke="none" stroke-width="1" rx="3"/>
+<text x="976.0" y="488.6" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="10" font-weight="700" fill="#FFFFFF" text-anchor="middle">IO8</text>
+<rect x="836.0" y="476.5" width="112" height="17" fill="#FFFFFF" stroke="#2563EB" stroke-width="1.2" rx="3"/>
+<text x="943.0" y="489.0" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="10" font-weight="800" fill="#2563EB" text-anchor="end">IMU SDA (Blue)</text>
+</g>
+<rect x="1019.0" y="501.5" width="10" height="9" fill="#F59E0B" stroke="#78350F" stroke-width="0.8" rx="1"/>
+<text x="1015.0" y="501.5" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="8.5" font-weight="700" fill="#0F172A" text-anchor="end">13</text>
+<g data-group="usb" data-item="w_usb_dm" class="checkable">
+<line x1="1019.0" y1="506.0" x2="1001.0" y2="506.0" stroke="#475569" stroke-width="2.2" stroke-linecap="round"/>
+<rect x="953.0" y="497.5" width="46" height="17" fill="#F8FAFC" stroke="#475569" stroke-width="1.2" rx="3"/>
+<text x="976.0" y="509.6" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="10" font-weight="700" fill="#0F172A" text-anchor="middle">IO19</text>
+<rect x="836.0" y="497.5" width="112" height="17" fill="#FFFFFF" stroke="#475569" stroke-width="1.2" rx="3"/>
+<text x="943.0" y="510.0" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="10" font-weight="800" fill="#334155" text-anchor="end">USB D− (White)</text>
+</g>
+<rect x="1019.0" y="522.5" width="10" height="9" fill="#F59E0B" stroke="#78350F" stroke-width="0.8" rx="1"/>
+<text x="1015.0" y="522.5" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="8.5" font-weight="700" fill="#0F172A" text-anchor="end">14</text>
+<g data-group="usb" data-item="w_usb_dp" class="checkable">
+<line x1="1019.0" y1="527.0" x2="1001.0" y2="527.0" stroke="#16A34A" stroke-width="2.2" stroke-linecap="round"/>
+<rect x="953.0" y="518.5" width="46" height="17" fill="#16A34A" stroke="none" stroke-width="1" rx="3"/>
+<text x="976.0" y="530.6" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="10" font-weight="700" fill="#FFFFFF" text-anchor="middle">IO20</text>
+<rect x="836.0" y="518.5" width="112" height="17" fill="#FFFFFF" stroke="#16A34A" stroke-width="1.2" rx="3"/>
+<text x="943.0" y="531.0" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="10" font-weight="800" fill="#15803D" text-anchor="end">USB D+ (Green)</text>
+</g>
+<rect x="1231.0" y="249.5" width="10" height="9" fill="#F59E0B" stroke="#78350F" stroke-width="0.8" rx="1"/>
+<text x="1245.0" y="249.5" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="8.5" font-weight="700" fill="#0F172A" text-anchor="start">40</text>
+<g data-group="power" data-item="w_helm_gnd" class="checkable">
+<line x1="1241.0" y1="254.0" x2="1259.0" y2="254.0" stroke="#1E293B" stroke-width="2.2" stroke-linecap="round"/>
+<rect x="1261.0" y="245.5" width="46" height="17" fill="#1E293B" stroke="none" stroke-width="1" rx="3"/>
+<text x="1284.0" y="257.6" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="10" font-weight="700" fill="#FFFFFF" text-anchor="middle">GND</text>
+<rect x="1312.0" y="245.5" width="104" height="17" fill="#FFFFFF" stroke="#1E293B" stroke-width="1.2" rx="3"/>
+<text x="1318.0" y="258.0" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="10.2" font-weight="800" fill="#1E293B" text-anchor="start">Ground</text>
+</g>
+<rect x="1231.0" y="270.5" width="10" height="9" fill="#CBD5E1" stroke="#94A3B8" stroke-width="0.8" rx="1"/>
+<text x="1245.0" y="270.5" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="8.5" font-weight="700" fill="#94A3B8" text-anchor="start">39</text>
+<text x="1263.0" y="278.5" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="9" font-weight="400" fill="#94A3B8" text-anchor="start">IO1 (free)</text>
+<rect x="1231.0" y="291.5" width="10" height="9" fill="#CBD5E1" stroke="#94A3B8" stroke-width="0.8" rx="1"/>
+<text x="1245.0" y="291.5" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="8.5" font-weight="700" fill="#94A3B8" text-anchor="start">38</text>
+<text x="1263.0" y="299.5" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="9" font-weight="400" fill="#94A3B8" text-anchor="start">IO2 (free)</text>
+<rect x="1231.0" y="312.5" width="10" height="9" fill="#CBD5E1" stroke="#94A3B8" stroke-width="0.8" rx="1"/>
+<text x="1245.0" y="312.5" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="8.5" font-weight="700" fill="#94A3B8" text-anchor="start">37</text>
+<text x="1263.0" y="320.5" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="9" font-weight="400" fill="#94A3B8" text-anchor="start">IO43 (UART0 Res.)</text>
+<rect x="1231.0" y="333.5" width="10" height="9" fill="#CBD5E1" stroke="#94A3B8" stroke-width="0.8" rx="1"/>
+<text x="1245.0" y="333.5" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="8.5" font-weight="700" fill="#94A3B8" text-anchor="start">36</text>
+<text x="1263.0" y="341.5" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="9" font-weight="400" fill="#94A3B8" text-anchor="start">IO44 (UART0 Res.)</text>
+<rect x="1231.0" y="354.5" width="10" height="9" fill="#CBD5E1" stroke="#94A3B8" stroke-width="0.8" rx="1"/>
+<text x="1245.0" y="354.5" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="8.5" font-weight="700" fill="#94A3B8" text-anchor="start">35</text>
+<text x="1263.0" y="362.5" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="9" font-weight="400" fill="#94A3B8" text-anchor="start">IO42 (free)</text>
+<rect x="1231.0" y="375.5" width="10" height="9" fill="#CBD5E1" stroke="#94A3B8" stroke-width="0.8" rx="1"/>
+<text x="1245.0" y="375.5" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="8.5" font-weight="700" fill="#94A3B8" text-anchor="start">34</text>
+<text x="1263.0" y="383.5" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="9" font-weight="400" fill="#94A3B8" text-anchor="start">IO41 (free)</text>
+<rect x="1231.0" y="396.5" width="10" height="9" fill="#CBD5E1" stroke="#94A3B8" stroke-width="0.8" rx="1"/>
+<text x="1245.0" y="396.5" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="8.5" font-weight="700" fill="#94A3B8" text-anchor="start">33</text>
+<text x="1263.0" y="404.5" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="9" font-weight="400" fill="#94A3B8" text-anchor="start">IO40 (free)</text>
+<rect x="1231.0" y="417.5" width="10" height="9" fill="#CBD5E1" stroke="#94A3B8" stroke-width="0.8" rx="1"/>
+<text x="1245.0" y="417.5" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="8.5" font-weight="700" fill="#94A3B8" text-anchor="start">32</text>
+<text x="1263.0" y="425.5" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="9" font-weight="400" fill="#94A3B8" text-anchor="start">IO39 (free)</text>
+<rect x="1231.0" y="438.5" width="10" height="9" fill="#CBD5E1" stroke="#94A3B8" stroke-width="0.8" rx="1"/>
+<text x="1245.0" y="438.5" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="8.5" font-weight="700" fill="#94A3B8" text-anchor="start">31</text>
+<text x="1263.0" y="446.5" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="9" font-weight="400" fill="#94A3B8" text-anchor="start">IO38 (free)</text>
+<rect x="1231.0" y="459.5" width="10" height="9" fill="#F59E0B" stroke="#78350F" stroke-width="0.8" rx="1"/>
+<text x="1245.0" y="459.5" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="8.5" font-weight="700" fill="#0F172A" text-anchor="start">30</text>
+<g data-group="boot">
+<line x1="1241.0" y1="464.0" x2="1259.0" y2="464.0" stroke="#DC2626" stroke-width="2.2" stroke-linecap="round"/>
+<rect x="1261.0" y="455.5" width="46" height="17" fill="#DC2626" stroke="none" stroke-width="1" rx="3"/>
+<text x="1284.0" y="467.6" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="10" font-weight="700" fill="#FFFFFF" text-anchor="middle">IO37</text>
+<rect x="1312.0" y="455.5" width="104" height="17" fill="#FEE2E2" stroke="#DC2626" stroke-width="1.2" rx="3"/>
+<text x="1318.0" y="468.0" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="10.2" font-weight="800" fill="#DC2626" text-anchor="start">PSRAM LOCK</text>
+</g>
+<rect x="1231.0" y="480.5" width="10" height="9" fill="#F59E0B" stroke="#78350F" stroke-width="0.8" rx="1"/>
+<text x="1245.0" y="480.5" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="8.5" font-weight="700" fill="#0F172A" text-anchor="start">29</text>
+<g data-group="boot">
+<line x1="1241.0" y1="485.0" x2="1259.0" y2="485.0" stroke="#DC2626" stroke-width="2.2" stroke-linecap="round"/>
+<rect x="1261.0" y="476.5" width="46" height="17" fill="#DC2626" stroke="none" stroke-width="1" rx="3"/>
+<text x="1284.0" y="488.6" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="10" font-weight="700" fill="#FFFFFF" text-anchor="middle">IO36</text>
+<rect x="1312.0" y="476.5" width="104" height="17" fill="#FEE2E2" stroke="#DC2626" stroke-width="1.2" rx="3"/>
+<text x="1318.0" y="489.0" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="10.2" font-weight="800" fill="#DC2626" text-anchor="start">PSRAM LOCK</text>
+</g>
+<rect x="1231.0" y="501.5" width="10" height="9" fill="#F59E0B" stroke="#78350F" stroke-width="0.8" rx="1"/>
+<text x="1245.0" y="501.5" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="8.5" font-weight="700" fill="#0F172A" text-anchor="start">28</text>
+<g data-group="boot">
+<line x1="1241.0" y1="506.0" x2="1259.0" y2="506.0" stroke="#DC2626" stroke-width="2.2" stroke-linecap="round"/>
+<rect x="1261.0" y="497.5" width="46" height="17" fill="#DC2626" stroke="none" stroke-width="1" rx="3"/>
+<text x="1284.0" y="509.6" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="10" font-weight="700" fill="#FFFFFF" text-anchor="middle">IO35</text>
+<rect x="1312.0" y="497.5" width="104" height="17" fill="#FEE2E2" stroke="#DC2626" stroke-width="1.2" rx="3"/>
+<text x="1318.0" y="510.0" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="10.2" font-weight="800" fill="#DC2626" text-anchor="start">PSRAM LOCK</text>
+</g>
+<rect x="1231.0" y="522.5" width="10" height="9" fill="#F59E0B" stroke="#78350F" stroke-width="0.8" rx="1"/>
+<text x="1245.0" y="522.5" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="8.5" font-weight="700" fill="#0F172A" text-anchor="start">27</text>
+<g data-group="boot">
+<line x1="1241.0" y1="527.0" x2="1259.0" y2="527.0" stroke="#CA8A04" stroke-width="2.2" stroke-linecap="round"/>
+<rect x="1261.0" y="518.5" width="46" height="17" fill="#CA8A04" stroke="none" stroke-width="1" rx="3"/>
+<text x="1284.0" y="530.6" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="10" font-weight="700" fill="#FFFFFF" text-anchor="middle">IO0</text>
+<rect x="1312.0" y="518.5" width="104" height="17" fill="#FFFFFF" stroke="#CA8A04" stroke-width="1.2" rx="3"/>
+<text x="1318.0" y="531.0" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="10.2" font-weight="800" fill="#CA8A04" text-anchor="start">Boot (free)</text>
+</g>
+<rect x="1034.5" y="544" width="9" height="10" fill="#CBD5E1" stroke="#94A3B8" stroke-width="0.8" rx="1"/>
+<polyline points="1039.0,554 1039.0,562.0 856.0,562.0 856.0,596" fill="none" stroke="#CBD5E1" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="856.0" y="608" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="8.2" font-weight="400" fill="#94A3B8" text-anchor="middle">P15</text>
+<text x="856.0" y="621" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="8.5" font-weight="400" fill="#94A3B8" text-anchor="middle">IO3</text>
+<rect x="1051.0454545454545" y="544" width="9" height="10" fill="#F59E0B" stroke="#78350F" stroke-width="0.8" rx="1"/>
+<g data-group="boot">
+<polyline points="1055.5454545454545,554 1055.5454545454545,566.0 905.8181818181819,566.0 905.8181818181819,592" fill="none" stroke="#CA8A04" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="905.8181818181819" y="605" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="9.2" font-weight="700" fill="#0F172A" text-anchor="middle">P16</text>
+<rect x="883.8181818181819" y="610" width="44" height="17" fill="#CA8A04" stroke="none" stroke-width="1" rx="3"/>
+<text x="905.8181818181819" y="621.92" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="9.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">IO46</text>
+<rect x="881.8181818181819" y="631" width="48" height="40" fill="#FFFFFF" stroke="#CA8A04" stroke-width="1.2" rx="4"/>
+<text x="905.8181818181819" y="647" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="9.2" font-weight="800" fill="#CA8A04" text-anchor="middle">Boot</text>
+<text x="905.8181818181819" y="661" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="9.2" font-weight="800" fill="#CA8A04" text-anchor="middle">LOW</text>
+</g>
+<rect x="1067.590909090909" y="544" width="9" height="10" fill="#F59E0B" stroke="#78350F" stroke-width="0.8" rx="1"/>
+<g data-group="imu" data-item="w_imu_scl" class="checkable">
+<polyline points="1072.090909090909,554 1072.090909090909,570.0 955.6363636363636,570.0 955.6363636363636,592" fill="none" stroke="#A16207" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1072.090909090909,554 1072.090909090909,570.0 955.6363636363636,570.0 955.6363636363636,592" fill="none" stroke="#FACC15" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="955.6363636363636" y="605" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="9.2" font-weight="700" fill="#0F172A" text-anchor="middle">P17</text>
+<rect x="933.6363636363636" y="610" width="44" height="17" fill="#FACC15" stroke="#A16207" stroke-width="1.2" rx="3"/>
+<text x="955.6363636363636" y="621.92" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="9.5" font-weight="700" fill="#0F172A" text-anchor="middle">IO9</text>
+<rect x="931.6363636363636" y="631" width="48" height="40" fill="#FFFFFF" stroke="#A16207" stroke-width="1.2" rx="4"/>
+<text x="955.6363636363636" y="647" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="9.2" font-weight="800" fill="#A16207" text-anchor="middle">IMU</text>
+<text x="955.6363636363636" y="661" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="9.2" font-weight="800" fill="#A16207" text-anchor="middle">SCL</text>
+</g>
+<rect x="1084.1363636363637" y="544" width="9" height="10" fill="#CBD5E1" stroke="#94A3B8" stroke-width="0.8" rx="1"/>
+<polyline points="1088.6363636363637,554 1088.6363636363637,574.0 1005.4545454545455,574.0 1005.4545454545455,596" fill="none" stroke="#CBD5E1" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1005.4545454545455" y="608" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="8.2" font-weight="400" fill="#94A3B8" text-anchor="middle">P18</text>
+<text x="1005.4545454545455" y="621" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="8.5" font-weight="400" fill="#94A3B8" text-anchor="middle">IO10</text>
+<rect x="1100.6818181818182" y="544" width="9" height="10" fill="#F59E0B" stroke="#78350F" stroke-width="0.8" rx="1"/>
+<g data-group="display" data-item="w_disp_sda" class="checkable">
+<polyline points="1105.1818181818182,554 1105.1818181818182,578.0 1055.2727272727273,578.0 1055.2727272727273,592" fill="none" stroke="#16A34A" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1055.2727272727273" y="605" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="9.2" font-weight="700" fill="#0F172A" text-anchor="middle">P19</text>
+<rect x="1033.2727272727273" y="610" width="44" height="17" fill="#16A34A" stroke="none" stroke-width="1" rx="3"/>
+<text x="1055.2727272727273" y="621.92" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="9.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">IO11</text>
+<rect x="1031.2727272727273" y="631" width="48" height="40" fill="#FFFFFF" stroke="#16A34A" stroke-width="1.2" rx="4"/>
+<text x="1055.2727272727273" y="647" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="9.2" font-weight="800" fill="#15803D" text-anchor="middle">Disp</text>
+<text x="1055.2727272727273" y="661" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="9.2" font-weight="800" fill="#15803D" text-anchor="middle">MOSI</text>
+</g>
+<rect x="1117.2272727272727" y="544" width="9" height="10" fill="#F59E0B" stroke="#78350F" stroke-width="0.8" rx="1"/>
+<g data-group="display" data-item="w_disp_scl" class="checkable">
+<polyline points="1121.7272727272727,554 1121.7272727272727,582.0 1105.090909090909,582.0 1105.090909090909,592" fill="none" stroke="#475569" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1121.7272727272727,554 1121.7272727272727,582.0 1105.090909090909,582.0 1105.090909090909,592" fill="none" stroke="#F8FAFC" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1105.090909090909" y="605" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="9.2" font-weight="700" fill="#0F172A" text-anchor="middle">P20</text>
+<rect x="1083.090909090909" y="610" width="44" height="17" fill="#F8FAFC" stroke="#475569" stroke-width="1.2" rx="3"/>
+<text x="1105.090909090909" y="621.92" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="9.5" font-weight="700" fill="#0F172A" text-anchor="middle">IO12</text>
+<rect x="1081.090909090909" y="631" width="48" height="40" fill="#FFFFFF" stroke="#475569" stroke-width="1.2" rx="4"/>
+<text x="1105.090909090909" y="647" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="9.2" font-weight="800" fill="#334155" text-anchor="middle">Disp</text>
+<text x="1105.090909090909" y="661" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="9.2" font-weight="800" fill="#334155" text-anchor="middle">SCLK</text>
+</g>
+<rect x="1133.7727272727273" y="544" width="9" height="10" fill="#F59E0B" stroke="#78350F" stroke-width="0.8" rx="1"/>
+<g data-group="display" data-item="w_disp_dc" class="checkable">
+<polyline points="1138.2727272727273,554 1138.2727272727273,582.0 1154.909090909091,582.0 1154.909090909091,592" fill="none" stroke="#0284C7" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1138.2727272727273,554 1138.2727272727273,582.0 1154.909090909091,582.0 1154.909090909091,592" fill="none" stroke="#38BDF8" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1154.909090909091" y="605" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="9.2" font-weight="700" fill="#0F172A" text-anchor="middle">P21</text>
+<rect x="1132.909090909091" y="610" width="44" height="17" fill="#38BDF8" stroke="#0284C7" stroke-width="1.2" rx="3"/>
+<text x="1154.909090909091" y="621.92" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="9.5" font-weight="700" fill="#0F172A" text-anchor="middle">IO13</text>
+<rect x="1130.909090909091" y="631" width="48" height="40" fill="#FFFFFF" stroke="#0284C7" stroke-width="1.2" rx="4"/>
+<text x="1154.909090909091" y="647" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="9.2" font-weight="800" fill="#0284C7" text-anchor="middle">Disp</text>
+<text x="1154.909090909091" y="661" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="9.2" font-weight="800" fill="#0284C7" text-anchor="middle">DC</text>
+</g>
+<rect x="1150.3181818181818" y="544" width="9" height="10" fill="#F59E0B" stroke="#78350F" stroke-width="0.8" rx="1"/>
+<g data-group="display" data-item="w_disp_res" class="checkable">
+<polyline points="1154.8181818181818,554 1154.8181818181818,578.0 1204.7272727272727,578.0 1204.7272727272727,592" fill="none" stroke="#A16207" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1154.8181818181818,554 1154.8181818181818,578.0 1204.7272727272727,578.0 1204.7272727272727,592" fill="none" stroke="#FACC15" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1204.7272727272727" y="605" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="9.2" font-weight="700" fill="#0F172A" text-anchor="middle">P22</text>
+<rect x="1182.7272727272727" y="610" width="44" height="17" fill="#FACC15" stroke="#A16207" stroke-width="1.2" rx="3"/>
+<text x="1204.7272727272727" y="621.92" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="9.5" font-weight="700" fill="#0F172A" text-anchor="middle">IO14</text>
+<rect x="1180.7272727272727" y="631" width="48" height="40" fill="#FFFFFF" stroke="#A16207" stroke-width="1.2" rx="4"/>
+<text x="1204.7272727272727" y="647" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="9.2" font-weight="800" fill="#A16207" text-anchor="middle">Disp</text>
+<text x="1204.7272727272727" y="661" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="9.2" font-weight="800" fill="#A16207" text-anchor="middle">RST</text>
+</g>
+<rect x="1166.8636363636365" y="544" width="9" height="10" fill="#F59E0B" stroke="#78350F" stroke-width="0.8" rx="1"/>
+<g data-group="display" data-item="w_disp_blk" class="checkable">
+<polyline points="1171.3636363636365,554 1171.3636363636365,574.0 1254.5454545454545,574.0 1254.5454545454545,592" fill="none" stroke="#475569" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1171.3636363636365,554 1171.3636363636365,574.0 1254.5454545454545,574.0 1254.5454545454545,592" fill="none" stroke="#F8FAFC" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1254.5454545454545" y="605" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="9.2" font-weight="700" fill="#0F172A" text-anchor="middle">P23</text>
+<rect x="1232.5454545454545" y="610" width="44" height="17" fill="#F8FAFC" stroke="#475569" stroke-width="1.2" rx="3"/>
+<text x="1254.5454545454545" y="621.92" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="9.5" font-weight="700" fill="#0F172A" text-anchor="middle">IO21</text>
+<rect x="1230.5454545454545" y="631" width="48" height="40" fill="#FFFFFF" stroke="#475569" stroke-width="1.2" rx="4"/>
+<text x="1254.5454545454545" y="647" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="9.2" font-weight="800" fill="#334155" text-anchor="middle">Disp</text>
+<text x="1254.5454545454545" y="661" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="9.2" font-weight="800" fill="#334155" text-anchor="middle">BLK</text>
+</g>
+<rect x="1183.409090909091" y="544" width="9" height="10" fill="#CBD5E1" stroke="#94A3B8" stroke-width="0.8" rx="1"/>
+<polyline points="1187.909090909091,554 1187.909090909091,570.0 1304.3636363636365,570.0 1304.3636363636365,596" fill="none" stroke="#CBD5E1" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1304.3636363636365" y="608" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="8.2" font-weight="400" fill="#94A3B8" text-anchor="middle">P24</text>
+<text x="1304.3636363636365" y="621" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="8.5" font-weight="400" fill="#94A3B8" text-anchor="middle">IO47</text>
+<rect x="1199.9545454545455" y="544" width="9" height="10" fill="#CBD5E1" stroke="#94A3B8" stroke-width="0.8" rx="1"/>
+<polyline points="1204.4545454545455,554 1204.4545454545455,566.0 1354.1818181818182,566.0 1354.1818181818182,596" fill="none" stroke="#CBD5E1" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1354.1818181818182" y="608" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="8.2" font-weight="400" fill="#94A3B8" text-anchor="middle">P25</text>
+<text x="1354.1818181818182" y="621" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="8.5" font-weight="400" fill="#94A3B8" text-anchor="middle">IO48</text>
+<rect x="1216.5" y="544" width="9" height="10" fill="#CBD5E1" stroke="#94A3B8" stroke-width="0.8" rx="1"/>
+<polyline points="1221.0,554 1221.0,562.0 1404.0,562.0 1404.0,596" fill="none" stroke="#CBD5E1" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1404.0" y="608" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="8.2" font-weight="400" fill="#94A3B8" text-anchor="middle">P26</text>
+<text x="1404.0" y="621" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="8.5" font-weight="400" fill="#94A3B8" text-anchor="middle">IO45</text>
+</g>
+<g id="grp-display" data-group="display">
+<rect x="824" y="774" width="612" height="474" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5" rx="10" filter="url(#cardShadow)"/>
+<rect x="824" y="774" width="612" height="36" fill="#0284C7" stroke="none" stroke-width="1" rx="10"/>
+<rect x="824" y="796" width="612" height="14" fill="#0284C7" stroke="none" stroke-width="1"/>
+<text x="839" y="797" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="14.5" font-weight="800" fill="#FFFFFF" text-anchor="start">5 · HUD DISPLAY (ST7789 · 240×135 IPS)</text>
+<text x="1421" y="797" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="11" font-weight="700" fill="#E2E8F0" text-anchor="end">SPI2 · NO RESISTORS</text>
+<g data-group="display" data-item="c_display" class="checkable">
+<rect x="840" y="824" width="206" height="332" fill="#0F172A" stroke="#0284C7" stroke-width="2" rx="8"/>
+<rect x="854" y="838" width="178" height="72" fill="#082F49" stroke="#38BDF8" stroke-width="1.5" rx="4"/>
+<text x="943" y="868" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="14" font-weight="800" fill="#38BDF8" text-anchor="middle">ST7789 IPS</text>
+<text x="943" y="887" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="10" font-weight="400" fill="#BAE6FD" text-anchor="middle">240 × 135 · MADCTL 0x68</text>
+</g>
+<g data-group="display" data-item="w_disp_pwr" class="checkable">
+<text x="854" y="934.0" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="11.5" font-weight="800" fill="#F8FAFC" text-anchor="start">GND</text>
+<rect x="904" y="921.0" width="70" height="18" fill="#1E293B" stroke="#94A3B8" stroke-width="1" rx="4"/>
+<text x="939.0" y="933.6" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="10" font-weight="700" fill="#FFFFFF" text-anchor="middle">Black</text>
+<circle cx="1034" cy="930.0" r="4.2" fill="#F59E0B" stroke="none" stroke-width="1"/>
+<line x1="1038" y1="930.0" x2="1090" y2="930.0" stroke="transparent" stroke-width="14" stroke-linecap="round"/>
+<line x1="1038" y1="930.0" x2="1090" y2="930.0" stroke="#1E293B" stroke-width="2.4" stroke-linecap="round"/>
+<rect x="1096" y="920.0" width="320" height="20" fill="#F8FAFC" stroke="#1E293B" stroke-width="1" rx="4"/>
+<text x="1256.0" y="933.888" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="10.8" font-weight="700" fill="#1E293B" text-anchor="middle">-&gt; GND (common ground)</text>
+</g>
+<g data-group="display" data-item="w_disp_pwr" class="checkable">
+<text x="854" y="961.5" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="11.5" font-weight="800" fill="#F8FAFC" text-anchor="start">VCC</text>
+<rect x="904" y="948.5" width="70" height="18" fill="#DC2626" stroke="#94A3B8" stroke-width="1" rx="4"/>
+<text x="939.0" y="961.1" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="10" font-weight="700" fill="#FFFFFF" text-anchor="middle">Red</text>
+<circle cx="1034" cy="957.5" r="4.2" fill="#F59E0B" stroke="none" stroke-width="1"/>
+<line x1="1038" y1="957.5" x2="1090" y2="957.5" stroke="transparent" stroke-width="14" stroke-linecap="round"/>
+<line x1="1038" y1="957.5" x2="1090" y2="957.5" stroke="#DC2626" stroke-width="2.4" stroke-linecap="round"/>
+<rect x="1096" y="947.5" width="320" height="20" fill="#F8FAFC" stroke="#DC2626" stroke-width="1" rx="4"/>
+<text x="1256.0" y="961.388" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="10.8" font-weight="700" fill="#DC2626" text-anchor="middle">-&gt; +3.3 V rail</text>
+</g>
+<g data-group="display" data-item="w_disp_scl" class="checkable">
+<text x="854" y="989.0" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="11.5" font-weight="800" fill="#F8FAFC" text-anchor="start">SCL</text>
+<rect x="904" y="976.0" width="70" height="18" fill="#F8FAFC" stroke="#475569" stroke-width="1" rx="4"/>
+<text x="939.0" y="988.6" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="10" font-weight="700" fill="#0F172A" text-anchor="middle">White ⚠️</text>
+<circle cx="1034" cy="985.0" r="4.2" fill="#F59E0B" stroke="none" stroke-width="1"/>
+<line x1="1038" y1="985.0" x2="1090" y2="985.0" stroke="transparent" stroke-width="14" stroke-linecap="round"/>
+<line x1="1038" y1="985.0" x2="1090" y2="985.0" stroke="#475569" stroke-width="3.4" stroke-linecap="round"/>
+<line x1="1038" y1="985.0" x2="1090" y2="985.0" stroke="#F8FAFC" stroke-width="1.6" stroke-linecap="round"/>
+<rect x="1096" y="975.0" width="320" height="20" fill="#F8FAFC" stroke="#475569" stroke-width="1" rx="4"/>
+<text x="1256.0" y="988.888" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="10.8" font-weight="700" fill="#334155" text-anchor="middle">-&gt; Pad 20 (GPIO12) SCLK</text>
+</g>
+<g data-group="display" data-item="w_disp_sda" class="checkable">
+<text x="854" y="1016.5" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="11.5" font-weight="800" fill="#F8FAFC" text-anchor="start">SDA</text>
+<rect x="904" y="1003.5" width="70" height="18" fill="#16A34A" stroke="#94A3B8" stroke-width="1" rx="4"/>
+<text x="939.0" y="1016.1" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="10" font-weight="700" fill="#FFFFFF" text-anchor="middle">Green</text>
+<circle cx="1034" cy="1012.5" r="4.2" fill="#F59E0B" stroke="none" stroke-width="1"/>
+<line x1="1038" y1="1012.5" x2="1090" y2="1012.5" stroke="transparent" stroke-width="14" stroke-linecap="round"/>
+<line x1="1038" y1="1012.5" x2="1090" y2="1012.5" stroke="#16A34A" stroke-width="2.4" stroke-linecap="round"/>
+<rect x="1096" y="1002.5" width="320" height="20" fill="#F8FAFC" stroke="#16A34A" stroke-width="1" rx="4"/>
+<text x="1256.0" y="1016.388" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="10.8" font-weight="700" fill="#15803D" text-anchor="middle">-&gt; Pad 19 (GPIO11) SPI MOSI!</text>
+</g>
+<g data-group="display" data-item="w_disp_res" class="checkable">
+<text x="854" y="1044.0" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="11.5" font-weight="800" fill="#F8FAFC" text-anchor="start">RES</text>
+<rect x="904" y="1031.0" width="70" height="18" fill="#FACC15" stroke="#A16207" stroke-width="1" rx="4"/>
+<text x="939.0" y="1043.6" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="10" font-weight="700" fill="#0F172A" text-anchor="middle">Yellow</text>
+<circle cx="1034" cy="1040.0" r="4.2" fill="#F59E0B" stroke="none" stroke-width="1"/>
+<line x1="1038" y1="1040.0" x2="1090" y2="1040.0" stroke="transparent" stroke-width="14" stroke-linecap="round"/>
+<line x1="1038" y1="1040.0" x2="1090" y2="1040.0" stroke="#A16207" stroke-width="3.4" stroke-linecap="round"/>
+<line x1="1038" y1="1040.0" x2="1090" y2="1040.0" stroke="#FACC15" stroke-width="1.6" stroke-linecap="round"/>
+<rect x="1096" y="1030.0" width="320" height="20" fill="#F8FAFC" stroke="#A16207" stroke-width="1" rx="4"/>
+<text x="1256.0" y="1043.888" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="10.8" font-weight="700" fill="#A16207" text-anchor="middle">-&gt; Pad 22 (GPIO14) RST</text>
+</g>
+<g data-group="display" data-item="w_disp_dc" class="checkable">
+<text x="854" y="1071.5" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="11.5" font-weight="800" fill="#F8FAFC" text-anchor="start">DC</text>
+<rect x="904" y="1058.5" width="70" height="18" fill="#38BDF8" stroke="#0284C7" stroke-width="1" rx="4"/>
+<text x="939.0" y="1071.1" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="10" font-weight="700" fill="#0F172A" text-anchor="middle">Light Blue</text>
+<circle cx="1034" cy="1067.5" r="4.2" fill="#F59E0B" stroke="none" stroke-width="1"/>
+<line x1="1038" y1="1067.5" x2="1090" y2="1067.5" stroke="transparent" stroke-width="14" stroke-linecap="round"/>
+<line x1="1038" y1="1067.5" x2="1090" y2="1067.5" stroke="#0284C7" stroke-width="3.4" stroke-linecap="round"/>
+<line x1="1038" y1="1067.5" x2="1090" y2="1067.5" stroke="#38BDF8" stroke-width="1.6" stroke-linecap="round"/>
+<rect x="1096" y="1057.5" width="320" height="20" fill="#F8FAFC" stroke="#0284C7" stroke-width="1" rx="4"/>
+<text x="1256.0" y="1071.388" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="10.8" font-weight="700" fill="#0284C7" text-anchor="middle">-&gt; Pad 21 (GPIO13) DC</text>
+</g>
+<g data-group="display" data-item="w_disp_cs" class="checkable">
+<text x="854" y="1099.0" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="11.5" font-weight="800" fill="#F8FAFC" text-anchor="start">CS</text>
+<rect x="904" y="1086.0" width="70" height="18" fill="#F8FAFC" stroke="#475569" stroke-width="1" rx="4"/>
+<text x="939.0" y="1098.6" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="10" font-weight="700" fill="#0F172A" text-anchor="middle">White</text>
+<circle cx="1034" cy="1095.0" r="4.2" fill="#F59E0B" stroke="none" stroke-width="1"/>
+<line x1="1038" y1="1095.0" x2="1090" y2="1095.0" stroke="transparent" stroke-width="14" stroke-linecap="round"/>
+<line x1="1038" y1="1095.0" x2="1090" y2="1095.0" stroke="#475569" stroke-width="3.4" stroke-linecap="round"/>
+<line x1="1038" y1="1095.0" x2="1090" y2="1095.0" stroke="#F8FAFC" stroke-width="1.6" stroke-linecap="round"/>
+<rect x="1096" y="1085.0" width="320" height="20" fill="#F8FAFC" stroke="#1E293B" stroke-width="1" rx="4"/>
+<text x="1256.0" y="1098.888" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="10.8" font-weight="700" fill="#1E293B" text-anchor="middle">-&gt; tied to GND (TFT_CS = -1)</text>
+</g>
+<g data-group="display" data-item="w_disp_blk" class="checkable">
+<text x="854" y="1126.5" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="11.5" font-weight="800" fill="#F8FAFC" text-anchor="start">BLK</text>
+<rect x="904" y="1113.5" width="70" height="18" fill="#F8FAFC" stroke="#475569" stroke-width="1" rx="4"/>
+<text x="939.0" y="1126.1" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="10" font-weight="700" fill="#0F172A" text-anchor="middle">White ⚠️</text>
+<circle cx="1034" cy="1122.5" r="4.2" fill="#F59E0B" stroke="none" stroke-width="1"/>
+<line x1="1038" y1="1122.5" x2="1090" y2="1122.5" stroke="transparent" stroke-width="14" stroke-linecap="round"/>
+<line x1="1038" y1="1122.5" x2="1090" y2="1122.5" stroke="#475569" stroke-width="3.4" stroke-linecap="round"/>
+<line x1="1038" y1="1122.5" x2="1090" y2="1122.5" stroke="#F8FAFC" stroke-width="1.6" stroke-linecap="round"/>
+<rect x="1096" y="1112.5" width="320" height="20" fill="#F8FAFC" stroke="#475569" stroke-width="1" rx="4"/>
+<text x="1256.0" y="1126.388" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="10.8" font-weight="700" fill="#334155" text-anchor="middle">-&gt; Pad 23 (GPIO21) BLK</text>
+</g>
+<rect x="840" y="1168" width="580" height="66" fill="#F0F9FF" stroke="#7DD3FC" stroke-width="1.2" rx="6"/>
+<text x="852" y="1188" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="10.8" font-weight="800" fill="#0369A1" text-anchor="start">✓ No resistors needed! Label the 3 white wires (SCL, CS, BLK) BEFORE trimming.</text>
+<text x="852" y="1207" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="10.5" font-weight="400" fill="#0F172A" text-anchor="start">• Display SDA is SPI MOSI (Pad 19), not I²C. CS tied to GND; no MISO needed.</text>
+<text x="852" y="1224" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="10.5" font-weight="700" fill="#DC2626" text-anchor="start">• Never use GPIO35/36/37 (Pads 28–30) — reserved for Octal PSRAM.</text>
+</g>
+<g id="grp-boot" data-group="boot">
+<rect x="1464" y="98" width="632" height="310" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5" rx="10" filter="url(#cardShadow)"/>
+<rect x="1464" y="98" width="632" height="36" fill="#CA8A04" stroke="none" stroke-width="1" rx="10"/>
+<rect x="1464" y="120" width="632" height="14" fill="#CA8A04" stroke="none" stroke-width="1"/>
+<text x="1479" y="121" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="14.5" font-weight="800" fill="#FFFFFF" text-anchor="start">6 · UPLOAD, AUTO-RESET &amp; RESTRICTED PINS</text>
+<text x="2081" y="121" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="11" font-weight="700" fill="#E2E8F0" text-anchor="end">NO BUTTONS NEEDED</text>
+<rect x="1480" y="148" width="600" height="126" fill="#FEFCE8" stroke="#FACC15" stroke-width="1.3" rx="8"/>
+<text x="1492" y="170" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="12" font-weight="800" fill="#854D0E" text-anchor="start">Do I need RESET and BOOT buttons for USB upload?</text>
+<text x="1492" y="191" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="11" font-weight="700" fill="#0F172A" text-anchor="start">• NO! Native USB Serial/JTAG (Pads 13/14) handles auto-reset for &#x27;pio run -t upload&#x27;</text>
+<text x="1492" y="209" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="10.8" font-weight="400" fill="#0F172A" text-anchor="start">  automatically. After that, updates also work wirelessly via Wi-Fi OTA.</text>
+<text x="1492" y="229" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="10.8" font-weight="400" fill="#0F172A" text-anchor="start">• Pad 27 (GPIO0) has an internal pull-up (~45 kΩ) — no external resistor/button needed.</text>
+<text x="1492" y="248" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="10.8" font-weight="700" fill="#92400E" text-anchor="start">• Emergency trick (if chip hangs/factory state): tweezers briefly Pad 27 -&gt; GND + Pad 3 -&gt; GND.</text>
+<text x="1492" y="265" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="10.2" font-weight="400" fill="#475569" text-anchor="start">  (Mandatory parts are only R_EN 10 kΩ + C3 1 µF directly across Pads 1–3, see left!)</text>
+<rect x="1480" y="286" width="600" height="108" fill="#FEF2F2" stroke="#FCA5A5" stroke-width="1.3" rx="8"/>
+<text x="1492" y="308" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="12" font-weight="800" fill="#DC2626" text-anchor="start">Restricted &amp; Strapping Pins (leave FREE!):</text>
+<text x="1492" y="330" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="11" font-weight="700" fill="#DC2626" text-anchor="start">• Pads 28, 29, 30 (GPIO35, 36, 37): Reserved internally for 8 MB Octal PSRAM — DO NOT SOLDER!</text>
+<text x="1492" y="350" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="11" font-weight="400" fill="#0F172A" text-anchor="start">• Pads 15, 16, 26 (GPIO3, 46, 45): Boot strapping pins — leave unconnected!</text>
+<text x="1492" y="370" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="11" font-weight="700" fill="#0F172A" text-anchor="start">• Pad 41 (EPAD under module): Must be soldered cleanly to GND (Pad 1 / 40)!</text>
+</g>
+<g id="grp-imu" data-group="imu">
+<rect x="1464" y="424" width="632" height="540" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5" rx="10" filter="url(#cardShadow)"/>
+<rect x="1464" y="424" width="632" height="36" fill="#16A34A" stroke="none" stroke-width="1" rx="10"/>
+<rect x="1464" y="446" width="632" height="14" fill="#16A34A" stroke="none" stroke-width="1"/>
+<text x="1479" y="447" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="14.5" font-weight="800" fill="#FFFFFF" text-anchor="start">7 · IMU SENSOR (MPU-92.65 / 6500 · I²C)</text>
+<text x="2081" y="447" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="11" font-weight="700" fill="#E2E8F0" text-anchor="end">NO EXT. PULL-UPS</text>
+<g data-group="imu" data-item="c_imu" class="checkable">
+<rect x="1480" y="476" width="166" height="326" fill="#1D4ED8" stroke="#1E3A8A" stroke-width="2" rx="8"/>
+<text x="1563" y="499" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="12.5" font-weight="800" fill="#FFFFFF" text-anchor="middle">MPU-92.65 PCB</text>
+<text x="1563" y="516" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="10" font-weight="400" fill="#BFDBFE" text-anchor="middle">(blue · 10-pin · 3.3 V)</text>
+<rect x="1578" y="562" width="42" height="42" fill="#0F172A" stroke="#94A3B8" stroke-width="1.2" rx="3"/>
+<text x="1599" y="587" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="10" font-weight="400" fill="#CBD5E1" text-anchor="middle">QFN</text>
+<polyline points="1584,690 1584,660 1614,660" fill="none" stroke="#FFFFFF" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1584" y="654" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="10" font-weight="700" fill="#FFFFFF" text-anchor="middle">Y</text>
+<text x="1620" y="664" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="10" font-weight="700" fill="#FFFFFF" text-anchor="start">X</text>
+</g>
+<g data-group="imu" data-item="w_imu_pwr" class="checkable">
+<circle cx="1494" cy="540.0" r="4.2" fill="#FACC15" stroke="none" stroke-width="1"/>
+<text x="1506" y="544.0" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="10.8" font-weight="700" fill="#FFFFFF" text-anchor="start">VCC</text>
+<line x1="1646" y1="540.0" x2="1722" y2="540.0" stroke="transparent" stroke-width="14" stroke-linecap="round"/>
+<line x1="1646" y1="540.0" x2="1722" y2="540.0" stroke="#DC2626" stroke-width="2.4" stroke-linecap="round"/>
+<rect x="1730" y="530.0" width="344" height="20" fill="#F8FAFC" stroke="#DC2626" stroke-width="1" rx="4"/>
+<text x="1902.0" y="543.888" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="10.8" font-weight="700" fill="#DC2626" text-anchor="middle">-&gt; +3.3 V rail</text>
+</g>
+<g data-group="imu" data-item="w_imu_pwr" class="checkable">
+<circle cx="1494" cy="566.5" r="4.2" fill="#FACC15" stroke="none" stroke-width="1"/>
+<text x="1506" y="570.5" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="10.8" font-weight="700" fill="#FFFFFF" text-anchor="start">GND</text>
+<line x1="1646" y1="566.5" x2="1722" y2="566.5" stroke="transparent" stroke-width="14" stroke-linecap="round"/>
+<line x1="1646" y1="566.5" x2="1722" y2="566.5" stroke="#1E293B" stroke-width="2.4" stroke-linecap="round"/>
+<rect x="1730" y="556.5" width="344" height="20" fill="#F8FAFC" stroke="#1E293B" stroke-width="1" rx="4"/>
+<text x="1902.0" y="570.388" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="10.8" font-weight="700" fill="#1E293B" text-anchor="middle">-&gt; GND (shared)</text>
+</g>
+<g data-group="imu" data-item="w_imu_scl" class="checkable">
+<circle cx="1494" cy="593.0" r="4.2" fill="#FACC15" stroke="none" stroke-width="1"/>
+<text x="1506" y="597.0" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="10.8" font-weight="700" fill="#FFFFFF" text-anchor="start">SCL</text>
+<line x1="1646" y1="593.0" x2="1722" y2="593.0" stroke="transparent" stroke-width="14" stroke-linecap="round"/>
+<line x1="1646" y1="593.0" x2="1722" y2="593.0" stroke="#A16207" stroke-width="3.4" stroke-linecap="round"/>
+<line x1="1646" y1="593.0" x2="1722" y2="593.0" stroke="#FACC15" stroke-width="1.6" stroke-linecap="round"/>
+<rect x="1730" y="583.0" width="344" height="20" fill="#F8FAFC" stroke="#A16207" stroke-width="1" rx="4"/>
+<text x="1902.0" y="596.888" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="10.8" font-weight="700" fill="#A16207" text-anchor="middle">-&gt; Pad 17 (GPIO9) · Yellow</text>
+</g>
+<g data-group="imu" data-item="w_imu_sda" class="checkable">
+<circle cx="1494" cy="619.5" r="4.2" fill="#FACC15" stroke="none" stroke-width="1"/>
+<text x="1506" y="623.5" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="10.8" font-weight="700" fill="#FFFFFF" text-anchor="start">SDA</text>
+<line x1="1646" y1="619.5" x2="1722" y2="619.5" stroke="transparent" stroke-width="14" stroke-linecap="round"/>
+<line x1="1646" y1="619.5" x2="1722" y2="619.5" stroke="#2563EB" stroke-width="2.4" stroke-linecap="round"/>
+<rect x="1730" y="609.5" width="344" height="20" fill="#F8FAFC" stroke="#2563EB" stroke-width="1" rx="4"/>
+<text x="1902.0" y="623.388" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="10.8" font-weight="700" fill="#2563EB" text-anchor="middle">-&gt; Pad 12 (GPIO8) · Blue</text>
+</g>
+<g data-group="imu">
+<circle cx="1494" cy="646.0" r="4.2" fill="#FACC15" stroke="none" stroke-width="1"/>
+<text x="1506" y="650.0" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="10.8" font-weight="700" fill="#FFFFFF" text-anchor="start">EDA</text>
+<line x1="1646" y1="646.0" x2="1722" y2="646.0" stroke="#94A3B8" stroke-width="2.4" stroke-linecap="round" stroke-dasharray="4,3"/>
+<rect x="1730" y="636.0" width="344" height="20" fill="#F8FAFC" stroke="#94A3B8" stroke-width="1" rx="4"/>
+<text x="1902.0" y="649.888" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="10.8" font-weight="700" fill="#94A3B8" text-anchor="middle">-&gt; NC</text>
+</g>
+<g data-group="imu">
+<circle cx="1494" cy="672.5" r="4.2" fill="#FACC15" stroke="none" stroke-width="1"/>
+<text x="1506" y="676.5" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="10.8" font-weight="700" fill="#FFFFFF" text-anchor="start">ECL</text>
+<line x1="1646" y1="672.5" x2="1722" y2="672.5" stroke="#94A3B8" stroke-width="2.4" stroke-linecap="round" stroke-dasharray="4,3"/>
+<rect x="1730" y="662.5" width="344" height="20" fill="#F8FAFC" stroke="#94A3B8" stroke-width="1" rx="4"/>
+<text x="1902.0" y="676.388" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="10.8" font-weight="700" fill="#94A3B8" text-anchor="middle">-&gt; NC</text>
+</g>
+<g data-group="imu" data-item="w_imu_pwr" class="checkable">
+<circle cx="1494" cy="699.0" r="4.2" fill="#FACC15" stroke="none" stroke-width="1"/>
+<text x="1506" y="703.0" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="10.8" font-weight="700" fill="#FFFFFF" text-anchor="start">AD0</text>
+<line x1="1646" y1="699.0" x2="1722" y2="699.0" stroke="transparent" stroke-width="14" stroke-linecap="round"/>
+<line x1="1646" y1="699.0" x2="1722" y2="699.0" stroke="#1E293B" stroke-width="2.4" stroke-linecap="round"/>
+<rect x="1730" y="689.0" width="344" height="20" fill="#F8FAFC" stroke="#1E293B" stroke-width="1" rx="4"/>
+<text x="1902.0" y="702.888" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="10.8" font-weight="700" fill="#1E293B" text-anchor="middle">-&gt; GND / open (I²C 0x68)</text>
+</g>
+<g data-group="imu">
+<circle cx="1494" cy="725.5" r="4.2" fill="#FACC15" stroke="none" stroke-width="1"/>
+<text x="1506" y="729.5" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="10.8" font-weight="700" fill="#FFFFFF" text-anchor="start">INT</text>
+<line x1="1646" y1="725.5" x2="1722" y2="725.5" stroke="#94A3B8" stroke-width="2.4" stroke-linecap="round" stroke-dasharray="4,3"/>
+<rect x="1730" y="715.5" width="344" height="20" fill="#F8FAFC" stroke="#94A3B8" stroke-width="1" rx="4"/>
+<text x="1902.0" y="729.388" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="10.8" font-weight="700" fill="#94A3B8" text-anchor="middle">-&gt; NC (Polling)</text>
+</g>
+<g data-group="imu" data-item="w_imu_ncs" class="checkable">
+<circle cx="1494" cy="752.0" r="4.2" fill="#FACC15" stroke="none" stroke-width="1"/>
+<text x="1506" y="756.0" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="10.8" font-weight="700" fill="#FFFFFF" text-anchor="start">NCS</text>
+<line x1="1646" y1="752.0" x2="1722" y2="752.0" stroke="transparent" stroke-width="14" stroke-linecap="round"/>
+<line x1="1646" y1="752.0" x2="1722" y2="752.0" stroke="#DC2626" stroke-width="2.4" stroke-linecap="round"/>
+<rect x="1730" y="742.0" width="344" height="20" fill="#F8FAFC" stroke="#DC2626" stroke-width="1" rx="4"/>
+<text x="1902.0" y="755.888" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="10.8" font-weight="700" fill="#DC2626" text-anchor="middle">-&gt; open / +3.3 V (NEVER GND! ⚠️)</text>
+</g>
+<g data-group="imu">
+<circle cx="1494" cy="778.5" r="4.2" fill="#FACC15" stroke="none" stroke-width="1"/>
+<text x="1506" y="782.5" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="10.8" font-weight="700" fill="#FFFFFF" text-anchor="start">FSYNC</text>
+<line x1="1646" y1="778.5" x2="1722" y2="778.5" stroke="#94A3B8" stroke-width="2.4" stroke-linecap="round" stroke-dasharray="4,3"/>
+<rect x="1730" y="768.5" width="344" height="20" fill="#F8FAFC" stroke="#94A3B8" stroke-width="1" rx="4"/>
+<text x="1902.0" y="782.388" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="10.8" font-weight="700" fill="#94A3B8" text-anchor="middle">-&gt; NC</text>
+</g>
+<rect x="1480" y="816" width="600" height="134" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.3" rx="8"/>
+<text x="1492" y="838" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="12" font-weight="800" fill="#166534" text-anchor="start">✓ Do NOT solder external I²C pull-ups!</text>
+<text x="1492" y="858" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="10.6" font-weight="400" fill="#0F172A" text-anchor="start">• The blue MPU-92.65 board already has on-board pull-ups populated — wire directly to Pads 12 &amp; 17.</text>
+<text x="1492" y="878" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="10.6" font-weight="700" fill="#DC2626" text-anchor="start">• Never tie NCS to GND (selects SPI instead of I²C!). AD0 open or GND = address 0x68.</text>
+<text x="1492" y="898" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="10.8" font-weight="800" fill="#166534" text-anchor="start">• Firmware test right after soldering:  pio run -e imu_test_esp32s3 -t upload</text>
+<text x="1492" y="918" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="10.2" font-weight="400" fill="#475569" text-anchor="start">  (Checks I²C scan, WHO_AM_I 0x70/0x71/0x73, AK8963 magnetometer, and streams live data)</text>
+</g>
+<g id="grp-budget" data-group="power">
+<rect x="1464" y="980" width="632" height="268" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5" rx="10" filter="url(#cardShadow)"/>
+<rect x="1464" y="980" width="632" height="36" fill="#0F172A" stroke="none" stroke-width="1" rx="10"/>
+<rect x="1464" y="1002" width="632" height="14" fill="#0F172A" stroke="none" stroke-width="1"/>
+<text x="1479" y="1003" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="14.5" font-weight="800" fill="#FFFFFF" text-anchor="start">8 · CURRENT BUDGET &amp; WIRE GAUGES</text>
+<text x="2081" y="1003" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="11" font-weight="700" fill="#E2E8F0" text-anchor="end">~300 mA CONT.</text>
+<rect x="1480" y="1032" width="600" height="152" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.2" rx="6"/>
+<text x="1488" y="1060" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="10.4" font-weight="600" fill="#0F172A" text-anchor="start">ESP32-S3 + Wi-Fi + ST7789</text>
+<text x="1700" y="1060" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="10.2" font-weight="600" fill="#0F172A" text-anchor="start">~120–150 mA (Peak 350)</text>
+<text x="1876" y="1060" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="10" font-weight="600" fill="#475569" text-anchor="start">AWG 22–24 in hinge (+3.3V/GND)</text>
+<line x1="1488" y1="1074" x2="2072" y2="1074" stroke="#E2E8F0" stroke-width="1" stroke-linecap="round"/>
+<text x="1488" y="1094" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="10.4" font-weight="600" fill="#0F172A" text-anchor="start">Eye LEDs (6× RGB + 2× W)</text>
+<text x="1700" y="1094" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="10.2" font-weight="600" fill="#0F172A" text-anchor="start">max. ~150 mA (full white)</text>
+<text x="1876" y="1094" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="10" font-weight="600" fill="#475569" text-anchor="start">AWG 26–28, own R_ser per eye</text>
+<line x1="1488" y1="1108" x2="2072" y2="1108" stroke="#E2E8F0" stroke-width="1" stroke-linecap="round"/>
+<text x="1488" y="1128" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="10.4" font-weight="600" fill="#0F172A" text-anchor="start">MPU-92.65 IMU Breakout</text>
+<text x="1700" y="1128" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="10.2" font-weight="600" fill="#0F172A" text-anchor="start">~3–4 mA</text>
+<text x="1876" y="1128" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="10" font-weight="600" fill="#475569" text-anchor="start">Direct wires to Pads 12 &amp; 17</text>
+<line x1="1488" y1="1142" x2="2072" y2="1142" stroke="#E2E8F0" stroke-width="1" stroke-linecap="round"/>
+<text x="1488" y="1162" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="10.4" font-weight="800" fill="#991B1B" text-anchor="start">TOTAL (Helmet Reg. -&gt; Mask)</text>
+<text x="1700" y="1162" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="10.2" font-weight="800" fill="#991B1B" text-anchor="start">~300 mA cont. (&gt;= 800 mA)</text>
+<text x="1876" y="1162" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="10" font-weight="800" fill="#991B1B" text-anchor="start">Rail must stay &gt;= 3.2 V under load!</text>
+<text x="1480" y="1208" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="10.5" font-weight="700" fill="#0F172A" text-anchor="start">Star GND: Pads 1, 40, EPAD 41 + Display GND/CS + IMU GND + 4× MOSFET Source + J_USB 4 + J_HELM 2.</text>
+<text x="1480" y="1228" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="10.5" font-weight="400" fill="#475569" text-anchor="start">Full bill of materials (BOM) &amp; checkable test steps are in the workbench tabs on the right.</text>
+</g>
+<g data-group="power" data-item="w_helm_3v3" class="checkable">
+<polyline points="458,192 468,192 468,166 492,166" fill="none" stroke="transparent" stroke-width="14" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="458,192 468,192 468,166 492,166" fill="none" stroke="#DC2626" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<g data-group="power" data-item="w_helm_gnd" class="checkable">
+<polyline points="458,238 464,238 464,338 492,338" fill="none" stroke="transparent" stroke-width="14" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="458,238 464,238 464,338 492,338" fill="none" stroke="#1E293B" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<g data-group="power" data-item="w_helm_gnd" class="checkable">
+<polyline points="792,338 798,338 798,254.0 851,254.0" fill="none" stroke="transparent" stroke-width="14" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="792,338 798,338 798,254.0 851,254.0" fill="none" stroke="#1E293B" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="851" cy="254.0" r="3" fill="#1E293B" stroke="none" stroke-width="1"/>
+</g>
+<g data-group="power" data-item="w_helm_3v3" class="checkable">
+<polyline points="792,166 804,166 804,275.0 851,275.0" fill="none" stroke="transparent" stroke-width="14" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="792,166 804,166 804,275.0 851,275.0" fill="none" stroke="#DC2626" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="851" cy="275.0" r="3" fill="#DC2626" stroke="none" stroke-width="1"/>
+</g>
+<g data-group="power" data-item="c_en_rc" class="checkable">
+<polyline points="792,248 810,248 810,296.0 851,296.0" fill="none" stroke="transparent" stroke-width="14" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="792,248 810,248 810,296.0 851,296.0" fill="none" stroke="#CA8A04" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="851" cy="296.0" r="3" fill="#CA8A04" stroke="none" stroke-width="1"/>
+</g>
+<g data-group="power" data-item="w_helm_tx" class="checkable">
+<polyline points="458,284 468,284 468,395 802,395 802,443.0 851,443.0" fill="none" stroke="transparent" stroke-width="14" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="458,284 468,284 468,395 802,395 802,443.0 851,443.0" fill="none" stroke="#16A34A" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="851" cy="443.0" r="3" fill="#16A34A" stroke="none" stroke-width="1"/>
+</g>
+<g data-group="power" data-item="w_helm_rx" class="checkable">
+<polyline points="458,330 464,330 464,399 807,399 807,464.0 851,464.0" fill="none" stroke="transparent" stroke-width="14" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="458,330 464,330 464,399 807,399 807,464.0 851,464.0" fill="none" stroke="#475569" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="458,330 464,330 464,399 807,399 807,464.0 851,464.0" fill="none" stroke="#F8FAFC" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="851" cy="464.0" r="3" fill="#F8FAFC" stroke="#475569" stroke-width="1.2"/>
+</g>
+<g data-group="eyes" data-item="w_eye_r" class="checkable">
+<polyline points="792,828 798,828 798,317.0 851,317.0" fill="none" stroke="transparent" stroke-width="14" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="792,828 798,828 798,317.0 851,317.0" fill="none" stroke="#DC2626" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="851" cy="317.0" r="2.8" fill="#DC2626" stroke="none" stroke-width="1"/>
+</g>
+<g data-group="eyes" data-item="w_eye_g" class="checkable">
+<polyline points="792,859 803,859 803,338.0 851,338.0" fill="none" stroke="transparent" stroke-width="14" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="792,859 803,859 803,338.0 851,338.0" fill="none" stroke="#16A34A" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="851" cy="338.0" r="2.8" fill="#16A34A" stroke="none" stroke-width="1"/>
+</g>
+<g data-group="eyes" data-item="w_eye_b" class="checkable">
+<polyline points="792,890 808,890 808,359.0 851,359.0" fill="none" stroke="transparent" stroke-width="14" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="792,890 808,890 808,359.0 851,359.0" fill="none" stroke="#2563EB" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="851" cy="359.0" r="2.8" fill="#2563EB" stroke="none" stroke-width="1"/>
+</g>
+<g data-group="eyes" data-item="w_eye_w" class="checkable">
+<polyline points="792,921 813,921 813,380.0 851,380.0" fill="none" stroke="transparent" stroke-width="14" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="792,921 813,921 813,380.0 851,380.0" fill="none" stroke="#475569" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="792,921 813,921 813,380.0 851,380.0" fill="none" stroke="#F8FAFC" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="851" cy="380.0" r="2.8" fill="#F8FAFC" stroke="#475569" stroke-width="1.2"/>
+</g>
+<g data-group="usb" data-item="w_usb_dm" class="checkable">
+<polyline points="792,1111 804,1111 804,506.0 851,506.0" fill="none" stroke="transparent" stroke-width="14" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="792,1111 804,1111 804,506.0 851,506.0" fill="none" stroke="#475569" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="792,1111 804,1111 804,506.0 851,506.0" fill="none" stroke="#F8FAFC" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="851" cy="506.0" r="3" fill="#F8FAFC" stroke="#475569" stroke-width="1.2"/>
+</g>
+<g data-group="usb" data-item="w_usb_dp" class="checkable">
+<polyline points="792,1146 811,1146 811,527.0 851,527.0" fill="none" stroke="transparent" stroke-width="14" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="792,1146 811,1146 811,527.0 851,527.0" fill="none" stroke="#16A34A" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="851" cy="527.0" r="3" fill="#16A34A" stroke="none" stroke-width="1"/>
+</g>
+<g data-group="display" data-item="w_disp_sda" class="checkable">
+<line x1="1055.2727272727273" y1="671" x2="1055.2727272727273" y2="774" stroke="transparent" stroke-width="14" stroke-linecap="round"/>
+<line x1="1055.2727272727273" y1="671" x2="1055.2727272727273" y2="774" stroke="#16A34A" stroke-width="2.5" stroke-linecap="round"/>
+<circle cx="1055.2727272727273" cy="774" r="3.5" fill="#16A34A" stroke="none" stroke-width="1"/>
+</g>
+<g data-group="display" data-item="w_disp_scl" class="checkable">
+<line x1="1105.090909090909" y1="671" x2="1105.090909090909" y2="774" stroke="transparent" stroke-width="14" stroke-linecap="round"/>
+<line x1="1105.090909090909" y1="671" x2="1105.090909090909" y2="774" stroke="#475569" stroke-width="3.5" stroke-linecap="round"/>
+<line x1="1105.090909090909" y1="671" x2="1105.090909090909" y2="774" stroke="#F8FAFC" stroke-width="1.5" stroke-linecap="round"/>
+<circle cx="1105.090909090909" cy="774" r="3.5" fill="#F8FAFC" stroke="#475569" stroke-width="1.2"/>
+</g>
+<g data-group="display" data-item="w_disp_dc" class="checkable">
+<line x1="1154.909090909091" y1="671" x2="1154.909090909091" y2="774" stroke="transparent" stroke-width="14" stroke-linecap="round"/>
+<line x1="1154.909090909091" y1="671" x2="1154.909090909091" y2="774" stroke="#0284C7" stroke-width="3.5" stroke-linecap="round"/>
+<line x1="1154.909090909091" y1="671" x2="1154.909090909091" y2="774" stroke="#38BDF8" stroke-width="1.5" stroke-linecap="round"/>
+<circle cx="1154.909090909091" cy="774" r="3.5" fill="#38BDF8" stroke="#0284C7" stroke-width="1.2"/>
+</g>
+<g data-group="display" data-item="w_disp_res" class="checkable">
+<line x1="1204.7272727272727" y1="671" x2="1204.7272727272727" y2="774" stroke="transparent" stroke-width="14" stroke-linecap="round"/>
+<line x1="1204.7272727272727" y1="671" x2="1204.7272727272727" y2="774" stroke="#A16207" stroke-width="3.5" stroke-linecap="round"/>
+<line x1="1204.7272727272727" y1="671" x2="1204.7272727272727" y2="774" stroke="#FACC15" stroke-width="1.5" stroke-linecap="round"/>
+<circle cx="1204.7272727272727" cy="774" r="3.5" fill="#FACC15" stroke="#A16207" stroke-width="1.2"/>
+</g>
+<g data-group="display" data-item="w_disp_blk" class="checkable">
+<line x1="1254.5454545454545" y1="671" x2="1254.5454545454545" y2="774" stroke="transparent" stroke-width="14" stroke-linecap="round"/>
+<line x1="1254.5454545454545" y1="671" x2="1254.5454545454545" y2="774" stroke="#475569" stroke-width="3.5" stroke-linecap="round"/>
+<line x1="1254.5454545454545" y1="671" x2="1254.5454545454545" y2="774" stroke="#F8FAFC" stroke-width="1.5" stroke-linecap="round"/>
+<circle cx="1254.5454545454545" cy="774" r="3.5" fill="#F8FAFC" stroke="#475569" stroke-width="1.2"/>
+</g>
+<g data-group="imu" data-item="w_imu_scl" class="checkable">
+<polyline points="955.6363636363636,671 955.6363636363636,764 1446,764 1446,593 1464,593" fill="none" stroke="transparent" stroke-width="14" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="955.6363636363636,671 955.6363636363636,764 1446,764 1446,593 1464,593" fill="none" stroke="#A16207" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="955.6363636363636,671 955.6363636363636,764 1446,764 1446,593 1464,593" fill="none" stroke="#FACC15" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="1464" cy="593" r="3.5" fill="#FACC15" stroke="#A16207" stroke-width="1.2"/>
+</g>
+<g data-group="imu" data-item="w_imu_sda" class="checkable">
+<polyline points="851,485.0 817,485.0 817,770 1453,770 1453,619.5 1464,619.5" fill="none" stroke="transparent" stroke-width="14" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="851,485.0 817,485.0 817,770 1453,770 1453,619.5 1464,619.5" fill="none" stroke="#2563EB" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="1464" cy="619.5" r="3.5" fill="#2563EB" stroke="none" stroke-width="1"/>
+</g>
+<text x="24" y="1270" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="11" font-weight="400" fill="#475569" text-anchor="start">Iron Man Helmet HUD · 4-MOSFET &amp; Pad-to-Pad Soldering Plan (MIT) · BOM &amp; interactive soldering checklist in docs/mask-wiring-diagram.html</text>
+</svg>
